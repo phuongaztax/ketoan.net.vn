@@ -1,0 +1,14 @@
+# Chạy trên VPS tại /opt/ketoannet (xem HUONG-DAN-VPS.md)
+services:
+  web:
+    build: ./site/deploy
+    container_name: ketoannet-web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8100:80"
+    volumes:
+      - ./site:/var/www/html:ro
+      - ./data:/var/www/html/data
+      - ./uploads:/var/www/html/uploads
+      - ./sessions:/tmp/sessions
+    mem_limit: 256m
