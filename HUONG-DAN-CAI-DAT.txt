@@ -1,0 +1,77 @@
+HƯỚNG DẪN CÀI ĐẶT KETOAN.NET.VN
+================================
+
+Yêu cầu hosting: PHP 8.0 trở lên (hosting cPanel / DirectAdmin thông thường đều có). Không cần cơ sở dữ liệu MySQL.
+
+1. TẢI LÊN
+   Giải nén file zip, tải toàn bộ các file vào thư mục gốc của tên miền (thường là public_html):
+     index.html        – trang web cho người học
+     assets/           – giao diện (css), mã chạy (js), logo (img) — tải cả thư mục, giữ nguyên cấu trúc
+     admin.php         – trang quản trị của chủ web
+     api.php           – trả danh sách tài liệu cho trang web
+     download.php      – xử lý tải tài liệu, đếm lượt tải
+     common.php        – cấu hình dùng chung (chuyên mục, dung lượng tối đa)
+
+   .htaccess, robots.txt, sitemap.xml – chuyển sang HTTPS, chặn file nội bộ, khai báo cho Google.
+   LƯU Ý: .htaccess tự chuyển mọi truy cập sang https://. Bật SSL cho tên miền TRƯỚC khi tải file này lên.
+   File bắt đầu bằng dấu chấm có thể bị ẩn trong File Manager: bật "Show Hidden Files" để thấy.
+   File hướng dẫn này KHÔNG cần tải lên hosting.
+
+2. TẠO TÀI KHOẢN QUẢN TRỊ (làm ngay sau khi tải lên)
+   Mở https://ketoan.net.vn/admin.php
+   Lần đầu tiên trang hiện màn hình "Tạo tài khoản chủ web". Đặt tên đăng nhập và mật khẩu (từ 10 ký tự).
+   Sau khi tạo, màn hình này biến mất vĩnh viễn, chỉ còn màn hình đăng nhập.
+   Lưu ý: ai mở admin.php trước sẽ tạo được tài khoản, nên hãy làm bước này ngay khi vừa tải file lên.
+
+3. ĐĂNG BIỂU MẪU
+   Đăng nhập admin.php → chọn file → nhập tiêu đề, nhóm biểu mẫu (theo sắc thuế), mô tả → "Đăng biểu mẫu". Biểu mẫu hiện ở mục Biểu mẫu trên website.
+   Có thể Sửa, Xóa, đánh dấu Nổi bật (hiện đầu danh sách). Trang quản trị hiện tổng số tài liệu và lượt tải.
+   Định dạng nhận: pdf, doc, docx, xls, xlsx, ppt, pptx, zip, rar, txt, csv, jpg, jpeg, png. Tối đa 30 MB/file.
+   Nếu file lớn báo lỗi, tăng upload_max_filesize và post_max_size trong mục "Select PHP Version / PHP Options" của hosting.
+
+4. THƯ MỤC TỰ TẠO
+   data/     – lưu tài khoản (mật khẩu đã mã hóa), danh sách tài liệu. Đã chặn truy cập trực tiếp bằng .htaccess.
+   uploads/  – lưu file tài liệu. Đã chặn truy cập trực tiếp; người học chỉ tải được qua download.php.
+   Hãy sao lưu hai thư mục này định kỳ (chức năng Backup của hosting).
+   Nếu hosting dùng Nginx thay vì Apache, nhờ nhà cung cấp chặn truy cập trực tiếp tới /data/ và /uploads/.
+
+5. QUÊN MẬT KHẨU
+   Vào File Manager của hosting, xóa file data/admin.json, rồi mở lại admin.php để tạo tài khoản mới.
+   Tài liệu đã đăng không bị mất.
+
+6. ĐỔI NHÓM BIỂU MẪU
+   Sửa danh sách CATS trong common.php.
+
+Bảo mật đã có: mật khẩu mã hóa, khóa đăng nhập 15 phút sau 5 lần sai, chống giả mạo form (CSRF),
+chỉ nhận định dạng file cho phép, file lưu bằng tên ngẫu nhiên, trang quản trị không cho Google lập chỉ mục.
+Nên bật HTTPS (SSL miễn phí Let's Encrypt trên hosting) trước khi đăng nhập.
+
+==================================================
+TỰ SỬA NỘI DUNG TRANG (không cần sửa code)
+==================================================
+Đăng nhập ketoan.net.vn/admin.php, bấm "Nội dung trang" ở góc trên. Các mục sửa được:
+  - Cài đặt chung: hotline, Zalo, giờ làm việc, dòng chữ trên cùng, tiêu đề và mô tả trang chủ.
+    Trong tiêu đề, chữ đặt giữa *dấu sao* hiện màu xanh, chữ giữa _gạch dưới_ hiện màu đỏ gạch chân.
+  - Điểm mới cần nắm: tin thuế, kế toán trên trang chủ (6 tin đầu hiện ở trang chủ).
+  - Câu hỏi thường gặp.
+  - Chương trình kèm 1-1 (cũng tự cập nhật vào ô chọn của form đăng ký).
+  - Dịch vụ.
+  - Bài giảng: thêm, sửa, xóa, sắp xếp; soạn nội dung như Word; câu hỏi kiểm tra cuối bài.
+  - Bài nổi bật trang chủ.
+Sửa xong bấm "Lưu và cập nhật website" là trang đổi ngay. Mỗi mục có nút "Khôi phục mặc định".
+
+Nội dung đã sửa lưu trong file data/site.json — nhớ sao lưu file này định kỳ.
+Các file cần có trên hosting cho phần này: content.php, admin-noidung.js, noi-dung-mac-dinh.json.
+
+==================================================
+APP HỌC KẾ TOÁN (cài từ website)
+==================================================
+- Học viên mở ketoan.net.vn trên điện thoại, vào mục "Của tôi" > "Cài app" (Android)
+  hoặc Safari > Chia sẻ > "Thêm vào MH chính" (iPhone). App cần website chạy HTTPS (SSL).
+- Mục "Luyện tập": luyện định khoản 5 nghiệp vụ mỗi ngày, thực hành tờ khai 01/GTGT và thuế TNCN.
+- Học viên tạo tài khoản bằng số điện thoại để lưu tiến độ. Xem danh sách tại admin.php > "Học viên"
+  (có nút tải file Excel/CSV). Quên mật khẩu: xóa tài khoản trong trang Học viên để học viên tạo lại.
+- Dữ liệu học viên lưu ở data/students.json — sao lưu định kỳ cùng data/site.json.
+- Các file thêm cho phần app: student.php, manifest.webmanifest, sw.js, icon-192.png, icon-512.png,
+  icon-maskable-512.png, apple-touch-icon.png.
+- App luôn lấy bản mới nhất khi có mạng; chỉ dùng bản đã lưu khi mất mạng.

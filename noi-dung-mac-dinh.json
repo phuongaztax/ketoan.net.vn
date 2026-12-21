@@ -1,0 +1,882 @@
+{
+ "settings": {
+  "topbar": "Kèm 1 kèm 1 kế toán – thuế",
+  "phone": "0901 455 988",
+  "zalo": "0901455988",
+  "hours": "Thứ Hai – Thứ Sáu, 8:00–17:00 (nghỉ trưa 12:00–13:30).",
+  "heroBadge": "Kèm 1-1 · Học online · Bài giảng miễn phí",
+  "heroTitle": "Kèm 1-1 từ chưa biết gì đến *làm kế toán tổng hợp* và _tự kê khai thuế_",
+  "heroLead": "Học trọn quy trình như đi làm thật: chứng từ → định khoản → sổ sách → báo cáo tài chính → tờ khai và quyết toán thuế. Một người kèm một người, hỏi đến khi hiểu, làm đến khi thạo."
+ },
+ "featured": [
+  "a3",
+  "b2",
+  "e1",
+  "b4",
+  "b5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "news": [
+  {
+   "k": "1 tỷ đồng",
+   "t": "Hộ, cá nhân kinh doanh doanh thu năm đến 1 tỷ không phải nộp thuế GTGT, TNCN; doanh nghiệp doanh thu năm đến 1 tỷ được miễn thuế TNDN (NĐ 141/2026/NĐ-CP).",
+   "l": "c6"
+  },
+  {
+   "k": "Hết 8%",
+   "t": "Giảm thuế GTGT còn 8% áp dụng đến hết 31/12/2026. Từ 01/01/2027 trở lại 10% nếu không có văn bản gia hạn.",
+   "l": "c1"
+  },
+  {
+   "k": "TT 89/2026",
+   "t": "Mẫu tờ khai mới thay Thông tư 80/2021 cho kỳ tính thuế từ 01/7/2026; cập nhật HTKK trước khi lập.",
+   "l": ""
+  },
+  {
+   "k": "TNCN theo quý",
+   "t": "Từ 01/7/2026 tổ chức trả lương khai thuế TNCN đã khấu trừ theo quý (05/KK-TNCN).",
+   "l": "c3"
+  },
+  {
+   "k": "15,5 triệu",
+   "t": "Giảm trừ bản thân mỗi tháng; người phụ thuộc 6,2 triệu (NQ 110/2025/UBTVQH15), từ kỳ tính thuế 2026.",
+   "l": "c3"
+  },
+  {
+   "k": "15 · 17 · 20%",
+   "t": "Thuế suất TNDN theo doanh thu năm trước: đến 3 tỷ, trên 3 đến 50 tỷ, trên 50 tỷ (Luật 67/2025/QH15).",
+   "l": "c4"
+  },
+  {
+   "k": "Luật QLT 2025",
+   "t": "Luật Quản lý thuế 108/2025/QH15 và Nghị định 252/2026/NĐ-CP có hiệu lực từ 01/7/2026.",
+   "l": ""
+  },
+  {
+   "k": "TT 99",
+   "t": "Chế độ kế toán doanh nghiệp 99/2025/TT-BTC thay Thông tư 200 từ 01/01/2026.",
+   "l": "b1"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Chưa học kế toán bao giờ có theo được không?",
+   "a": "Được. Chương trình bắt đầu từ kế toán căn bản: tài sản, nguồn vốn, Nợ – Có, chứng từ; sau đó mới đến sổ sách, báo cáo tài chính và thuế. Khi học kèm, buổi đầu kiểm tra đầu vào để chọn điểm xuất phát phù hợp."
+  },
+  {
+   "q": "Học kèm 1-1 diễn ra như thế nào?",
+   "a": "Học online, chia sẻ màn hình. Người kèm và bạn cùng làm trên chứng từ, phần mềm HTKK, MISA hoặc Excel. Lịch học thống nhất theo thời gian của bạn."
+  },
+  {
+   "q": "Chỉ cần học thuế, không học kế toán được không?",
+   "a": "Được nếu bạn đã vững kế toán. Nếu chưa, nên học kế toán trước vì số liệu trên tờ khai lấy từ sổ sách; sai từ khâu hạch toán thì tờ khai cũng sai."
+  },
+  {
+   "q": "Có được học trên hồ sơ của công ty mình không?",
+   "a": "Được, và đó là cách học nhanh nhất. Nếu chưa có, bạn học trên bộ hồ sơ mẫu của doanh nghiệp thương mại, dịch vụ."
+  },
+  {
+   "q": "Học phí bao nhiêu?",
+   "a": "Học phí tính theo chương trình và số buổi, báo cụ thể sau buổi tư vấn và kiểm tra đầu vào. Bài giảng trên web luôn miễn phí."
+  },
+  {
+   "q": "Cần chuẩn bị gì trước khi học?",
+   "a": "Máy tính có Excel, đã cài HTKK bản mới nhất (tải tại gdt.gov.vn). Nếu học MISA, cần phần mềm hoặc bản dùng thử."
+  },
+  {
+   "q": "Học xong có được hỗ trợ tiếp không?",
+   "a": "Trong thời gian học, bạn hỏi đáp qua Zalo. Sau khóa, khi gặp tình huống khó có thể đăng ký buổi kèm giải quyết việc đang vướng."
+  }
+ ],
+ "courses": [
+  {
+   "n": "Kèm kế toán từ con số 0",
+   "lv": "Người mới · Sinh viên",
+   "c": "#1747d1",
+   "f": "Kèm 1-1 · Online",
+   "s": "Đi từ chứng từ đến báo cáo tài chính, làm trọn bộ sổ sách một tháng của doanh nghiệp thương mại.",
+   "fit": "Chưa biết gì hoặc học ở trường nhưng chưa làm thực tế, chuẩn bị đi làm, đi thực tập.",
+   "out": "Tự hạch toán, lên sổ và lập báo cáo tài chính cho doanh nghiệp nhỏ.",
+   "items": [
+    "a1",
+    "a3",
+    "a4",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "a5",
+    "e1"
+   ]
+  },
+  {
+   "n": "Kèm kế toán tổng hợp thực tế",
+   "lv": "Người đi làm · Kế toán viên",
+   "c": "#7b3fd1",
+   "f": "Kèm 1-1 · Online",
+   "s": "Làm vững phần hành kho, giá vốn, lương, tài sản cố định, chi phí trả trước, khóa sổ và lập báo cáo tài chính.",
+   "fit": "Đã làm kế toán phần hành hoặc kế toán thuế, muốn lên kế toán tổng hợp hoặc tự đứng sổ cho doanh nghiệp.",
+   "out": "Tự làm trọn sổ sách một năm, đối chiếu khớp số liệu và lập báo cáo tài chính.",
+   "items": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "e1",
+    "a5"
+   ]
+  },
+  {
+   "n": "Kèm kê khai thuế và quyết toán",
+   "lv": "Người đi làm",
+   "c": "#e5383b",
+   "f": "Kèm 1-1 · Online",
+   "s": "Lập và nộp tờ khai định kỳ, quyết toán cuối năm, xử lý hóa đơn sai sót trên hồ sơ của chính bạn.",
+   "fit": "Đang làm kế toán, mới nhận việc kê khai thuế hoặc sắp tới mùa quyết toán.",
+   "out": "Tự lập, nộp 01/GTGT, 05/KK-TNCN, 03/TNDN, 05/QTT-TNCN và khai bổ sung khi sai.",
+   "items": [
+    "c1",
+    "c2",
+    "c3",
+    "f1",
+    "c4",
+    "c5"
+   ]
+  },
+  {
+   "n": "Kèm chủ doanh nghiệp, hộ kinh doanh",
+   "lv": "Chủ DN · Hộ kinh doanh",
+   "c": "#0f9d8a",
+   "f": "Kèm 1-1 · Online",
+   "s": "Hiểu nghĩa vụ thuế, đọc báo cáo, kiểm soát kế toán và tự kê khai thuế hộ kinh doanh sau khi bỏ thuế khoán.",
+   "fit": "Chủ doanh nghiệp nhỏ muốn tự kiểm soát số liệu, hộ kinh doanh chuyển sang tự kê khai.",
+   "out": "Đọc được báo cáo, biết rủi ro thuế, tự kê khai thuế hộ kinh doanh.",
+   "items": [
+    "d1",
+    "a5",
+    "c1",
+    "c6",
+    "c5",
+    "d2"
+   ]
+  },
+  {
+   "n": "Kèm phần mềm MISA và Excel",
+   "lv": "Người đi làm · Sinh viên",
+   "c": "#0d2c86",
+   "f": "Kèm 1-1 · Online",
+   "s": "Khai báo, nhập liệu, tính lương, khấu hao, khóa sổ và xuất tờ khai trên phần mềm hoặc trên Excel.",
+   "fit": "Công ty dùng MISA hoặc làm sổ Excel, cần thao tác nhanh và đúng.",
+   "out": "Tự vận hành phần mềm từ số dư đầu kỳ đến báo cáo cuối năm.",
+   "items": [
+    "b1"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "n": "Tư vấn thuế – kế toán",
+   "lb": "TV",
+   "c": "#1747d1",
+   "who": "Doanh nghiệp, hộ kinh doanh, cá nhân",
+   "p": "Giải đáp tình huống cụ thể theo văn bản hiện hành, trực tiếp hoặc qua điện thoại, Zalo.",
+   "li": [
+    "Chọn chế độ kế toán, phương pháp tính thuế",
+    "Chính sách thuế mới 2026 – 2027",
+    "Tư vấn trước khi ký hợp đồng, chi trả lương, thưởng"
+   ]
+  },
+  {
+   "n": "Kế toán thuế trọn gói",
+   "lb": "KT",
+   "c": "#0d2c86",
+   "who": "Doanh nghiệp nhỏ và vừa",
+   "p": "Hạch toán, lập và nộp tờ khai định kỳ, quản lý hóa đơn, theo dõi công nợ và lương.",
+   "li": [
+    "Tờ khai GTGT, TNCN tháng hoặc quý",
+    "Tạm nộp thuế TNDN, báo cáo số thuế phải nộp",
+    "Sổ sách theo Thông tư 99/2025/TT-BTC"
+   ]
+  },
+  {
+   "n": "Quyết toán thuế, báo cáo tài chính",
+   "lb": "QT",
+   "c": "#e5383b",
+   "who": "Doanh nghiệp, tổ chức trả lương",
+   "p": "Lập báo cáo tài chính năm, quyết toán TNDN (03/TNDN) và TNCN (05/QTT-TNCN).",
+   "li": [
+    "Rà soát chi phí được trừ, điều chỉnh trước quyết toán",
+    "Đối chiếu số đã tạm nộp, tránh tiền chậm nộp",
+    "Nộp đúng hạn cuối tháng thứ 3 sau năm"
+   ]
+  },
+  {
+   "n": "Kê khai thuế hộ kinh doanh",
+   "lb": "HKD",
+   "c": "#0f9d8a",
+   "who": "Hộ, cá nhân kinh doanh",
+   "p": "Hỗ trợ chuyển từ thuế khoán sang tự kê khai, xác định ngưỡng doanh thu và nghĩa vụ thuế.",
+   "li": [
+    "Đăng ký, sử dụng hóa đơn điện tử, máy tính tiền",
+    "Ghi sổ doanh thu, khai thuế theo kỳ",
+    "Thông báo doanh thu khi dưới ngưỡng chịu thuế"
+   ]
+  },
+  {
+   "n": "Dọn dẹp, làm lại sổ sách",
+   "lb": "SỔ",
+   "c": "#f26b1d",
+   "who": "Doanh nghiệp có sổ sách tồn đọng",
+   "p": "Rà soát và hoàn thiện sổ sách các năm trước, xử lý chênh lệch giữa sổ kế toán và tờ khai.",
+   "li": [
+    "Đối chiếu hóa đơn, tờ khai, sao kê ngân hàng",
+    "Khai bổ sung tờ khai sai sót (01/KHBS)",
+    "Chuẩn bị hồ sơ trước kiểm tra, quyết toán"
+   ]
+  },
+  {
+   "n": "Giải trình, công văn gửi cơ quan thuế",
+   "lb": "CV",
+   "c": "#c2185b",
+   "who": "Doanh nghiệp, hộ kinh doanh",
+   "p": "Soạn công văn giải trình, đề nghị gia hạn, hỏi chính sách, hoàn thuế và làm việc với cơ quan thuế.",
+   "li": [
+    "Giải trình hóa đơn, số liệu theo yêu cầu",
+    "Hồ sơ hoàn thuế GTGT, hoàn TNCN",
+    "Đề nghị miễn, giảm, gia hạn nộp thuế"
+   ]
+  },
+  {
+   "n": "Thủ tục thuế, đăng ký",
+   "lb": "ĐK",
+   "c": "#34466e",
+   "who": "Doanh nghiệp mới, cá nhân",
+   "p": "Thủ tục đăng ký thuế ban đầu, thay đổi thông tin, đăng ký người phụ thuộc và quyết toán cá nhân.",
+   "li": [
+    "Đăng ký chữ ký số, nộp thuế điện tử",
+    "Đăng ký người phụ thuộc, quyết toán TNCN cá nhân",
+    "Tạm ngừng, chấm dứt hiệu lực mã số thuế"
+   ]
+  },
+  {
+   "n": "Phần mềm MISA",
+   "lb": "MISA",
+   "c": "#121826",
+   "who": "Doanh nghiệp dùng MISA",
+   "p": "Cung cấp và hỗ trợ phần mềm kế toán MISA: cài đặt, khai báo ban đầu, hướng dẫn sử dụng.",
+   "li": [
+    "Khai báo danh mục, số dư đầu kỳ",
+    "Chuyển dữ liệu, cập nhật theo chế độ mới",
+    "Hỗ trợ xử lý lỗi khi lập tờ khai, báo cáo"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "a1",
+   "m": "A",
+   "cat": "ke-toan-tong-hop",
+   "t": "Kế toán là gì và để làm gì?",
+   "min": 10,
+   "a": [
+    "moi",
+    "sv",
+    "cdn"
+   ],
+   "s": "Vai trò của kế toán, ai cần thông tin kế toán, khác nhau giữa kế toán tài chính và kế toán thuế.",
+   "lb": "KẾ TOÁN",
+   "b": "<p>Kế toán là việc <b>thu thập, ghi chép, xử lý và cung cấp thông tin</b> về tiền, tài sản và hoạt động của một đơn vị bằng con số. Mục tiêu cuối cùng là trả lời ba câu hỏi: doanh nghiệp đang <i>có gì</i>, đang <i>nợ ai</i>, và <i>lãi hay lỗ</i>.</p>\n<h2>Ai dùng thông tin kế toán?</h2>\n<ul><li><b>Chủ doanh nghiệp, giám đốc</b>: quyết định giá bán, cắt giảm chi phí, vay vốn.</li><li><b>Cơ quan thuế</b>: căn cứ để tính thuế GTGT, TNDN, TNCN.</li><li><b>Ngân hàng, nhà đầu tư</b>: xem báo cáo tài chính trước khi cho vay, góp vốn.</li></ul>\n<h2>Kế toán tài chính và kế toán thuế</h2>\n<p>Kế toán tài chính ghi nhận theo chuẩn mực và chế độ kế toán (ví dụ Thông tư 99/2025/TT-BTC). Kế toán thuế xác định số thuế theo luật thuế. Hai bên có thể chênh lệch: một khoản chi hợp lý về kế toán nhưng thiếu hóa đơn thì <b>không được trừ</b> khi tính thuế TNDN.</p>\n<div class=\"note\">Ghi nhớ: mọi con số kế toán phải có <b>chứng từ</b> chứng minh. Không có chứng từ thì không ghi sổ.</div>",
+   "q": [
+    {
+     "q": "Một khoản chi có thật nhưng không có hóa đơn, chứng từ hợp lệ thì khi tính thuế TNDN:",
+     "o": [
+      "Vẫn được trừ bình thường",
+      "Không được tính vào chi phí được trừ",
+      "Được trừ 50%"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "m": "A",
+   "cat": "ke-toan-tong-hop",
+   "t": "Phương trình kế toán: Tài sản = Nợ phải trả + Vốn chủ sở hữu",
+   "min": 15,
+   "a": [
+    "moi",
+    "sv",
+    "cdn"
+   ],
+   "s": "Nền móng của mọi bút toán. Hiểu được bài này là hiểu vì sao sổ luôn cân.",
+   "lb": "TS = NV",
+   "b": "<p>Mọi tài sản của doanh nghiệp đều đến từ hai nguồn: <b>đi vay/nợ người khác</b> hoặc <b>tiền của chủ</b>. Vì vậy luôn có:</p>\n<div class=\"je\">TÀI SẢN = NỢ PHẢI TRẢ + VỐN CHỦ SỞ HỮU</div>\n<h2>Ví dụ theo từng nghiệp vụ</h2>\n<div class=\"ex\"><b>Công ty An Phát mới thành lập</b>\n<ol><li>Chủ góp 500 triệu vào tài khoản ngân hàng → Tài sản +500, Vốn +500.</li><li>Vay ngân hàng 200 triệu → Tài sản +200, Nợ +200.</li><li>Mua hàng 100 triệu, chưa trả tiền → Tài sản (hàng) +100, Nợ +100.</li><li>Trả bớt 60 triệu tiền hàng → Tài sản −60, Nợ −60.</li></ol>\nCuối cùng: Tài sản 740 = Nợ 240 + Vốn 500. Phương trình luôn cân.</div>\n<p>Lãi làm vốn chủ sở hữu tăng, lỗ làm vốn giảm. Đó là lý do doanh thu và chi phí cuối kỳ được kết chuyển vào lợi nhuận chưa phân phối (một phần của vốn chủ sở hữu).</p>",
+   "q": [
+    {
+     "q": "Doanh nghiệp dùng tiền gửi ngân hàng trả nợ nhà cung cấp 50 triệu. Phương trình kế toán thay đổi thế nào?",
+     "o": [
+      "Tài sản giảm 50, Nợ phải trả giảm 50",
+      "Tài sản tăng 50, Vốn tăng 50",
+      "Không thay đổi gì"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "m": "A",
+   "cat": "tt99",
+   "t": "Tài khoản kế toán và nguyên tắc ghi Nợ – Có",
+   "min": 20,
+   "a": [
+    "moi",
+    "sv",
+    "dl"
+   ],
+   "s": "Hệ thống tài khoản loại 1 đến loại 9, quy tắc ghi kép và cách định khoản một nghiệp vụ.",
+   "lb": "NỢ / CÓ",
+   "b": "<p>Mỗi đối tượng (tiền mặt, hàng hóa, phải trả người bán…) được theo dõi trên một <b>tài khoản</b> có số hiệu. Mỗi nghiệp vụ ghi vào ít nhất hai tài khoản: một bên Nợ, một bên Có, số tiền bằng nhau (<b>ghi kép</b>).</p>\n<h2>Quy tắc dễ nhớ</h2>\n<div class=\"scroll\"><table><thead><tr><th>Nhóm tài khoản</th><th>Tăng ghi</th><th>Giảm ghi</th></tr></thead><tbody>\n<tr><td>Tài sản (loại 1, 2), chi phí (loại 6, 8)</td><td>Nợ</td><td>Có</td></tr>\n<tr><td>Nợ phải trả (loại 3), vốn (loại 4), doanh thu (loại 5, 7)</td><td>Có</td><td>Nợ</td></tr></tbody></table></div>\n<h2>Bốn bước định khoản</h2>\n<ol><li>Nghiệp vụ liên quan đến những đối tượng nào?</li><li>Mỗi đối tượng tăng hay giảm?</li><li>Tra tài khoản tương ứng.</li><li>Áp quy tắc trên để biết ghi Nợ hay Có.</li></ol>\n<div class=\"ex\"><b>Rút tiền gửi ngân hàng về nhập quỹ 20 triệu</b>Tiền mặt (tài sản) tăng, tiền gửi (tài sản) giảm:\n<div class=\"je\">Nợ 111 – Tiền mặt        20.000.000\n    Có 112 – Tiền gửi NH    20.000.000</div></div>\n<div class=\"note\">Từ 01/01/2026 doanh nghiệp áp dụng hệ thống tài khoản theo Thông tư 99/2025/TT-BTC (hoặc Thông tư 133 với DN nhỏ và vừa). Số hiệu các tài khoản phổ biến như 111, 112, 131, 156, 331, 511, 642 vẫn giữ nguyên; hãy đối chiếu phụ lục danh mục tài khoản khi gặp tài khoản ít dùng.</div>",
+   "q": [
+    {
+     "q": "Bán hàng thu tiền mặt. Tài khoản Doanh thu 511 được ghi bên nào?",
+     "o": [
+      "Bên Nợ",
+      "Bên Có",
+      "Không ghi"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "m": "A",
+   "cat": "ke-toan-tong-hop",
+   "t": "Chứng từ, sổ sách và hình thức ghi sổ",
+   "min": 15,
+   "a": [
+    "moi",
+    "sv",
+    "dl"
+   ],
+   "s": "Hóa đơn, phiếu thu, phiếu chi, sổ nhật ký chung, sổ cái và chu trình từ chứng từ đến báo cáo.",
+   "lb": "SỔ SÁCH",
+   "b": "<h2>Chu trình kế toán</h2>\n<ol><li><b>Chứng từ</b>: hóa đơn, phiếu thu, phiếu chi, giấy báo Nợ/Có ngân hàng, phiếu nhập/xuất kho, bảng lương.</li><li><b>Sổ nhật ký chung</b>: ghi mọi nghiệp vụ theo thứ tự thời gian.</li><li><b>Sổ cái và sổ chi tiết</b>: tập hợp theo từng tài khoản, từng khách hàng, từng mặt hàng.</li><li><b>Bảng cân đối số phát sinh</b>: kiểm tra tổng Nợ = tổng Có.</li><li><b>Báo cáo tài chính</b>.</li></ol>\n<h2>Lưu trữ</h2>\n<p>Chứng từ kế toán dùng ghi sổ và lập báo cáo tài chính phải lưu tối thiểu 10 năm; chứng từ dùng cho quản lý, điều hành thông thường lưu tối thiểu 5 năm. Hóa đơn điện tử được lưu dưới dạng dữ liệu điện tử.</p>\n<div class=\"note\">Mẹo thực tế: đánh số và kẹp chứng từ theo tháng, khớp với số thứ tự trên sổ nhật ký. Khi cơ quan thuế kiểm tra, bạn tìm được chứng từ gốc trong vài phút.</div>",
+   "q": [
+    {
+     "q": "Sổ nào ghi tất cả nghiệp vụ theo thứ tự thời gian?",
+     "o": [
+      "Sổ cái",
+      "Sổ nhật ký chung",
+      "Sổ chi tiết công nợ"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "m": "A",
+   "cat": "ke-toan-tong-hop",
+   "t": "Đọc hiểu báo cáo tài chính",
+   "min": 20,
+   "a": [
+    "moi",
+    "sv",
+    "cdn"
+   ],
+   "s": "Bảng cân đối kế toán, báo cáo kết quả kinh doanh, lưu chuyển tiền tệ và thuyết minh.",
+   "lb": "BCTC",
+   "b": "<h2>Bốn báo cáo, bốn câu hỏi</h2>\n<div class=\"scroll\"><table class=\"stack\"><thead><tr><th>Báo cáo</th><th>Trả lời câu hỏi</th><th>Nhìn vào đâu trước</th></tr></thead><tbody>\n<tr><td>Báo cáo tình hình tài chính (bảng cân đối)</td><td>Tại một thời điểm, có gì và nợ ai?</td><td>Tiền, phải thu, hàng tồn kho, nợ ngắn hạn</td></tr>\n<tr><td>Báo cáo kết quả hoạt động kinh doanh</td><td>Trong kỳ lãi hay lỗ?</td><td>Doanh thu thuần, lợi nhuận gộp, lợi nhuận trước thuế</td></tr>\n<tr><td>Báo cáo lưu chuyển tiền tệ</td><td>Tiền vào ra từ đâu?</td><td>Lưu chuyển tiền thuần từ hoạt động kinh doanh</td></tr>\n<tr><td>Thuyết minh</td><td>Số liệu được tính thế nào?</td><td>Chính sách kế toán, chi tiết các khoản lớn</td></tr></tbody></table></div>\n<div class=\"ex\"><b>Lãi mà vẫn thiếu tiền?</b>Doanh nghiệp bán 2 tỷ, lãi 200 triệu nhưng khách còn nợ 900 triệu và hàng tồn tăng 500 triệu. Lợi nhuận là số trên giấy; tiền đang nằm ở phải thu và hàng tồn. Vì thế phải đọc cả báo cáo lưu chuyển tiền tệ.</div>",
+   "q": [
+    {
+     "q": "Muốn biết doanh nghiệp có thật sự tạo ra tiền từ kinh doanh hay không, xem báo cáo nào?",
+     "o": [
+      "Báo cáo lưu chuyển tiền tệ",
+      "Chỉ cần báo cáo kết quả kinh doanh",
+      "Thuyết minh chính sách kế toán"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "m": "B",
+   "cat": "tt99",
+   "t": "Chọn chế độ kế toán: Thông tư 99, 133 hay chế độ siêu nhỏ",
+   "min": 12,
+   "a": [
+    "sv",
+    "cdn",
+    "dl"
+   ],
+   "s": "Doanh nghiệp nào áp dụng chế độ nào từ năm 2026, và những gì cần làm khi chuyển đổi.",
+   "lb": "TT 99",
+   "b": "<ul><li><b>Thông tư 99/2025/TT-BTC</b>: chế độ kế toán doanh nghiệp, thay Thông tư 200/2014 từ 01/01/2026. Áp dụng cho DN mọi quy mô; DN nhỏ và vừa cũng được chọn.</li><li><b>Thông tư 133/2016/TT-BTC</b>: chế độ kế toán DN nhỏ và vừa, gọn hơn về tài khoản và báo cáo.</li><li><b>Chế độ kế toán DN siêu nhỏ</b>: sổ sách và báo cáo đơn giản nhất; kiểm tra văn bản hướng dẫn hiện hành trước khi áp dụng.</li></ul>\n<h2>Khi chuyển từ Thông tư 200 sang 99</h2>\n<ol><li>Chuyển số dư cuối 31/12/2025 sang hệ thống tài khoản mới theo hướng dẫn chuyển đổi của Thông tư 99.</li><li>Cập nhật mẫu biểu báo cáo tài chính năm 2026.</li><li>Cập nhật phần mềm kế toán, quy chế tài chính nội bộ.</li><li>Thông báo chế độ áp dụng trong thuyết minh báo cáo tài chính.</li></ol>\n<div class=\"note\">Nguyên tắc: chọn chế độ nào thì áp dụng nhất quán trong năm tài chính; muốn đổi thì đổi từ đầu năm và thuyết minh rõ.</div>",
+   "q": [
+    {
+     "q": "Thông tư 99/2025/TT-BTC thay thế văn bản nào?",
+     "o": [
+      "Thông tư 133/2016",
+      "Thông tư 200/2014",
+      "Luật Kế toán 2015"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "m": "B",
+   "cat": "ke-toan-tong-hop",
+   "t": "Hạch toán mua hàng, bán hàng và công nợ",
+   "min": 20,
+   "a": [
+    "sv",
+    "dl"
+   ],
+   "s": "Bút toán nhập kho, thuế GTGT đầu vào, ghi nhận doanh thu, giá vốn và theo dõi công nợ.",
+   "lb": "MUA BÁN",
+   "b": "<div class=\"ex\"><b>Mua 100 thùng hàng, đơn giá 500.000đ, thuế GTGT 10%, chưa trả tiền</b>\n<div class=\"je\">Nợ 156   50.000.000\nNợ 1331   5.000.000\n    Có 331   55.000.000</div></div>\n<div class=\"ex\"><b>Bán 60 thùng giá 800.000đ/thùng, thuế GTGT 10%, khách chuyển khoản</b>\n<div class=\"je\">Nợ 112   52.800.000\n    Có 511     48.000.000\n    Có 33311    4.800.000\n\nNợ 632   30.000.000   (giá vốn 60 × 500.000)\n    Có 156   30.000.000</div></div>\n<h2>Điều kiện khấu trừ thuế GTGT đầu vào</h2>\n<ul><li>Có hóa đơn GTGT hợp pháp.</li><li>Hàng hóa, dịch vụ mua vào từ 5 triệu đồng trở lên (đã gồm thuế) phải có chứng từ thanh toán không dùng tiền mặt.</li><li>Dùng cho hoạt động chịu thuế GTGT.</li></ul>\n<div class=\"note\">Đối chiếu công nợ 131, 331 với khách hàng và nhà cung cấp ít nhất mỗi quý. Sai lệch công nợ là lỗi hay gặp nhất khi kiểm tra quyết toán.</div>",
+   "q": [
+    {
+     "q": "Mua hàng 30 triệu (đã gồm thuế), trả bằng tiền mặt. Thuế GTGT đầu vào:",
+     "o": [
+      "Được khấu trừ bình thường",
+      "Không đủ điều kiện khấu trừ vì từ 5 triệu trở lên phải thanh toán không dùng tiền mặt",
+      "Được khấu trừ một nửa"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "m": "B",
+   "cat": "luong-bao-hiem",
+   "t": "Tiền lương, bảo hiểm và thuế TNCN khấu trừ",
+   "min": 20,
+   "a": [
+    "sv",
+    "dl",
+    "cdn"
+   ],
+   "s": "Bảng lương, các khoản trích theo lương và bút toán hạch toán hàng tháng.",
+   "lb": "LƯƠNG",
+   "b": "<h2>Tỷ lệ trích bảo hiểm</h2>\n<div class=\"scroll\"><table><thead><tr><th>Khoản</th><th>DN đóng</th><th>NLĐ đóng</th></tr></thead><tbody>\n<tr><td>BHXH (gồm TNLĐ-BNN)</td><td>17,5%</td><td>8%</td></tr><tr><td>BHYT</td><td>3%</td><td>1,5%</td></tr><tr><td>BHTN</td><td>1%</td><td>1%</td></tr><tr><td><b>Cộng</b></td><td><b>21,5%</b></td><td><b>10,5%</b></td></tr><tr><td>Kinh phí công đoàn</td><td>2%</td><td>—</td></tr></tbody></table></div>\n<div class=\"ex\"><b>Lương nhân viên văn phòng 20 triệu, đóng BH trên 20 triệu, thuế TNCN khấu trừ 0đ</b>\n<div class=\"je\">Nợ 642   20.000.000\n    Có 334   20.000.000       (lương phải trả)\n\nNợ 642    4.300.000         (21,5% DN đóng)\nNợ 334    2.100.000         (10,5% NLĐ đóng)\n    Có 3383/3384/3386   6.400.000\n\nNợ 334   17.900.000\n    Có 112   17.900.000       (trả lương)</div></div>\n<p>Thuế TNCN khấu trừ (nếu có): <span class=\"je\" style=\"display:inline;padding:2px 6px\">Nợ 334 / Có 3335</span>. Dùng <a href=\"#ke-khai-tncn\">công cụ tính thuế TNCN trong mục Kê khai thuế</a> để ra số thuế từng người.</p>",
+   "q": [
+    {
+     "q": "Tổng tỷ lệ bảo hiểm người lao động đóng là:",
+     "o": [
+      "8%",
+      "10,5%",
+      "21,5%"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "m": "B",
+   "cat": "ke-toan-tong-hop",
+   "t": "Tài sản cố định và khấu hao",
+   "min": 15,
+   "a": [
+    "sv",
+    "dl"
+   ],
+   "s": "Tiêu chuẩn ghi nhận TSCĐ, phương pháp đường thẳng và bút toán khấu hao.",
+   "lb": "TSCĐ",
+   "b": "<p>Tài sản được ghi nhận là TSCĐ khi: chắc chắn mang lại lợi ích kinh tế, thời gian sử dụng trên 1 năm và nguyên giá từ <b>30 triệu đồng</b> trở lên. Dưới mức này hạch toán vào công cụ dụng cụ và phân bổ.</p>\n<div class=\"ex\"><b>Mua máy tính chủ 120 triệu (chưa thuế), dùng 4 năm</b>\nKhấu hao năm = 120.000.000 / 4 = 30.000.000; mỗi tháng 2.500.000.\n<div class=\"je\">Nợ 211    120.000.000\nNợ 1332     12.000.000\n    Có 112   132.000.000\n\nHằng tháng:\nNợ 642    2.500.000\n    Có 214   2.500.000</div></div>\n<div class=\"note\">Khung thời gian trích khấu hao từng nhóm tài sản do Bộ Tài chính quy định. Trích nhanh hơn khung thì phần vượt không được tính vào chi phí được trừ khi tính thuế TNDN.</div>",
+   "q": [
+    {
+     "q": "Một chiếc máy in 18 triệu, dùng 3 năm. Hạch toán đúng là:",
+     "o": [
+      "Ghi tăng TSCĐ 211",
+      "Ghi công cụ dụng cụ và phân bổ",
+      "Ghi thẳng vào giá vốn"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "m": "B",
+   "cat": "tt99",
+   "t": "Khóa sổ cuối kỳ và lập báo cáo",
+   "min": 15,
+   "a": [
+    "sv",
+    "dl"
+   ],
+   "s": "Danh sách việc cần làm trước khi khóa sổ tháng, quý, năm.",
+   "lb": "KHÓA SỔ",
+   "b": "<ol><li>Đối chiếu số dư tiền gửi với sổ phụ ngân hàng; kiểm kê quỹ tiền mặt.</li><li>Đối chiếu công nợ phải thu, phải trả.</li><li>Kiểm kê hàng tồn kho, tính giá xuất kho.</li><li>Trích khấu hao, phân bổ chi phí trả trước.</li><li>Tính lương, trích bảo hiểm.</li><li>Khấu trừ thuế GTGT: <span class=\"je\" style=\"display:inline;padding:2px 6px\">Nợ 33311 / Có 133</span></li><li>Kết chuyển doanh thu, chi phí sang 911, xác định lãi lỗ.</li><li>Tạm tính thuế TNDN: <span class=\"je\" style=\"display:inline;padding:2px 6px\">Nợ 8211 / Có 3334</span></li><li>Kết chuyển lợi nhuận sau thuế sang 421.</li><li>Lập bảng cân đối số phát sinh, kiểm tra cân đối rồi lập báo cáo.</li></ol>\n<div class=\"note\">Không sửa số liệu kỳ đã khóa và đã nộp báo cáo. Sai sót phát hiện sau thì điều chỉnh theo quy định và khai bổ sung tờ khai thuế nếu ảnh hưởng số thuế.</div>",
+   "q": [
+    {
+     "q": "Bút toán khấu trừ thuế GTGT cuối kỳ là:",
+     "o": [
+      "Nợ 133 / Có 33311",
+      "Nợ 33311 / Có 133",
+      "Nợ 911 / Có 133"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "m": "C",
+   "cat": "thue-gtgt",
+   "t": "Bức tranh thuế Việt Nam năm 2026",
+   "min": 12,
+   "a": [
+    "moi",
+    "sv",
+    "cdn",
+    "dl"
+   ],
+   "s": "Các sắc thuế doanh nghiệp và hộ kinh doanh thường gặp, ai nộp, nộp khi nào.",
+   "lb": "THUẾ 2026",
+   "b": "<div class=\"scroll\"><table class=\"stack\"><thead><tr><th>Sắc thuế</th><th>Đánh vào</th><th>Mức phổ biến</th></tr></thead><tbody>\n<tr><td>Thuế GTGT</td><td>Giá trị tăng thêm của hàng hóa, dịch vụ</td><td>0%, 5%, 10% (giảm còn 8% đến hết 31/12/2026 theo NQ 204/2025/QH15)</td></tr>\n<tr><td>Thuế TNDN</td><td>Lợi nhuận của doanh nghiệp</td><td>15% / 17% / 20% theo doanh thu năm trước</td></tr>\n<tr><td>Thuế TNCN</td><td>Thu nhập của cá nhân</td><td>Lương: lũy tiến 5 bậc 5%–35%</td></tr>\n<tr><td>Thuế tiêu thụ đặc biệt</td><td>Hàng hóa, dịch vụ đặc thù (rượu bia, thuốc lá, ô tô…)</td><td>Theo biểu riêng</td></tr>\n<tr><td>Thuế xuất nhập khẩu, thuế nhà thầu</td><td>Hàng qua biên giới, nhà thầu nước ngoài</td><td>Theo biểu và tỷ lệ riêng</td></tr></tbody></table></div>\n<p>Lệ phí môn bài chấm dứt thu từ 01/01/2026 theo Nghị quyết 198/2025/QH15. Từ 01/7/2026 việc khai, nộp thuế thực hiện theo Luật Quản lý thuế 108/2025/QH15, Nghị định 252/2026/NĐ-CP và Thông tư 89/2026/TT-BTC.</p>\n<div class=\"note\">Mức giảm thuế GTGT còn 8% theo Nghị quyết 204/2025/QH15 áp dụng đến hết 31/12/2026. Hóa đơn lập từ 01/01/2027 trở lại thuế suất 10% nếu không có văn bản gia hạn. Doanh nghiệp có tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế TNDN từ 2026 (Nghị định 141/2026/NĐ-CP).</div>",
+   "q": [
+    {
+     "q": "Doanh nghiệp có doanh thu năm trước 2,5 tỷ đồng (không thuộc diện loại trừ) áp dụng thuế suất TNDN:",
+     "o": [
+      "20%",
+      "17%",
+      "15%"
+     ],
+     "c": 2
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "m": "C",
+   "cat": "thue-gtgt",
+   "t": "Thuế GTGT: tính và kê khai tờ khai 01/GTGT",
+   "min": 25,
+   "a": [
+    "dl",
+    "sv"
+   ],
+   "s": "Phương pháp khấu trừ, các chỉ tiêu chính trên tờ khai và ví dụ một kỳ quý.",
+   "lb": "01/GTGT",
+   "b": "<div class=\"je\">Thuế GTGT phải nộp = Thuế đầu ra − Thuế đầu vào được khấu trừ</div>\n<h2>Chỉ tiêu cần chú ý trên 01/GTGT</h2>\n<ul><li><b>[22]</b> Thuế còn được khấu trừ kỳ trước chuyển sang.</li><li><b>[23], [24], [25]</b> Hàng mua vào: giá trị, thuế, thuế được khấu trừ.</li><li><b>[26]–[33]</b> Hàng bán ra theo từng mức thuế suất.</li><li><b>[40]</b> Thuế phải nộp; <b>[43]</b> thuế còn được khấu trừ chuyển kỳ sau.</li></ul>\n<div class=\"ex\"><b>Quý 1: bán ra 1,2 tỷ thuế 10%; mua vào hợp lệ 800 triệu thuế 10%; kỳ trước còn 12 triệu</b>\nĐầu ra 120 triệu − đầu vào 80 triệu − kỳ trước 12 triệu = <b>28 triệu</b> phải nộp, ghi chỉ tiêu [40]. Hạn nộp: ngày cuối cùng của tháng đầu quý sau (quý 1/2027: 30/04 trùng nghỉ lễ, lùi sang ngày làm việc tiếp theo).</div><p>Khai theo tháng là nguyên tắc; doanh nghiệp có doanh thu năm trước từ 50 tỷ đồng trở xuống được chọn khai theo quý (Điều 19 Thông tư 89/2026/TT-BTC).</p>\n<h2>Các bước nộp</h2>\n<ol><li>Lập tờ khai trên HTKK hoặc phần mềm kế toán, xuất file XML (hướng dẫn từng chỉ tiêu ở mục <a href=\"#ke-khai\">Kê khai thuế</a>).</li><li>Đăng nhập thuedientu.gdt.gov.vn bằng chữ ký số, nộp tờ khai.</li><li>Kiểm tra thông báo chấp nhận tờ khai qua email.</li><li>Nộp tiền thuế, ghi đúng mã chương, tiểu mục.</li></ol>",
+   "q": [
+    {
+     "q": "Thuế đầu ra 50 triệu, đầu vào được khấu trừ 65 triệu. Kết quả trên tờ khai:",
+     "o": [
+      "Nộp 15 triệu",
+      "Chỉ tiêu [43] còn được khấu trừ 15 triệu chuyển kỳ sau",
+      "Phải nộp 50 triệu"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "m": "C",
+   "cat": "thue-tncn",
+   "t": "Thuế TNCN từ tiền lương: tính, khấu trừ, quyết toán",
+   "min": 25,
+   "a": [
+    "dl",
+    "sv",
+    "moi"
+   ],
+   "s": "Giảm trừ gia cảnh mới, biểu 5 bậc, ví dụ tính tay và nghĩa vụ quyết toán năm.",
+   "lb": "TNCN",
+   "b": "<div class=\"je\">Thu nhập tính thuế = Tổng thu nhập − Thu nhập miễn thuế − Bảo hiểm bắt buộc − Giảm trừ gia cảnh</div>\n<p>Từ kỳ tính thuế 2026: giảm trừ bản thân <b>15,5 triệu/tháng</b>, mỗi người phụ thuộc <b>6,2 triệu/tháng</b>.</p>\n<div class=\"ex\"><b>Lương 35 triệu, đóng BH trên 20 triệu, 1 người phụ thuộc</b>\nBảo hiểm 10,5% × 20 triệu = 2,1 triệu.<br>Thu nhập tính thuế = 35 − 2,1 − 15,5 − 6,2 = 11,2 triệu.<br>Thuế = 10 × 5% + 1,2 × 10% = 0,5 + 0,12 = <b>620.000đ/tháng</b>.</div>\n<h2>Lao động thời vụ, không ký hợp đồng hoặc hợp đồng dưới 3 tháng</h2>\n<p>Trả từ 2 triệu đồng/lần trở lên thì khấu trừ 10% trên tổng thu nhập, trừ khi cá nhân làm cam kết 08/CK-TNCN đủ điều kiện.</p>\n<h2>Quyết toán</h2>\n<ul><li>Từ 01/7/2026, tổ chức trả lương khai số thuế đã khấu trừ theo quý trên mẫu 05/KK-TNCN (Điều 22 Thông tư 89/2026/TT-BTC).</li><li>Tổ chức trả thu nhập quyết toán thay hoặc quyết toán trên mẫu 05/QTT-TNCN.</li><li>Cá nhân có nhiều nguồn thu nhập, phải nộp thêm hoặc muốn hoàn thì tự quyết toán (02/QTT-TNCN).</li></ul>",
+   "q": [
+    {
+     "q": "Năm 2026, mức giảm trừ cho mỗi người phụ thuộc là:",
+     "o": [
+      "4,4 triệu/tháng",
+      "6,2 triệu/tháng",
+      "11 triệu/tháng"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "m": "C",
+   "cat": "thue-tndn",
+   "t": "Thuế TNDN: tạm nộp quý và quyết toán năm",
+   "min": 25,
+   "a": [
+    "dl",
+    "cdn",
+    "sv"
+   ],
+   "s": "Thu nhập tính thuế, chi phí được trừ, thuế suất theo quy mô và mẫu 03/TNDN.",
+   "lb": "03/TNDN",
+   "b": "<div class=\"je\">Thuế TNDN = (Doanh thu − Chi phí được trừ + Thu nhập khác − Lỗ được chuyển) × Thuế suất</div>\n<h2>Thuế suất theo Luật 67/2025/QH15</h2>\n<ul><li><b>Miễn thuế</b>: doanh nghiệp có tổng doanh thu năm từ 1 tỷ đồng trở xuống (Nghị định 141/2026/NĐ-CP, từ 01/01/2026), trừ trường hợp loại trừ.</li><li><b>15%</b>: tổng doanh thu năm trước liền kề không quá 3 tỷ đồng.</li><li><b>17%</b>: trên 3 tỷ đến 50 tỷ đồng.</li><li><b>20%</b>: còn lại. Mức 15%, 17% không áp dụng cho một số DN có quan hệ liên kết không đáp ứng điều kiện.</li></ul>\n<h2>Chi phí được trừ</h2>\n<p>Khoản chi thực tế phục vụ kinh doanh, có hóa đơn chứng từ hợp pháp, chi từ 5 triệu trở lên có chứng từ thanh toán không dùng tiền mặt. Các khoản như phạt vi phạm hành chính, chi không có chứng từ, khấu hao vượt khung… không được trừ.</p>\n<div class=\"ex\"><b>Doanh thu năm trước 2,8 tỷ; năm nay lợi nhuận kế toán 400 triệu, có 30 triệu tiền phạt chậm nộp</b>\nThu nhập tính thuế = 400 + 30 = 430 triệu → thuế 15% = <b>64,5 triệu</b>.</div>\n<p>Tạm nộp hằng quý chậm nhất ngày cuối cùng của tháng đầu quý sau (Điều 24 Nghị định 252/2026/NĐ-CP), tổng 4 quý không thấp hơn 80% số thuế quyết toán; thiếu quá mức này phải nộp tiền chậm nộp phần chênh lệch. Quyết toán năm trên mẫu 03/TNDN kèm báo cáo tài chính, xem cách lập ở mục <a href=\"#ke-khai\">Kê khai thuế</a>.</p>",
+   "q": [
+    {
+     "q": "Tiền phạt vi phạm hành chính về thuế khi quyết toán TNDN:",
+     "o": [
+      "Được tính vào chi phí được trừ",
+      "Không được trừ, phải cộng lại vào thu nhập tính thuế",
+      "Được trừ nếu có biên lai"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "m": "C",
+   "cat": "hoa-don",
+   "t": "Hóa đơn điện tử: lập, điều chỉnh, thay thế",
+   "min": 15,
+   "a": [
+    "dl",
+    "cdn"
+   ],
+   "s": "Thời điểm lập hóa đơn, xử lý khi sai sót và những lỗi dễ bị phạt.",
+   "lb": "HĐĐT",
+   "b": "<h2>Thời điểm lập hóa đơn</h2>\n<ul><li>Bán hàng: thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng, không phân biệt đã thu tiền hay chưa.</li><li>Cung cấp dịch vụ: thời điểm hoàn thành dịch vụ; thu tiền trước thì lập khi thu tiền.</li></ul>\n<h2>Khi hóa đơn sai</h2>\n<ul><li>Sai tên, địa chỉ người mua nhưng đúng mã số thuế: thông báo cho người mua, không phải lập lại.</li><li>Sai mã số thuế, số tiền, thuế suất, hàng hóa: lập hóa đơn điều chỉnh hoặc hóa đơn thay thế, ghi rõ thông tin hóa đơn bị sai.</li><li>Hóa đơn đã lập chưa gửi người mua: hủy và lập lại theo quy trình phần mềm.</li></ul>\n<div class=\"note\">Lập hóa đơn sai thời điểm là lỗi bị phạt phổ biến nhất. Cài lịch nhắc xuất hóa đơn ngay khi giao hàng hoặc nghiệm thu dịch vụ.</div>",
+   "q": [
+    {
+     "q": "Hóa đơn ghi sai thuế suất 8% thay vì 10% đã gửi cho khách. Xử lý:",
+     "o": [
+      "Bỏ qua",
+      "Lập hóa đơn điều chỉnh hoặc thay thế",
+      "Chỉ cần gọi điện báo khách"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "m": "C",
+   "cat": "ho-kinh-doanh",
+   "t": "Thuế hộ kinh doanh sau khi bỏ thuế khoán",
+   "min": 20,
+   "a": [
+    "cdn",
+    "moi",
+    "dl"
+   ],
+   "s": "Ngưỡng doanh thu 1 tỷ đồng không phải nộp thuế, tỷ lệ thuế theo ngành và nghĩa vụ kê khai từ 2026.",
+   "lb": "HKD",
+   "b": "<p>Từ <b>01/01/2026</b> hộ, cá nhân kinh doanh không còn nộp thuế khoán, không còn lệ phí môn bài; tự khai, tự tính, tự nộp theo doanh thu thực tế (Nghị quyết 198/2025/QH15, Nghị định 68/2026/NĐ-CP).</p>\n<h2>Theo mức doanh thu năm</h2>\n<ul><li><b>Từ 1 tỷ đồng trở xuống</b>: không phải nộp thuế GTGT và thuế TNCN (Nghị định 141/2026/NĐ-CP sửa đổi Nghị định 68/2026/NĐ-CP, áp dụng từ 01/01/2026). Vẫn ghi chép, thông báo doanh thu theo hướng dẫn.</li><li><b>Trên 1 tỷ đồng</b>: kê khai thuế GTGT và TNCN theo phương pháp áp dụng cho nhóm doanh thu của mình; bắt buộc dùng hóa đơn điện tử có mã hoặc khởi tạo từ máy tính tiền.</li></ul>\n<p>Hộ đã kê khai, nộp thuế đầu năm 2026 theo ngưỡng cũ 500 triệu mà doanh thu cả năm không vượt 1 tỷ thì được bù trừ hoặc hoàn lại số đã nộp.</p>\n<h2>Tỷ lệ % trên doanh thu theo ngành (tham khảo)</h2>\n<div class=\"scroll\"><table><thead><tr><th>Ngành</th><th>GTGT</th><th>TNCN</th></tr></thead><tbody>\n<tr><td>Phân phối, cung cấp hàng hóa</td><td>1%</td><td>0,5%</td></tr><tr><td>Dịch vụ, xây dựng không bao thầu nguyên vật liệu</td><td>5%</td><td>2%</td></tr><tr><td>Sản xuất, vận tải, dịch vụ gắn với hàng hóa</td><td>3%</td><td>1,5%</td></tr><tr><td>Hoạt động kinh doanh khác</td><td>2%</td><td>1%</td></tr></tbody></table></div>\n<div class=\"note\">Cách xác định doanh thu tính thuế TNCN và lựa chọn tính theo thu nhập phụ thuộc nhóm doanh thu, theo Nghị định 68/2026/NĐ-CP đã được sửa đổi bởi Nghị định 141/2026/NĐ-CP. Xem hướng dẫn khai ở mục <a href=\"#ke-khai\">Kê khai thuế</a>.</div>",
+   "q": [
+    {
+     "q": "Hộ bán tạp hóa có doanh thu năm 2026 là 850 triệu đồng:",
+     "o": [
+      "Phải nộp thuế khoán như cũ",
+      "Không phải nộp thuế GTGT và TNCN",
+      "Nộp lệ phí môn bài 1 triệu"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "m": "D",
+   "cat": "chu-doanh-nghiep",
+   "t": "5 con số chủ doanh nghiệp phải xem mỗi tháng",
+   "min": 12,
+   "a": [
+    "cdn"
+   ],
+   "s": "Không cần thành kế toán; chỉ cần đọc đúng 5 chỉ số này để ra quyết định.",
+   "lb": "5 CHỈ SỐ",
+   "b": "<ol><li><b>Tiền cuối kỳ và số tháng chi phí cố định nó trả được.</b> Dưới 2 tháng là báo động.</li><li><b>Biên lợi nhuận gộp</b> = (Doanh thu − Giá vốn) / Doanh thu. Giảm liên tục nghĩa là giá bán không theo kịp giá mua.</li><li><b>Số ngày thu tiền</b> = Phải thu / Doanh thu bình quân ngày. Tăng là khách đang chiếm vốn của bạn.</li><li><b>Số ngày tồn kho</b> = Hàng tồn / Giá vốn bình quân ngày.</li><li><b>Thuế phải nộp sắp tới</b>: GTGT, TNCN khấu trừ, tạm nộp TNDN. Để riêng một tài khoản, không tiêu vào tiền thuế.</li></ol>\n<div class=\"ex\"><b>Ví dụ</b>Doanh thu tháng 900 triệu, giá vốn 630 triệu → biên gộp 30%. Phải thu 540 triệu → khoảng 18 ngày doanh thu đang nằm ở khách hàng.</div>",
+   "q": [
+    {
+     "q": "Doanh thu 1 tỷ, giá vốn 750 triệu. Biên lợi nhuận gộp là:",
+     "o": [
+      "25%",
+      "75%",
+      "33%"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "m": "D",
+   "cat": "chu-doanh-nghiep",
+   "t": "Rủi ro thuế thường gặp và cách phòng",
+   "min": 15,
+   "a": [
+    "cdn",
+    "dl"
+   ],
+   "s": "Những lỗi khiến doanh nghiệp bị truy thu, phạt khi cơ quan thuế kiểm tra.",
+   "lb": "RỦI RO",
+   "b": "<ul><li><b>Mua hóa đơn, nhận hóa đơn từ DN bỏ trốn</b>: bị loại thuế đầu vào và chi phí, có thể bị xử lý hình sự. Tra cứu tình trạng mã số thuế nhà cung cấp trước khi giao dịch lớn.</li><li><b>Thanh toán tiền mặt hóa đơn từ 5 triệu</b>: mất quyền khấu trừ thuế GTGT và chi phí TNDN.</li><li><b>Xuất hóa đơn chậm</b>: phạt hành chính và bị ấn định doanh thu.</li><li><b>Chi phí lương không có hợp đồng, bảng chấm công</b>: bị loại chi phí.</li><li><b>Chủ DN rút tiền công ty dùng việc riêng</b>: có thể bị coi là thu nhập chịu thuế hoặc chi không được trừ.</li><li><b>Nộp tờ khai, nộp tiền trễ</b>: phạt chậm nộp tờ khai và tiền chậm nộp 0,03%/ngày.</li></ul>\n<div class=\"note\">Một buổi rà soát hồ sơ trước kỳ quyết toán thường rẻ hơn nhiều so với số tiền truy thu sau thanh tra. <a href=\"#lien-he\">Đăng ký rà soát</a>.</div>",
+   "q": [
+    {
+     "q": "Tiền chậm nộp thuế được tính theo mức:",
+     "o": [
+      "0,03%/ngày trên số tiền chậm nộp",
+      "1%/tháng",
+      "Cố định 2 triệu/lần"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "m": "A",
+   "cat": "sinh-vien",
+   "t": "Bài tập định khoản có lời giải: 8 nghiệp vụ một tháng",
+   "min": 25,
+   "a": [
+    "sv",
+    "moi",
+    "dl"
+   ],
+   "s": "Tự định khoản trước, bấm xem lời giải sau. Bộ bài sát thực tế doanh nghiệp thương mại nhỏ.",
+   "lb": "BÀI TẬP",
+   "b": "<p>Công ty TNHH Minh Long (ví dụ minh họa) kinh doanh thương mại, kê khai thuế GTGT theo phương pháp khấu trừ, hạch toán hàng tồn kho theo kê khai thường xuyên. Trong tháng 3 có các nghiệp vụ sau. Hãy tự định khoản trước khi mở lời giải.</p>\n<ol>\n<li>Chủ sở hữu góp vốn 300 triệu đồng bằng chuyển khoản.<details class=\"ans\"><summary>Xem lời giải</summary><div class=\"je\">Nợ 112    300.000.000\n    Có 4111   300.000.000</div></details></li>\n<li>Mua hàng hóa nhập kho giá chưa thuế 40 triệu, thuế GTGT 10%, chưa trả tiền người bán.<details class=\"ans\"><summary>Xem lời giải</summary><div class=\"je\">Nợ 156     40.000.000\nNợ 1331     4.000.000\n    Có 331    44.000.000</div></details></li>\n<li>Chuyển khoản trả hết nợ cho người bán ở nghiệp vụ 2.<details class=\"ans\"><summary>Xem lời giải</summary><div class=\"je\">Nợ 331     44.000.000\n    Có 112    44.000.000</div>Thanh toán qua ngân hàng nên thuế đầu vào 4 triệu đủ điều kiện khấu trừ.</details></li>\n<li>Xuất bán 60% lô hàng trên, giá bán chưa thuế 36 triệu, thuế GTGT 10%, khách chưa thanh toán.<details class=\"ans\"><summary>Xem lời giải</summary><div class=\"je\">Nợ 131     39.600.000\n    Có 511    36.000.000\n    Có 33311   3.600.000\n\nNợ 632     24.000.000   (60% × 40 triệu)\n    Có 156    24.000.000</div></details></li>\n<li>Mua máy tính xách tay dùng cho văn phòng, giá chưa thuế 32 triệu, thuế 10%, chuyển khoản.<details class=\"ans\"><summary>Xem lời giải</summary><div class=\"je\">Nợ 211     32.000.000\nNợ 1332     3.200.000\n    Có 112    35.200.000</div>Nguyên giá từ 30 triệu, dùng trên 1 năm nên ghi nhận là TSCĐ.</details></li>\n<li>Tiền điện văn phòng 2,2 triệu đã gồm thuế GTGT 10%, chuyển khoản.<details class=\"ans\"><summary>Xem lời giải</summary><div class=\"je\">Nợ 642      2.000.000\nNợ 1331       200.000\n    Có 112     2.200.000</div></details></li>\n<li>Tính lương phải trả nhân viên văn phòng 15 triệu.<details class=\"ans\"><summary>Xem lời giải</summary><div class=\"je\">Nợ 642     15.000.000\n    Có 334    15.000.000</div></details></li>\n<li>Khách hàng ở nghiệp vụ 4 chuyển khoản trả đủ tiền.<details class=\"ans\"><summary>Xem lời giải</summary><div class=\"je\">Nợ 112     39.600.000\n    Có 131    39.600.000</div></details></li>\n</ol>\n<div class=\"ex\"><b>Câu hỏi mở rộng</b>Cuối tháng, thuế GTGT phải nộp là bao nhiêu? <details class=\"ans\"><summary>Xem đáp án</summary>Đầu ra 3,6 triệu − đầu vào (4 + 3,2 + 0,2) = 7,4 triệu → không phải nộp, còn 3,8 triệu được khấu trừ chuyển kỳ sau.</details></div>",
+   "q": [
+    {
+     "q": "Ở nghiệp vụ 4, giá vốn hàng bán được ghi nhận là:",
+     "o": [
+      "36.000.000",
+      "24.000.000",
+      "39.600.000"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "m": "A",
+   "cat": "sinh-vien",
+   "t": "Viết CV và trả lời phỏng vấn vị trí kế toán",
+   "min": 15,
+   "a": [
+    "sv",
+    "moi"
+   ],
+   "s": "Bố cục CV kế toán, kỹ năng nên ghi, và các câu hỏi phỏng vấn hay gặp kèm gợi ý trả lời.",
+   "lb": "CV",
+   "b": "<h2>CV kế toán gọn trong 1 trang</h2>\n<ol><li><b>Mục tiêu</b>: 1–2 câu, nêu vị trí và loại hình doanh nghiệp muốn làm.</li><li><b>Học vấn</b>: chuyên ngành, điểm trung bình nếu tốt, khóa học ngắn hạn liên quan.</li><li><b>Kinh nghiệm, thực tập</b>: ghi việc cụ thể bằng động từ: lập phiếu thu chi, đối chiếu công nợ, nhập chứng từ trên MISA.</li><li><b>Kỹ năng</b>: Excel (SUMIFS, VLOOKUP, Pivot), phần mềm kế toán, HTKK, hóa đơn điện tử.</li><li><b>Chứng chỉ</b>: tin học, ngoại ngữ, chứng chỉ kế toán nếu có.</li></ol>\n<h2>Câu hỏi phỏng vấn hay gặp</h2>\n<details class=\"ans\"><summary>Thuế GTGT đầu vào được khấu trừ cần điều kiện gì?</summary>Có hóa đơn hợp pháp; hàng mua từ 5 triệu trở lên có chứng từ thanh toán không dùng tiền mặt; dùng cho hoạt động chịu thuế.</details>\n<details class=\"ans\"><summary>Cuối kỳ cần làm những bút toán nào?</summary>Khấu trừ thuế GTGT, trích khấu hao, phân bổ chi phí, kết chuyển doanh thu chi phí sang 911, tạm tính thuế TNDN, kết chuyển lãi lỗ sang 421.</details>\n<details class=\"ans\"><summary>Hạn nộp tờ khai thuế GTGT theo quý là khi nào?</summary>Ngày cuối cùng của tháng đầu tiên của quý tiếp theo.</details>\n<details class=\"ans\"><summary>Bạn xử lý thế nào khi số dư tiền gửi trên sổ lệch sổ phụ ngân hàng?</summary>Đối chiếu từng giao dịch, tìm khoản chưa ghi sổ hoặc ghi sai (phí ngân hàng, lãi tiền gửi, nhầm số tiền), điều chỉnh có chứng từ, không tự ý cân số.</details>\n<div class=\"note\">Mang theo một bộ bài tập đã tự làm (ví dụ bài tập định khoản trên trang này) để chứng minh khả năng thực hành.</div>",
+   "q": []
+  },
+  {
+   "id": "e3",
+   "m": "A",
+   "cat": "sinh-vien",
+   "t": "Bố cục báo cáo thực tập kế toán",
+   "min": 12,
+   "a": [
+    "sv"
+   ],
+   "s": "Ba chương chuẩn, nên chọn đề tài nào, cách xin số liệu và những lỗi khiến báo cáo bị trả lại.",
+   "lb": "THỰC TẬP",
+   "b": "<h2>Bố cục ba chương</h2>\n<ol><li><b>Chương 1 – Tổng quan doanh nghiệp</b>: lịch sử, ngành nghề, bộ máy quản lý, bộ máy kế toán, chế độ kế toán áp dụng (Thông tư 99 hay 133), hình thức ghi sổ, phần mềm.</li><li><b>Chương 2 – Thực trạng phần hành</b>: quy trình chứng từ, tài khoản sử dụng, ví dụ nghiệp vụ có số liệu, trích sổ sách.</li><li><b>Chương 3 – Nhận xét và kiến nghị</b>: ưu điểm, tồn tại, đề xuất cụ thể, khả thi.</li></ol>\n<h2>Chọn đề tài dễ có số liệu</h2>\n<ul><li>Kế toán vốn bằng tiền</li><li>Kế toán bán hàng và xác định kết quả kinh doanh</li><li>Kế toán tiền lương và các khoản trích theo lương</li><li>Kế toán thuế GTGT</li></ul>\n<div class=\"note\">Lưu ý từ năm 2026: doanh nghiệp đã chuyển từ Thông tư 200 sang Thông tư 99. Đừng chép báo cáo cũ còn ghi Thông tư 200 cho số liệu năm 2026.</div>",
+   "q": []
+  },
+  {
+   "id": "f1",
+   "m": "C",
+   "cat": "thue-tncn",
+   "t": "Đăng ký người phụ thuộc để giảm trừ gia cảnh",
+   "min": 12,
+   "a": [
+    "dl",
+    "moi"
+   ],
+   "s": "Ai được đăng ký, mức giảm trừ 6,2 triệu/tháng, mẫu tờ khai và nộp qua đâu.",
+   "lb": "NPT",
+   "b": "<p>Từ kỳ tính thuế 2026, mỗi người phụ thuộc được giảm trừ <b>6,2 triệu đồng/tháng</b>. Một người phụ thuộc chỉ được tính giảm trừ cho một người nộp thuế.</p>\n<h2>Ai có thể là người phụ thuộc</h2>\n<ul><li>Con dưới 18 tuổi; con từ 18 tuổi trở lên bị khuyết tật không có khả năng lao động; con đang học đại học, cao đẳng, trung cấp, nghề không có thu nhập hoặc thu nhập bình quân tháng không vượt mức quy định.</li><li>Vợ hoặc chồng, cha mẹ, cha mẹ vợ/chồng, và một số người thân khác mà người nộp thuế trực tiếp nuôi dưỡng, ngoài độ tuổi lao động hoặc không có khả năng lao động, thu nhập không vượt mức quy định.</li></ul>\n<h2>Thủ tục</h2>\n<ol><li>Người lao động khai mẫu đăng ký người phụ thuộc theo Thông tư 90/2026/TT-BTC về đăng ký thuế và nộp cho đơn vị trả lương.</li><li>Đơn vị tổng hợp, nộp cơ quan thuế để cấp mã số người phụ thuộc (hoặc dùng số định danh cá nhân).</li><li>Cá nhân tự quyết toán có thể đăng ký trực tiếp với cơ quan thuế.</li></ol>\n<div class=\"note\">Đăng ký muộn trong năm vẫn được giảm trừ từ tháng phát sinh nghĩa vụ nuôi dưỡng khi quyết toán. Kiểm tra mức thu nhập tối đa của người phụ thuộc theo văn bản hiện hành.</div>",
+   "q": [
+    {
+     "q": "Một người con có thể được tính giảm trừ cho:",
+     "o": [
+      "Cả bố và mẹ cùng lúc",
+      "Chỉ một người nộp thuế",
+      "Tối đa ba người"
+     ],
+     "c": 1
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "cats": [
+   {
+    "id": "thue-gtgt",
+    "n": "Thuế GTGT"
+   },
+   {
+    "id": "thue-tncn",
+    "n": "Thuế TNCN"
+   },
+   {
+    "id": "thue-tndn",
+    "n": "Thuế TNDN"
+   },
+   {
+    "id": "hoa-don",
+    "n": "Hóa đơn điện tử"
+   },
+   {
+    "id": "ho-kinh-doanh",
+    "n": "Hộ kinh doanh"
+   },
+   {
+    "id": "tt99",
+    "n": "Chế độ Thông tư 99"
+   },
+   {
+    "id": "ke-toan-tong-hop",
+    "n": "Kế toán tổng hợp"
+   },
+   {
+    "id": "luong-bao-hiem",
+    "n": "Lương – bảo hiểm"
+   },
+   {
+    "id": "chu-doanh-nghiep",
+    "n": "Chủ doanh nghiệp"
+   },
+   {
+    "id": "sinh-vien",
+    "n": "Góc sinh viên"
+   }
+  ],
+  "aud": [
+   {
+    "id": "moi",
+    "n": "Người chưa biết gì"
+   },
+   {
+    "id": "sv",
+    "n": "Sinh viên"
+   },
+   {
+    "id": "cdn",
+    "n": "Chủ doanh nghiệp"
+   },
+   {
+    "id": "dl",
+    "n": "Người đi làm"
+   }
+  ]
+ }
+}

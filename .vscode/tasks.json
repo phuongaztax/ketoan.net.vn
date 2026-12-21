@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Chạy website (PHP, cổng 8000)",
+      "type": "shell",
+      "command": "php -S localhost:8000",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    { "label": "Kiểm tra lỗi cú pháp JS", "type": "shell", "command": "npm run check", "problemMatcher": [] },
+    { "label": "Kiểm tra lỗi cú pháp PHP", "type": "shell", "command": "npm run check:php", "problemMatcher": [] },
+    { "label": "Tạo lại nội dung mặc định cho trang quản trị", "type": "shell", "command": "npm run defaults", "problemMatcher": [] },
+    { "label": "Đóng gói để tải lên hosting (dist/)", "type": "shell", "command": "npm run zip", "problemMatcher": [] }
+  ]
+}

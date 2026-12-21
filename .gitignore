@@ -1,0 +1,8 @@
+# Dữ liệu thật trên hosting / khi chạy thử – không đưa lên git
+data/
+uploads/
+dist/
+node_modules/
+*.zip
+.DS_Store
+Thumbs.db

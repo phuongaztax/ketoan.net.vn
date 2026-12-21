@@ -1,0 +1,16 @@
+{
+  "name": "ketoan-net-vn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website và app học kế toán, kê khai thuế ketoan.net.vn (HTML/CSS/JS thuần + PHP, không cần database)",
+  "scripts": {
+    "dev": "php -S localhost:8000",
+    "check": "node --check assets/js/app.js && node --check admin-noidung.js && node --check sw.js && node --check tools/tao-noi-dung-mac-dinh.js && echo JS OK",
+    "check:php": "php -l common.php && php -l admin.php && php -l api.php && php -l content.php && php -l download.php && php -l student.php",
+    "defaults": "node tools/tao-noi-dung-mac-dinh.js",
+    "zip": "node tools/dong-goi.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}

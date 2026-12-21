@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin.php
+Disallow: /student.php
+Disallow: /download.php
+Disallow: /data/
+Disallow: /uploads/
+
+Sitemap: https://ketoan.net.vn/sitemap.xml
