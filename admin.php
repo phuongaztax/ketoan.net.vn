@@ -20,6 +20,13 @@ $err = '';
 
 function go(string $to, string $m = ''): void { if ($m) $_SESSION['msg'] = $m; header("Location: admin.php$to"); exit; }
 function check_csrf(): void { if (!hash_equals($_SESSION['csrf'] ?? '', $_POST['csrf'] ?? '')) { http_response_code(400); exit('Phiên làm việc hết hạn, hãy tải lại trang.'); } }
+// Dấu vân tay mật khẩu: đổi mật khẩu thì mọi phiên đăng nhập cũ tự hết hiệu lực
+function pw_mark(string $hash): string { return hash('sha256', 'ktnv|' . $hash); }
+function start_admin(string $user, string $hash): void {
+  session_regenerate_id(true);
+  $_SESSION['admin'] = $user; $_SESSION['pw'] = pw_mark($hash); $_SESSION['t0'] = $_SESSION['seen'] = time();
+  $_SESSION['csrf'] = bin2hex(random_bytes(16));
+}
 function ip(): string { return $_SERVER['REMOTE_ADDR'] ?? '0'; }
 
 // ---- Tạo tài khoản lần đầu ----
@@ -32,7 +39,9 @@ if (!$acct) {
     elseif ($p !== ($_POST['pass2'] ?? '')) $err = 'Hai lần nhập mật khẩu không khớp.';
     else {
       with_lock(function () use ($u, $p) { if (!read_json('admin.json', [])) write_json('admin.json', ['user' => $u, 'hash' => password_hash($p, PASSWORD_DEFAULT)]); });
-      session_regenerate_id(true); $_SESSION['admin'] = $u;
+      $acct = read_json('admin.json', []);
+      if (!hash_equals($acct['user'], $u) || !password_verify($p, $acct['hash'])) go('');
+      start_admin($u, $acct['hash']);
       go('', 'Đã tạo tài khoản quản trị. Từ giờ trang này chỉ còn màn hình đăng nhập.');
     }
   }
@@ -52,6 +61,20 @@ if (!$acct) {
 // ---- Đăng xuất ----
 if ($a === 'logout') { $_SESSION = []; session_destroy(); go(''); }
 
+// ---- Phiên hết hạn: không dùng 4 giờ, quá 12 giờ, hoặc mật khẩu đã đổi ----
+if (!empty($_SESSION['admin'])) {
+  $now = time();
+  if ($now - ($_SESSION['seen'] ?? 0) > 4 * 3600 || $now - ($_SESSION['t0'] ?? 0) > 12 * 3600 || !hash_equals(pw_mark($acct['hash']), $_SESSION['pw'] ?? '')) {
+    $_SESSION = ['csrf' => bin2hex(random_bytes(16))]; $csrf = $_SESSION['csrf'];
+    session_regenerate_id(true);
+    if ($_SERVER['REQUEST_METHOD'] === 'POST' && str_starts_with((string)($_POST['act'] ?? ''), 'content_')) {
+      header('Content-Type: application/json; charset=utf-8');
+      echo json_encode(['ok' => false, 'msg' => 'Phiên đăng nhập đã hết hạn, chưa lưu được. Hãy đăng nhập lại ở thẻ khác, chép nội dung đang sửa rồi tải lại trang.'], JSON_UNESCAPED_UNICODE); exit;
+    }
+    if ($_SERVER['REQUEST_METHOD'] === 'POST') go('');
+  } else $_SESSION['seen'] = $now;
+}
+
 // ---- Đăng nhập ----
 if (empty($_SESSION['admin'])) {
   if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -61,13 +84,14 @@ if (empty($_SESSION['admin'])) {
       $att = array_filter($att, fn($r) => $now - $r['t'] < 900);
       $mine = array_values(array_filter($att, fn($r) => $r['k'] === $k));
       if (count($mine) >= 5) { write_json('login.json', array_values($att)); return true; }
-      $ok = hash_equals($acct['user'], $_POST['user'] ?? '') && password_verify($_POST['pass'] ?? '', $acct['hash']);
+      $passOk = password_verify((string)($_POST['pass'] ?? ''), $acct['hash']); // luôn kiểm tra để thời gian trả lời không lộ tên đăng nhập
+      $ok = hash_equals($acct['user'], (string)($_POST['user'] ?? '')) && $passOk;
       if (!$ok) $att[] = ['k' => $k, 't' => $now];
       write_json('login.json', array_values($att));
       return false;
     });
     if ($locked) $err = 'Sai quá 5 lần. Vui lòng thử lại sau 15 phút.';
-    elseif (!empty($ok)) { session_regenerate_id(true); $_SESSION['admin'] = $acct['user']; go(''); }
+    elseif (!empty($ok)) { start_admin($acct['user'], $acct['hash']); go(''); }
     else $err = 'Sai tên đăng nhập hoặc mật khẩu.';
   }
   page('Đăng nhập quản trị', function () use ($csrf, $err) { ?>
@@ -164,8 +188,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $p = $_POST['pass'] ?? '';
     if (!password_verify($_POST['old'] ?? '', $acct['hash'])) go('?a=pw', 'Lỗi: mật khẩu hiện tại không đúng.');
     if (strlen($p) < 10 || $p !== ($_POST['pass2'] ?? '')) go('?a=pw', 'Lỗi: mật khẩu mới tối thiểu 10 ký tự và hai lần nhập phải khớp.');
-    with_lock(function () use ($acct, $p) { write_json('admin.json', ['user' => $acct['user'], 'hash' => password_hash($p, PASSWORD_DEFAULT)]); });
-    go('', 'Đã đổi mật khẩu.');
+    $hash = password_hash($p, PASSWORD_DEFAULT);
+    with_lock(function () use ($acct, $hash) { write_json('admin.json', ['user' => $acct['user'], 'hash' => $hash]); });
+    start_admin($acct['user'], $hash);
+    go('', 'Đã đổi mật khẩu. Các thiết bị khác đã bị đăng xuất.');
   }
   go('');
 }

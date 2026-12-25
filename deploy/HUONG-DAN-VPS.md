@@ -34,6 +34,8 @@ www.ketoan.net.vn {
 
 ## Sao lưu
 
+Tự động mỗi ngày: `/etc/cron.d/ketoannet-backup` chạy `/usr/local/sbin/ketoannet-backup`, lưu vào `/root/backup-ketoannet/`, giữ 14 bản. Sao lưu tay trước khi sửa lớn:
+
 ```
 tar czf /root/ketoannet-data-$(date +%F).tgz -C /opt/ketoannet data uploads
 ```

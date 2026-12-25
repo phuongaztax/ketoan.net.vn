@@ -68,15 +68,16 @@ if ($a === 'register') {
   $r = with_lock(function () use ($name, $phone, $pass, $in) {
     $att = read_json('reg.json', []); $now = time(); $k = hash('sha256', ip_addr());
     $att = array_values(array_filter($att, fn($x) => $now - $x['t'] < 3600));
-    if (count(array_filter($att, fn($x) => $x['k'] === $k)) >= 5) return 'Tạo quá nhiều tài khoản từ một mạng. Vui lòng thử lại sau 1 giờ.';
+    if (count(array_filter($att, fn($x) => $x['k'] === $k)) >= 10) return 'Thử quá nhiều lần từ một mạng. Vui lòng thử lại sau 1 giờ.';
+    // Tính cả lần thử không thành công, để không dò được số điện thoại nào đã có tài khoản
+    $att[] = ['k' => $k, 't' => $now]; write_json('reg.json', $att);
     $st = read_json('students.json', []);
     foreach ($st as $u) if ($u['phone'] === $phone) return 'Số điện thoại này đã có tài khoản. Hãy chọn Đăng nhập.';
     if (count($st) >= 20000) return 'Hệ thống tạm đầy, vui lòng liên hệ trung tâm.';
     $id = bin2hex(random_bytes(8));
     $st[$id] = ['name' => $name, 'phone' => $phone, 'hash' => password_hash($pass, PASSWORD_DEFAULT), 'created' => date('c'), 'seen' => date('c'),
                 'progress' => clean_progress($in['progress'] ?? [])];
-    $att[] = ['k' => $k, 't' => $now];
-    write_json('students.json', $st); write_json('reg.json', $att);
+    write_json('students.json', $st);
     return ['id' => $id, 'u' => $st[$id]];
   });
   if (is_string($r)) out(['ok' => false, 'msg' => $r]);
@@ -87,12 +88,15 @@ if ($a === 'register') {
 if ($a === 'login') {
   $phone = phone_norm($in['phone'] ?? ''); $pass = (string)($in['pass'] ?? '');
   $r = with_lock(function () use ($phone, $pass, $in) {
-    $att = read_json('hvlogin.json', []); $now = time(); $k = hash('sha256', ip_addr() . '|' . $phone);
+    $att = read_json('hvlogin.json', []); $now = time(); $k = hash('sha256', ip_addr() . '|' . $phone); $ik = hash('sha256', ip_addr());
     $att = array_values(array_filter($att, fn($x) => $now - $x['t'] < 900));
     if (count(array_filter($att, fn($x) => $x['k'] === $k)) >= 5) { write_json('hvlogin.json', $att); return 'Sai quá 5 lần. Vui lòng thử lại sau 15 phút.'; }
+    // Một mạng thử nhiều số khác nhau (dò mật khẩu hàng loạt)
+    if (count(array_filter($att, fn($x) => ($x['i'] ?? '') === $ik)) >= 20) { write_json('hvlogin.json', $att); return 'Sai quá nhiều lần từ mạng này. Vui lòng thử lại sau 15 phút.'; }
     $st = read_json('students.json', []); $id = null;
     foreach ($st as $i => $u) if ($u['phone'] === $phone) { $id = $i; break; }
-    if (!$id || !password_verify($pass, $st[$id]['hash'])) { $att[] = ['k' => $k, 't' => $now]; write_json('hvlogin.json', $att); return 'Sai số điện thoại hoặc mật khẩu.'; }
+    if (!$id) password_hash($pass === '' ? 'x' : str_replace("\0", '', $pass), PASSWORD_DEFAULT); // tốn thời gian như khi có tài khoản
+    if (!$id || !password_verify($pass, $st[$id]['hash'])) { $att[] = ['k' => $k, 'i' => $ik, 't' => $now]; write_json('hvlogin.json', $att); return 'Sai số điện thoại hoặc mật khẩu.'; }
     $st[$id]['progress'] = merge_progress($st[$id]['progress'] ?? [], $in['progress'] ?? []);
     $st[$id]['seen'] = date('c');
     write_json('students.json', $st);

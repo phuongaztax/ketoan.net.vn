@@ -25,7 +25,7 @@ DirectoryIndex index.html
 RedirectMatch 404 "^/(\.git|\.vscode|deploy|tools|dist|node_modules)(/|$)"
 
 # Chặn file không dành cho người xem: file ẩn, dữ liệu mặc định, hướng dẫn, tài liệu nội bộ
-<FilesMatch "^(\.|noi-dung-mac-dinh\.json$|package(-lock)?\.json$|.*\.(md|txt|lock|tmp|log|zip)$)">
+<FilesMatch "^(\.|common\.php$|noi-dung-mac-dinh\.json$|package(-lock)?\.json$|.*\.(md|txt|lock|tmp|log|zip)$)">
   <IfModule mod_authz_core.c>
     Require all denied
   </IfModule>
@@ -49,6 +49,13 @@ RedirectMatch 404 "^/(\.git|\.vscode|deploy|tools|dist|node_modules)(/|$)"
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # Trình duyệt luôn dùng HTTPS cho tên miền này
+  Header always set Strict-Transport-Security "max-age=31536000"
+  # Không cho web khác nhúng trang vào khung để lừa bấm
+  Header always set X-Frame-Options "DENY"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  # Chỉ tải mã, ảnh, phông từ chính web và Google Fonts. Muốn nhúng dịch vụ ngoài (Analytics, chat, YouTube...) phải thêm tên miền vào đây.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
   # sw.js không được lưu đệm lâu, để app trên điện thoại nhận bản mới
   <Files "sw.js">
     Header set Cache-Control "no-cache"

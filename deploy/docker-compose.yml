@@ -12,3 +12,10 @@ services:
       - ./uploads:/var/www/html/uploads
       - ./sessions:/tmp/sessions
     mem_limit: 256m
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"

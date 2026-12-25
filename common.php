@@ -2,6 +2,9 @@
 // Cấu hình và hàm dùng chung cho api.php, download.php, admin.php
 declare(strict_types=1);
 date_default_timezone_set('Asia/Ho_Chi_Minh');
+ini_set('display_errors', '0');          // không để lộ đường dẫn, mã nguồn khi có lỗi (lỗi vẫn ghi vào log)
+ini_set('log_errors', '1');
+ini_set('session.use_strict_mode', '1'); // không nhận mã phiên do người khác tự đặt
 
 const DATA_DIR = __DIR__ . '/data';
 const UP_DIR   = __DIR__ . '/uploads';
@@ -33,14 +36,22 @@ function read_json(string $name, $default) {
   $f = DATA_DIR . "/$name";
   if (!is_file($f)) return $default;
   $j = json_decode((string)file_get_contents($f), true);
-  return is_array($j) ? $j : $default;
+  if (is_array($j)) return $j;
+  // File chỉ dùng đếm lần thử thì bỏ qua được. File dữ liệu hỏng thì phải dừng: nếu coi như rỗng,
+  // lần lưu sau sẽ xóa sạch dữ liệu, hoặc admin.php mở lại màn hình tạo tài khoản cho người lạ.
+  if (in_array($name, ['login.json', 'reg.json', 'hvlogin.json'], true)) return $default;
+  http_response_code(500);
+  throw new RuntimeException("File dữ liệu $name bị hỏng, hãy khôi phục từ bản sao lưu.");
 }
 
 function write_json(string $name, $data): void {
   $f = DATA_DIR . "/$name";
   $tmp = $f . '.' . bin2hex(random_bytes(4)) . '.tmp';
-  file_put_contents($tmp, json_encode($data, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX);
-  rename($tmp, $f);
+  $s = json_encode($data, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_INVALID_UTF8_SUBSTITUTE | JSON_THROW_ON_ERROR);
+  // Ghi thiếu (đầy ổ đĩa...) thì giữ nguyên file cũ
+  if (@file_put_contents($tmp, $s, LOCK_EX) !== strlen($s)) { @unlink($tmp); http_response_code(500); throw new RuntimeException("Không ghi được $name."); }
+  @chmod($tmp, 0600);
+  if (!rename($tmp, $f)) { @unlink($tmp); http_response_code(500); throw new RuntimeException("Không ghi được $name."); }
 }
 
 // Chạy $fn trong khóa file để tránh hai người ghi docs.json cùng lúc
