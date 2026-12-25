@@ -1,6 +1,6 @@
 // Service worker: cho phép cài app và mở lại khi mất mạng.
-const V = 'ktnv-v2'; // Đổi số phiên bản khi muốn xóa bộ nhớ đệm cũ trên máy học viên
-const CORE = ['./', 'index.html', 'assets/css/style.css', 'assets/js/app.js', 'assets/img/logo.png', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const V = 'ktnv-v4'; // Đổi số phiên bản khi muốn xóa bộ nhớ đệm cũ trên máy học viên
+const CORE = ['./', 'index.html', 'assets/css/style.css', 'assets/js/app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'assets/img/hero.webp'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

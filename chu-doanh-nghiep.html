@@ -1,0 +1,2042 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="briefing">
+  <title>Phân Tích Liên Ngành VBHN 123/2026/VBHN-NĐ-NHNN về Thanh Toán Không Dùng Tiền Mặt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Phân tích Văn bản hợp nhất 123/2026/VBHN-NĐ-NHNN về thanh toán không dùng tiền mặt: điểm mới từ 01/3/2027, việc doanh nghiệp cần tuân thủ, chính sách kế toán và bảng tự kiểm.">
+  <link rel="canonical" href="https://ketoan.net.vn/chu-doanh-nghiep.html">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <script>
+  // Biểu tượng dùng trong trang (không tải từ web ngoài) và lưu tiến độ tự kiểm ngay trên trình duyệt người xem
+  (function(){
+    var P={download:'<path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/>','rotate-ccw':'<path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/>',check:'<path d="m5 12 5 5 9-10"/>'};
+    window.lucide={createIcons:function(){document.querySelectorAll('i[data-lucide]').forEach(function(i){
+      var p=P[i.dataset.lucide];if(!p)return;var t=document.createElement('template');
+      t.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="'+(i.getAttribute('style')||'')+'">'+p+'</svg>';i.replaceWith(t.content)})}};
+    var K='ktnv-tu-kiem-vbhn123';
+    window.notebookAppApi={getAppState:function(){return JSON.parse(localStorage.getItem(K)||'null')},setAppState:function(v){localStorage.setItem(K,JSON.stringify(v))}};
+  })();
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --button-border: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --on-secondary: #ffffff;
+      --secondary-container: #e3eef2;
+      --tertiary: #785008;
+      --tag-bg: #f5e6c4;
+      --error: #b42318;
+      --on-error: #ffffff;
+      --error-bg: #fdecec;
+
+      /* Semantic */
+      --positive: #2b6e52;
+      --positive-bg: #e7f3ee;
+      --warning: #9a5b00;
+      --warning-bg: #fbf1dc;
+      --focus: #1f4e5f;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Be Vietnam Pro', system-ui, sans-serif;
+      --font-body: 'Be Vietnam Pro', system-ui, sans-serif;
+      --font-label: 'Be Vietnam Pro', system-ui, sans-serif;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+      --badge-radius: 2px;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.06em;
+
+      /* Narrative Type Scale */
+      --display-size: clamp(2.125rem, 1.4rem + 2.8vw, 3.5rem);
+      --headline-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.25rem);
+      --subhead-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.1vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1180px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Dossier bars & section headers */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .dossier-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      display: inline-block;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      line-height: 1.3;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* Typography */
+    h1.title {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.1;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-md) 0;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      color: var(--secondary);
+      line-height: 1.45;
+      margin: 0 0 var(--space-lg) 0;
+      max-width: 72ch;
+    }
+    h2.section-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.16;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm) 0;
+    }
+    h3.card-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs) 0;
+    }
+    p.prose {
+      max-width: 68ch;
+      margin: 0 0 var(--space-md) 0;
+      color: var(--on-surface);
+    }
+    .section-lead {
+      font-size: 1.0625rem;
+      font-weight: 500;
+      color: var(--secondary);
+      max-width: 72ch;
+      margin: 0 0 var(--space-lg) 0;
+    }
+
+    /* Quick jump nav */
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding: var(--space-sm) 0;
+      border-top: 1px solid var(--outline-variant);
+      border-bottom: 1px solid var(--outline-variant);
+      margin-bottom: var(--space-md);
+    }
+    .nav-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border: 1px solid var(--button-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-chip:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .nav-chip .idx {
+      color: var(--secondary);
+      font-weight: 600;
+    }
+
+    /* Adaptive Card Grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .card-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+    .card-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    /* Figure cards */
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-xs);
+    }
+    .figure-card .fig-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      letter-spacing: 0.04em;
+    }
+    .figure-card .value {
+      font-family: var(--font-headline);
+      font-size: clamp(1.625rem, 1.3rem + 1.1vw, 2.25rem);
+      font-weight: 600;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--secondary);
+      line-height: 1.15;
+    }
+    .figure-card .fig-note {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.45;
+    }
+
+    /* Aside / methodology callout */
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+    }
+    .aside-box-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Tags & badges */
+    .tag {
+      display: inline-block;
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.125rem var(--space-sm);
+      border-radius: var(--rounded);
+      background: var(--tag-bg);
+      color: var(--tertiary);
+      line-height: 1.4;
+    }
+    .tag-slate {
+      background: var(--secondary-container);
+      color: var(--secondary);
+    }
+    .tag-danger {
+      background: var(--error-bg);
+      color: var(--error);
+    }
+    .tag-positive {
+      background: var(--positive-bg);
+      color: var(--positive);
+    }
+
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      background: var(--surface-container);
+      padding: 0.1875rem 0.45rem;
+      border-radius: var(--badge-radius);
+      display: inline-block;
+    }
+
+    /* Timeline SVG Panel */
+    .viz-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .viz-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-sm);
+    }
+    .viz-sub {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .svg-scroll-wrap {
+      width: 100%;
+      overflow-x: auto;
+      padding-bottom: var(--space-xs);
+    }
+    .timeline-svg {
+      width: 100%;
+      min-width: 720px;
+      height: auto;
+      min-height: 190px;
+      display: block;
+    }
+    .flow-svg {
+      width: 100%;
+      min-width: 680px;
+      height: auto;
+      min-height: 290px;
+      display: block;
+    }
+
+    /* Professor Panel Cards */
+    .prof-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: 3px solid var(--secondary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .prof-card.econ { border-top-color: var(--data-1); }
+    .prof-card.fin { border-top-color: var(--data-2); }
+    .prof-card.law { border-top-color: var(--data-4); }
+
+    .prof-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-sm);
+    }
+    .prof-role {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--tertiary);
+    }
+    .prof-thesis {
+      font-weight: 600;
+      color: var(--secondary);
+      font-size: 0.96875rem;
+      line-height: 1.45;
+    }
+    .prof-points {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .prof-points li {
+      font-size: 0.9375rem;
+      line-height: 1.55;
+    }
+
+    /* Filter controls */
+    .control-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .filter-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border: 1px solid var(--button-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .filter-btn:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .filter-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Tables */
+    .table-wrap {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      overflow-x: auto;
+    }
+    table.brief-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      min-width: 680px;
+    }
+    table.brief-table thead th {
+      text-align: left;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--on-surface);
+      background: var(--surface-container);
+      padding: var(--space-md);
+      border-bottom: var(--section-rule);
+      vertical-align: bottom;
+    }
+    table.brief-table tbody td {
+      padding: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    table.brief-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    table.brief-table tbody tr:hover {
+      background: var(--background);
+    }
+    .num-col {
+      font-variant-numeric: lining-nums tabular-nums;
+      white-space: nowrap;
+      font-family: var(--font-label);
+      font-weight: 600;
+      color: var(--secondary);
+    }
+
+    /* Key Takeaways 7-item list */
+    .takeaway-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .takeaway-item {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .takeaway-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .takeaway-item h3 {
+      font-family: var(--font-headline);
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin: var(--space-xs) 0 0 0;
+      line-height: 1.3;
+    }
+    .takeaway-item p {
+      margin: 0;
+      font-size: 0.9375rem;
+      color: var(--on-surface-variant);
+      line-height: 1.55;
+    }
+
+    /* Compliance & Accounting cards */
+    .card-wrapper { container-type: inline-size; }
+    .pillar-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .pillar-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .pillar-card ul {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .pillar-card li {
+      font-size: 0.9375rem;
+      line-height: 1.55;
+    }
+    .policy-box {
+      background: var(--surface-container);
+      border-left: 3px solid var(--secondary);
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.875rem;
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+    }
+
+    /* Interactive Planner & Checklist */
+    .planner-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    .planner-controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--on-surface);
+    }
+    .field-select, .field-input {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      padding-right: var(--space-xl);
+      border: 1px solid var(--button-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+    }
+    .field-input {
+      padding-right: var(--space-md);
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 1px solid var(--primary);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary:hover {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--button-border);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+
+    .readiness-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+      gap: var(--space-md);
+      background: var(--surface-container);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      border-top: var(--section-rule);
+    }
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--surface-container-high);
+      border-radius: var(--badge-radius);
+      overflow: hidden;
+      margin-top: var(--space-xs);
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--secondary);
+      width: 0%;
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    .checklist-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .check-item {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: var(--space-md);
+      align-items: start;
+      padding: var(--space-md);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      background: var(--background);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-item.checked {
+      background: var(--positive-bg);
+      border-color: var(--positive);
+    }
+    .check-box-btn {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      min-height: 24px;
+      margin-top: 2px;
+      border: 1.5px solid var(--outline);
+      border-radius: var(--badge-radius);
+      background: var(--surface-container-low);
+      color: var(--on-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+    }
+    .check-item.checked .check-box-btn {
+      background: var(--positive);
+      border-color: var(--positive);
+    }
+    .check-hit-area {
+      min-width: 44px;
+      min-height: 44px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+    .check-body {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .check-title {
+      font-weight: 600;
+      color: var(--on-surface);
+      cursor: pointer;
+    }
+    .check-desc {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.5;
+    }
+    .check-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-top: var(--space-xs);
+    }
+    .inline-status {
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      color: var(--secondary);
+      min-height: 1.25rem;
+    }
+
+    /* Collapsible details */
+    details.inline-detail {
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-sm);
+    }
+    details.inline-detail summary {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      cursor: pointer;
+      padding: var(--space-xs) 0;
+      list-style: none;
+    }
+    details.inline-detail summary::-webkit-details-marker { display: none; }
+
+    /* Reveal animation */
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal-section.pending {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+
+    /* Footer */
+    footer.dossier-footer {
+      border-top: var(--section-rule);
+      padding-top: var(--space-lg);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    @container (min-width: 520px) {
+      .split-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        gap: var(--space-md);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md) var(--space-sm) var(--space-2xl);
+        gap: var(--space-lg);
+      }
+      .figure-card, .prof-card, .pillar-card, .planner-panel, .viz-panel {
+        padding: var(--space-md);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+  <style>
+    /* Đầu trang và chân trang của ketoan.net.vn */
+    .kz{font:600 15px/1.5 'Be Vietnam Pro',system-ui,sans-serif;background:#fff;border-bottom:1px solid #e2e6ef}
+    .kz a{color:#121826;text-decoration:none}
+    .kz-w{max-width:1240px;margin:auto;padding:0 18px}
+    .kz-h{display:flex;align-items:center;gap:16px;min-height:66px}
+    .kz-h .ten{font-size:24px;font-weight:800;color:#1747d1;white-space:nowrap}
+    .kz-h .hot{margin-left:auto;background:#ffd21f;padding:4px 12px;border-radius:99px;white-space:nowrap}
+    .kz-h button{display:none;min-height:44px;padding:0 18px;border:2px solid #1747d1;border-radius:10px;background:#fff;color:#1747d1;font-weight:600;cursor:pointer}
+    .kz nav{display:flex;border-top:1px solid #e2e6ef}
+    .kz nav a{white-space:nowrap;padding:0 8px;min-height:48px;display:flex;align-items:center;border-bottom:3px solid transparent}
+    .kz nav a.on{color:#1747d1;border-color:#1747d1}
+    .kz nav .reg{margin:5px 0 5px auto;min-height:38px;background:#e5383b;color:#fff;border:0;border-radius:8px}
+    .kz-f{border:0;background:#121826;color:#c9d0e2;font-weight:400;font-size:14px;padding:22px 0;margin-top:32px}
+    .kz-f a{color:#fff}
+    @media(max-width:1260px){.kz nav a{font-size:14px;padding:0 7px}}
+    @media(max-width:1100px){.kz-h button{display:block}.kz nav{display:none;flex-direction:column;padding-bottom:12px}.kz nav.open{display:flex}.kz nav .reg{margin:8px 0 0}}
+    @media(max-width:420px){.kz-h .ten{font-size:19px}.kz-h .hot{display:none}.kz-h button{margin-left:auto}.kz-h{gap:8px}.kz-h .hot{font-size:13px;padding:4px 9px}}
+    @media print{.kz{display:none}}
+  </style>
+</head>
+<body>
+  <div class="kz"><div class="kz-w">
+    <div class="kz-h"><a class="ten" href="index.html" aria-label="Dạy kèm kế toán – về trang chủ">DẠY KÈM KẾ TOÁN</a><a class="hot" href="tel:0901455988">0901 455 988</a><button type="button" aria-expanded="false" aria-controls="kz-nav" onclick="this.setAttribute('aria-expanded',document.getElementById('kz-nav').classList.toggle('open'))">Menu</button></div>
+    <nav id="kz-nav" aria-label="Menu chính">
+<a href="index.html#home">Trang chủ</a>
+<a href="index.html#khoa-hoc">Khóa học</a>
+<a href="index.html#luyen">Ôn tập</a>
+<a href="index.html#dich-vu">Dịch vụ</a>
+<a href="index.html#ke-khai">Kê khai thuế</a>
+<a href="index.html#lich-thue">Lịch nộp thuế</a>
+<a href="index.html#van-ban-luat">Văn bản luật</a>
+<a href="index.html#bieu-mau">Biểu mẫu</a>
+<a href="chu-doanh-nghiep.html" class="on" aria-current="page">Chủ doanh nghiệp</a>
+<a href="index.html#lien-he" class="reg">Đăng ký kèm 1-1</a>
+</nav>
+  </div></div>
+  <main class="page-grid">
+
+    <!-- HEADER / MASTHEAD -->
+    <header>
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">HỒ SƠ CHUYÊN ĐỀ</span>
+          <span class="dossier-meta">VBHN 123/2026/VBHN-NĐ-NHNN · BAN HÀNH 18/12/2026</span>
+        </div>
+        <span class="dossier-meta">HIỆU LỰC SỬA ĐỔI: 01/03/2027</span>
+      </div>
+
+      <h1 class="title">Giải Mã Văn Bản Hợp Nhất Về Thanh Toán Không Dùng Tiền Mặt</h1>
+      <p class="standfirst">
+        Phân tích liên ngành từ góc nhìn Kinh tế học, Tài chính – Ngân hàng và Luật Kinh tế về Văn bản hợp nhất số 123/2026/VBHN-NĐ-NHNN (hợp nhất Nghị định 52/2024/NĐ-CP và Nghị định 436/2026/NĐ-CP), lộ trình tuân thủ cho doanh nghiệp Việt Nam và hoạch định chính sách kế toán trước mốc 01/03/2027.
+      </p>
+
+      <nav class="quick-nav" aria-label="Điều hướng nhanh các phần phân tích">
+        <button type="button" class="nav-chip" onclick="scrollToSection('sec-panel')"><span class="idx">01</span> Ba góc nhìn</button>
+        <button type="button" class="nav-chip" onclick="scrollToSection('sec-takeaways')"><span class="idx">02</span> Điểm cần nhớ &amp; So sánh</button>
+        <button type="button" class="nav-chip" onclick="scrollToSection('sec-compliance')"><span class="idx">03</span> Tuân thủ Doanh nghiệp</button>
+        <button type="button" class="nav-chip" onclick="scrollToSection('sec-accounting')"><span class="idx">04</span> Chính sách Kế toán</button>
+        <button type="button" class="nav-chip" onclick="scrollToSection('sec-planner')"><span class="idx">05</span> Tự kiểm trước 01/3/2027</button>
+      </nav>
+    </header>
+
+    <!-- KEY HEADLINE FIGURES -->
+    <section aria-label="Các chỉ số pháp lý then chốt">
+      <div class="card-grid">
+        <article class="figure-card">
+          <span class="fig-label">Mốc hiệu lực Nghị định 436/2026</span>
+          <div class="value">01/03/2027</div>
+          <div class="fig-note">Bổ sung, sửa đổi NĐ 52/2024/NĐ-CP (hiệu lực từ 01/07/2024). Tính từ 25/12/2026 còn hơn 2 tháng chuyển tiếp.</div>
+        </article>
+        <article class="figure-card">
+          <span class="fig-label">Ngưỡng đóng TK "ngủ đông"</span>
+          <div class="value">03 năm</div>
+          <div class="fig-note">Ngân hàng được đóng TKTT không giao dịch từ 3 năm trở lên nếu thiếu đối chiếu sinh trắc học hoặc hết hạn hồ sơ (Điều 12 K1đ).</div>
+        </article>
+        <article class="figure-card">
+          <span class="fig-label">Vốn điều lệ tối thiểu TGTT</span>
+          <div class="value">50 – 300 tỷ</div>
+          <div class="fig-note">50 tỷ VND (Ví điện tử, Cổng TT, Thu chi hộ); 300 tỷ VND (Chuyển mạch, Bù trừ điện tử, Chuyển mạch quốc tế) (Điều 22 K2b).</div>
+        </article>
+        <article class="figure-card">
+          <span class="fig-label">An ninh mạng &amp; Công suất</span>
+          <div class="value">Cấp 3 – 4</div>
+          <div class="fig-note">Cấp 3 cho ví, cổng TT, bưu chính, kết nối quốc tế; Cấp 4 và ≥25 triệu giao dịch/ngày cho chuyển mạch, bù trừ (Điều 19, 21, 22).</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TIMELINE VISUALIZATION -->
+    <section class="viz-panel reveal-section" aria-label="Lộ trình hiệu lực pháp lý">
+      <div class="viz-header">
+        <h2 class="section-title" style="margin:0;">Lộ Trình Pháp Lý &amp; Cửa Sổ Chuyển Tiếp Cho Doanh Nghiệp</h2>
+        <span class="viz-sub">NGUỒN: VBHN 123/2026/VBHN-NĐ-NHNN</span>
+      </div>
+      <div class="svg-scroll-wrap">
+        <svg class="timeline-svg" viewBox="0 0 920 195" role="img" aria-label="Sơ đồ mốc thời gian từ Nghị định 52/2024 đến Nghị định 436/2026 hiệu lực ngày 01/03/2027">
+          <!-- Baseline -->
+          <line x1="40" y1="88" x2="880" y2="88" stroke="var(--data-context)" stroke-width="3" />
+          <line x1="40" y1="88" x2="660" y2="88" stroke="var(--data-1)" stroke-width="3" />
+          <line x1="660" y1="88" x2="860" y2="88" stroke="var(--data-2)" stroke-width="3" stroke-dasharray="6 4" />
+
+          <!-- Node 1: 15/05/2024 -->
+          <circle cx="70" cy="88" r="7" fill="var(--data-1)" />
+          <text x="70" y="52" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--data-1)">15/05/2024</text>
+          <text x="70" y="118" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--on-surface)">Ban hành NĐ 52</text>
+          <text x="70" y="135" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Khung pháp lý gốc</text>
+
+          <!-- Node 2: 01/07/2024 -->
+          <circle cx="220" cy="88" r="7" fill="var(--data-1)" />
+          <text x="220" y="52" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--data-1)">01/07/2024</text>
+          <text x="220" y="118" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--on-surface)">Hiệu lực NĐ 52</text>
+          <text x="220" y="135" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Chuẩn tiền điện tử 1:1</text>
+
+          <!-- Node 3: 05/12/2026 -->
+          <circle cx="385" cy="88" r="7" fill="var(--data-1)" />
+          <text x="385" y="52" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--data-1)">05/12/2026</text>
+          <text x="385" y="118" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--on-surface)">Ban hành NĐ 436</text>
+          <text x="385" y="135" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Sửa đổi, số hóa thủ tục</text>
+
+          <!-- Node 4: 18/12/2026 -->
+          <circle cx="535" cy="88" r="7" fill="var(--data-1)" />
+          <text x="535" y="52" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--data-1)">18/12/2026</text>
+          <text x="535" y="118" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--on-surface)">VBHN 123/2026</text>
+          <text x="535" y="135" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Hợp nhất toàn văn</text>
+
+          <!-- Node 5: 25/12/2026 (Current) -->
+          <rect x="615" y="22" width="90" height="22" rx="2" fill="var(--primary-container)" />
+          <text x="660" y="37" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="600" fill="var(--on-primary-container)">HIỆN TẠI</text>
+          <circle cx="660" cy="88" r="9" fill="var(--data-2)" stroke="var(--on-surface)" stroke-width="2" />
+          <text x="660" y="64" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--tertiary)">25/12/2026</text>
+          <text x="660" y="118" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--on-surface)">Rà soát chuyển tiếp</text>
+          <text x="660" y="135" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Còn ~66 ngày chuẩn bị</text>
+
+          <!-- Node 6: 01/03/2027 -->
+          <circle cx="845" cy="88" r="9" fill="var(--data-4)" />
+          <text x="845" y="52" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--data-4)">01/03/2027</text>
+          <text x="845" y="118" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--data-4)">Hiệu lực NĐ 436</text>
+          <text x="845" y="135" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Áp dụng đóng TK 3 năm,</text>
+          <text x="845" y="150" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">luồng TT quốc tế mới</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 01: MULTIDISCIPLINARY PROFESSOR PANEL -->
+    <section id="sec-panel" class="reveal-section">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">PHẦN 01</span>
+          <span class="dossier-meta">PHÂN TÍCH ĐA CHIỀU · KINH TẾ – TÀI CHÍNH – LUẬT</span>
+        </div>
+        <span class="dossier-meta">CHƯƠNG I ĐẾN CHƯƠNG VII</span>
+      </div>
+
+      <h2 class="section-title">Ba Lăng Kính Học Thuật Giải Mã Cấu Trúc Quyền Lực Và Dòng Tiền Trong VBHN 123/2026</h2>
+      <p class="section-lead">
+        Văn bản hợp nhất 123/2026/VBHN-NĐ-NHNN không đơn thuần là bản cập nhật kỹ thuật hành chính. Dưới góc nhìn Kinh tế, Tài chính và Luật, đây là thiết kế thể chế nhằm củng cố chủ quyền tiền tệ số, ngăn ngừa rủi ro lan truyền hệ thống và chuyển đổi hoàn toàn quy trình giám sát sang dữ liệu số.
+      </p>
+
+      <div class="card-grid-3">
+        <!-- Economics Professor -->
+        <article class="prof-card econ">
+          <div class="prof-header">
+            <span class="prof-role">Góc nhìn Kinh tế học (Vĩ mô &amp; Hạ tầng số)</span>
+            <h3 class="card-title">Chống Phân Mảnh Hạ Tầng Và Bảo Vệ Chủ Quyền Tiền Tệ Số</h3>
+            <div class="prof-thesis">
+              Luận điểm cốt lõi: Nghị định sử dụng "rào cản gia nhập có chọn lọc" để tối ưu tính kinh tế theo quy mô ở tầng lõi chuyển mạch, đồng thời đóng chặt cửa thanh toán xuyên biên giới không qua kiểm soát.
+            </div>
+          </div>
+          <ul class="prof-points">
+            <li>
+              <strong>Ngăn ngừa rủi ro hệ thống (Điều 3 K21–22, Điều 7):</strong> Lần đầu định nghĩa rành mạch <em>Hệ thống thanh toán quan trọng</em> (duy nhất/chiếm tỷ trọng lớn, xử lý giá trị cao hoặc quyết toán cho thị trường tài chính) và <em>Rủi ro hệ thống</em> (hiệu ứng domino mất khả năng thanh toán). Ngân hàng Nhà nước giữ vai trò quyết toán tối hậu qua Hệ thống thanh toán quốc gia.
+            </li>
+            <li>
+              <strong>Cấu trúc thị trường hai tầng (Điều 22 K2b, K2e):</strong> Tầng ứng dụng (ví điện tử, cổng thanh toán, thu chi hộ) mở cửa ở mức vốn <strong>50 tỷ đồng</strong> để thúc đẩy cạnh tranh. Ngược lại, tầng hạ tầng lõi (chuyển mạch tài chính, bù trừ điện tử) đặt ngưỡng rất cao: vốn <strong>300 tỷ đồng</strong>, tối thiểu <strong>50 ngân hàng/chi nhánh NHNNg</strong> (chiếm &gt;65% tổng vốn điều lệ hệ thống TCTD), <strong>20 tổ chức TGTT</strong> và năng lực xử lý <strong>25 triệu giao dịch/ngày</strong>. Đồng thời, mỗi ngân hàng/TGTT chỉ được kết nối không quá 02 tổ chức chuyển mạch/bù trừ nhằm tránh đầu tư hạ tầng trùng lặp.
+            </li>
+            <li>
+              <strong>Nội địa hóa chủ quyền dòng tiền số (Điều 3 K12, Điều 5 K3):</strong> Tiền điện tử được neo chặt là giá trị <strong>Việt Nam đồng</strong> đối ứng 1:1. Với giao dịch của người không cư trú và người nước ngoài tại Việt Nam, quy định sửa đổi (hiệu lực 01/3/2027) buộc tổ chức nước ngoài phải đi qua NHTM được NHNN chấp thuận hoặc tổ chức chuyển mạch quốc tế tại Việt Nam — triệt tiêu hiện tượng "cổng thanh toán chui" gây thất thu thuế và mất kiểm soát dữ liệu tiêu dùng nội địa.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Finance Professor -->
+        <article class="prof-card fin">
+          <div class="prof-header">
+            <span class="prof-role">Góc nhìn Tài chính – Ngân hàng</span>
+            <h3 class="card-title">Kỷ Luật Thanh Khoản 1:1 Và Giám Sát An Toàn Hoạt Động Liên Tục</h3>
+            <div class="prof-thesis">
+              Luận điểm cốt lõi: Siết chặt nguyên tắc tách bạch tiền khách hàng khỏi vốn lưu động của trung gian thanh toán, và bịt lỗ hổng "giải ngân tiền mặt lách luật" trong tín dụng doanh nghiệp.
+            </div>
+          </div>
+          <ul class="prof-points">
+            <li>
+              <strong>Bảo toàn 100% thanh khoản ví điện tử (Điều 6 K3, sửa đổi từ 01/3/2027):</strong> Tổ chức cung ứng ví điện tử phải duy trì tổng số dư trên mọi <em>tài khoản đảm bảo thanh toán</em> tại ngân hàng <strong>không thấp hơn</strong> tổng số dư tất cả ví điện tử đã phát hành; đồng thời chỉ được liên kết ví với tài khoản thanh toán hoặc thẻ ghi nợ của <strong>chính khách hàng</strong> tại ngân hàng liên kết. Điều này triệt tiêu rủi ro chiếm dụng vốn nổi (float) của ví điện tử.
+            </li>
+            <li>
+              <strong>Kiểm soát rủi ro tiền mặt tại bưu chính công ích (Điều 19 K3–4):</strong> Doanh nghiệp bưu chính công ích cung ứng thanh toán không qua TKTT phải duy trì số dư TKTT tại ngân hàng cộng tiền mặt lớn hơn nghĩa vụ chi trả tại thời điểm thanh toán, và phải thu gom tiền mặt <strong>cuối ngày nộp vào TKTT mở tại ngân hàng</strong>.
+            </li>
+            <li>
+              <strong>Minh bạch dòng vốn tín dụng (Điều 8 K13):</strong> Cấm tuyệt đối hành vi doanh nghiệp hoặc cá nhân <em>đã có tài khoản thanh toán</em> nhưng lại cung cấp thông tin hoặc cam kết "không có TKTT" nhằm mục đích nhận giải ngân vốn vay trực tiếp bằng tiền mặt hoặc chuyển hướng dòng tiền ngoài kiểm soát ngân hàng.
+            </li>
+            <li>
+              <strong>Giám sát thời gian thực (Điều 35 K5–6):</strong> Tổ chức TGTT phải xây dựng công cụ giám sát trực tuyến kết nối với NHNN trước khi cung ứng dịch vụ ra thị trường; ngân hàng hợp tác có trách nhiệm báo cáo dữ liệu tài khoản đảm bảo thanh toán theo yêu cầu NHNN.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Law Professor -->
+        <article class="prof-card law">
+          <div class="prof-header">
+            <span class="prof-role">Góc nhìn Luật Kinh tế – Tài chính</span>
+            <h3 class="card-title">Mở Rộng Ranh Giới Hành Vi Bị Cấm Và Chuẩn Hóa Quyền Định Đoạt Tài Khoản</h3>
+            <div class="prof-thesis">
+              Luận điểm cốt lõi: Nâng chuẩn trách nhiệm pháp lý đối với cả bên "chấp nhận" phương tiện thanh toán bất hợp pháp, đồng thời tháo gỡ bế tắc xử lý tài khoản ngủ đông bằng cơ chế hai điều kiện chặt chẽ.
+            </div>
+          </div>
+          <ul class="prof-points">
+            <li>
+              <strong>Trách nhiệm liên đới của đơn vị chấp nhận thanh toán (Điều 8 K6, sửa đổi từ 01/3/2027):</strong> Bổ sung từ khóa <strong>"chấp nhận"</strong> vào điều khoản cấm: <em>"Phát hành, cung ứng, sử dụng và chấp nhận các phương tiện thanh toán không hợp pháp"</em>. Mọi doanh nghiệp bán hàng hóa, dịch vụ chấp nhận tiền mã hóa hoặc voucher quy đổi trái phép làm phương tiện thanh toán đều trực tiếp vi phạm Điều 8.
+            </li>
+            <li>
+              <strong>Quyền đóng tài khoản "ngủ đông" gắn với định danh sinh trắc học (Điều 12 K1đ &amp; K2c):</strong> Nếu không có thỏa thuận trước, ngân hàng chỉ được đóng TKTT khi đồng thời thỏa 2 yếu tố: (1) Không giao dịch từ <strong>03 năm trở lên</strong>; và (2) Hồ sơ mở TK đã hết hiệu lực/thời hạn sử dụng <em>hoặc</em> khách hàng chưa hoàn thành đối chiếu sinh trắc học. Số dư còn lại sau đóng TK không bị sung công mà ngân hàng phải theo dõi trả lại khi người thụ hưởng hợp pháp yêu cầu.
+            </li>
+            <li>
+              <strong>Cơ chế phong tỏa &amp; trách nhiệm bồi thường (Điều 11):</strong> Cho phép phong tỏa khi ngân hàng ghi Có nhầm hoặc có yêu cầu hoàn trả do sai sót lệnh chuyển tiền, nhưng giới hạn <strong>không vượt quá số tiền nhầm lẫn</strong>. Phong tỏa trái pháp luật gây thiệt hại phải bồi thường. Với tài khoản chung, một chủ tài khoản có quyền yêu cầu phong tỏa, nhưng chấm dứt phong tỏa cần sự đồng thuận của <strong>tất cả</strong> chủ tài khoản chung (trừ khi có thỏa thuận khác).
+            </li>
+            <li>
+              <strong>Chính phủ số &amp; Chế tài 03 năm (Điều 14, 20, 23, 27):</strong> Khai thác trực tiếp CSDL quốc gia thay hồ sơ giấy, thừa nhận <strong>ký số/ký điện tử</strong> trên mẫu đơn (Phụ lục sửa đổi), đổi đơn vị quản lý sang <em>NHNN chi nhánh Khu vực</em>. Tổ chức bị thu hồi văn bản chấp thuận hoặc Giấy phép TGTT phải ngừng ngay lập tức, thanh lý hợp đồng trong 30 ngày và bị cấm xin cấp lại trong <strong>03 năm</strong>.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 02: KEY TAKEAWAYS & COMPARISON -->
+    <section id="sec-takeaways" class="reveal-section">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">PHẦN 02</span>
+          <span class="dossier-meta">ĐIỂM CẦN NHỚ &amp; SO SÁNH SỬA ĐỔI 2024 → 2027</span>
+        </div>
+        <span class="dossier-meta">7 ĐIỂM CHỐT PHÁP LÝ</span>
+      </div>
+
+      <h2 class="section-title">Bảy Điểm Cốt Lõi Cần Nhớ Và Bảng Đối Chiếu Thay Đổi Có Hiệu Lực Từ 01/03/2027</h2>
+      <p class="section-lead">
+        Sự hợp nhất giữa Nghị định 52/2024/NĐ-CP và Nghị định 436/2026/NĐ-CP tạo ra những điểm nghẽn tuân thủ mới mà ban điều hành và bộ phận pháp chế – kế toán không thể bỏ qua.
+      </p>
+
+      <div class="takeaway-list" style="margin-bottom: var(--space-xl);">
+        <article class="takeaway-item">
+          <div class="takeaway-top">
+            <span class="index-num">01</span>
+            <span class="tag tag-slate">Điều 3 K12 &amp; Điều 6</span>
+          </div>
+          <h3>Tiền điện tử chỉ là VND đối ứng 1:1</h3>
+          <p>Lưu trữ trên ví điện tử và thẻ trả trước trên cơ sở trả trước cho ngân hàng hoặc tổ chức TGTT được cấp phép. Tổng số dư tài khoản đảm bảo thanh toán của TGTT không được thấp hơn tổng số dư ví đã phát hành.</p>
+        </article>
+
+        <article class="takeaway-item">
+          <div class="takeaway-top">
+            <span class="index-num">02</span>
+            <span class="tag tag-danger">Hiệu lực 01/3/2027 · Điều 12</span>
+          </div>
+          <h3>Đóng tài khoản không giao dịch ≥ 03 năm</h3>
+          <p>Áp dụng khi không có thỏa thuận trước và hồ sơ mở TK hết hiệu lực/hết hạn sử dụng HOẶC chủ tài khoản chưa hoàn tất đối chiếu sinh trắc học. Số dư còn lại được ngân hàng theo dõi hoàn trả khi có yêu cầu hợp pháp.</p>
+        </article>
+
+        <article class="takeaway-item">
+          <div class="takeaway-top">
+            <span class="index-num">03</span>
+            <span class="tag tag-danger">Hiệu lực 01/3/2027 · Điều 5 K3</span>
+          </div>
+          <h3>Siết cổng thanh toán cho khách nước ngoài tại VN</h3>
+          <p>Tổ chức nước ngoài cung ứng dịch vụ cho người không cư trú hoặc người nước ngoài cư trú tại VN mua hàng hóa, dịch vụ tại VN bắt buộc phải kết nối qua NHTM được chấp thuận hoặc tổ chức chuyển mạch quốc tế tại VN.</p>
+        </article>
+
+        <article class="takeaway-item">
+          <div class="takeaway-top">
+            <span class="index-num">04</span>
+            <span class="tag tag-danger">Điều 8 K5, K6, K13</span>
+          </div>
+          <h3>Cấm chấp nhận PTTT lậu, cho mượn TK &amp; lách giải ngân</h3>
+          <p>Cấm mở/mượn/thuê tài khoản thanh toán, ví điện tử; cấm <strong>chấp nhận</strong> phương tiện thanh toán không hợp pháp; cấm khai man không có TKTT để nhận giải ngân vốn vay ngoài luồng.</p>
+        </article>
+
+        <article class="takeaway-item">
+          <div class="takeaway-top">
+            <span class="index-num">05</span>
+            <span class="tag tag-slate">Điều 10 &amp; Điều 11</span>
+          </div>
+          <h3>Ủy quyền văn bản &amp; Bồi thường phong tỏa trái luật</h3>
+          <p>Mọi ủy quyền sử dụng TKTT phải bằng văn bản. Ngân hàng có quyền phong tỏa phần tiền ghi Có nhầm (không vượt quá số tiền sai sót) và có quyền từ chối lệnh thanh toán vi phạm Điều 8. Phong tỏa trái luật phải bồi thường.</p>
+        </article>
+
+        <article class="takeaway-item">
+          <div class="takeaway-top">
+            <span class="index-num">06</span>
+            <span class="tag tag-positive">Hiệu lực 01/3/2027 · Điều 14, 20, 23</span>
+          </div>
+          <h3>Số hóa hồ sơ, Ký số &amp; NHNN chi nhánh Khu vực</h3>
+          <p>Chấp nhận hồ sơ trực tuyến qua Cổng DVCQG/VNeID, ký số theo Luật Giao dịch điện tử. NHNN chủ động khai thác CSDL quốc gia về doanh nghiệp, văn bằng, lý lịch tư pháp thay bản giấy; tổ chức lại đầu mối thành NHNN chi nhánh Khu vực.</p>
+        </article>
+
+        <article class="takeaway-item">
+          <div class="takeaway-top">
+            <span class="index-num">07</span>
+            <span class="tag">Điều 20, 22, 27</span>
+          </div>
+          <h3>Thời hạn triển khai 6 tháng &amp; Chế tài 3 năm</h3>
+          <p>TGTT phải đưa dịch vụ ra thị trường trong tối đa 06 tháng kể từ ngày cấp phép; đổi giải pháp kỹ thuật phải báo trước 60 ngày. Nếu bị thu hồi giấy phép/văn bản chấp thuận, phải thanh lý hợp đồng trong 30 ngày và chờ 03 năm mới được xin lại.</p>
+        </article>
+      </div>
+
+      <!-- Interactive Filter for Comparison Table -->
+      <div class="control-bar" role="group" aria-label="Lọc bảng so sánh quy định">
+        <button type="button" class="filter-btn active" onclick="filterComparison('all', this)">Tất cả điều khoản sửa đổi</button>
+        <button type="button" class="filter-btn" onclick="filterComparison('account', this)">Tài khoản &amp; Sinh trắc học</button>
+        <button type="button" class="filter-btn" onclick="filterComparison('crossborder', this)">Thanh toán quốc tế &amp; Ví</button>
+        <button type="button" class="filter-btn" onclick="filterComparison('licensing', this)">Cấp phép, ANM &amp; Thủ tục</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="brief-table" id="comparison-table">
+          <thead>
+            <tr>
+              <th style="width: 14%;">Điều khoản</th>
+              <th style="width: 24%;">Chủ đề quy định</th>
+              <th style="width: 34%;">Nội dung trọng tâm trong VBHN 123/2026 (bao gồm sửa đổi NĐ 436/2026 từ 01/3/2027)</th>
+              <th style="width: 28%;">Tác động trực tiếp đến Doanh nghiệp</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-cat="account">
+              <td class="num-col">Điều 12 K1đ</td>
+              <td><strong>Đóng tài khoản thanh toán không hoạt động</strong></td>
+              <td>Nếu không có thỏa thuận trước bằng văn bản, NH được đóng TKTT không phát sinh giao dịch ≥ <strong>03 năm</strong> VÀ hồ sơ mở TK hết hiệu lực/hết hạn sử dụng HOẶC chưa hoàn thành đối chiếu sinh trắc học.</td>
+              <td>DN bỏ quên tài khoản phụ tại các ngân hàng dễ bị đóng đột ngột nếu chưa cập nhật CCCD mới của người đại diện hoặc chưa xác thực sinh trắc học.</td>
+            </tr>
+            <tr data-cat="account">
+              <td class="num-col">Điều 12 K2c</td>
+              <td><strong>Xử lý số dư sau khi đóng tài khoản</strong></td>
+              <td>Số dư còn lại sau đóng TK mà người thụ hưởng hợp pháp đã được thông báo nhưng không đến nhận: ngân hàng thực hiện theo dõi để trả lại khi người thụ hưởng yêu cầu hoặc xử lý theo pháp luật.</td>
+              <td>DN vẫn có quyền đòi lại tiền dư trên TK đã đóng nếu chứng minh tư cách thụ hưởng hợp pháp, nhưng phát sinh chi phí hành chính đối soát.</td>
+            </tr>
+            <tr data-cat="crossborder">
+              <td class="num-col">Điều 8 K6</td>
+              <td><strong>Phương tiện thanh toán không hợp pháp</strong></td>
+              <td>Sửa đổi mở rộng phạm vi cấm: phát hành, cung ứng, sử dụng và <strong>chấp nhận</strong> phương tiện thanh toán không hợp pháp (ngoài Điều 3 K10).</td>
+              <td>Đơn vị bán lẻ, sàn TMĐT, nhà hàng tuyệt đối không tích hợp thanh toán bằng tài sản mã hóa hoặc công cụ quy đổi tiền tệ trái phép.</td>
+            </tr>
+            <tr data-cat="crossborder">
+              <td class="num-col">Điều 5 K3</td>
+              <td><strong>Thanh toán cho người nước ngoài tại VN</strong></td>
+              <td>Tổ chức nước ngoài cung ứng DVTT/TGTT cho người không cư trú &amp; người nước ngoài cư trú tại VN thanh toán hàng hóa/dịch vụ tại VN phải đi qua NHTM được chấp thuận hoặc tổ chức chuyển mạch tài chính quốc tế tại VN.</td>
+              <td>Khách sạn, bán lẻ, du lịch chấp nhận ví điện tử nước ngoài (QR xuyên biên giới) phải ký kết qua đơn vị chuyển mạch/NHTM được NHNN cấp phép.</td>
+            </tr>
+            <tr data-cat="crossborder">
+              <td class="num-col">Điều 6 K3</td>
+              <td><strong>Tài khoản đảm bảo thanh toán ví điện tử</strong></td>
+              <td>Tổng số dư trên mọi TK đảm bảo thanh toán mở tại ngân hàng phải ≥ tổng số dư tất cả ví điện tử đã phát hành; liên kết ví với TKTT/thẻ ghi nợ của chính khách hàng tại NH liên kết.</td>
+              <td>Tăng độ an toàn cho DN thu tiền bán hàng qua ví điện tử; DN Fintech phải thiết lập cơ chế đối chiếu số dư hàng ngày không được thiếu hụt.</td>
+            </tr>
+            <tr data-cat="account">
+              <td class="num-col">Điều 8 K13</td>
+              <td><strong>Khai báo thông tin khi giải ngân vốn vay</strong></td>
+              <td>Cấm chủ TKTT đã có tài khoản nhưng cung cấp thông tin hoặc cam kết không có TKTT để hưởng cơ chế giải ngân vốn vay trái quy định của TCTD.</td>
+              <td>Kế toán và Ban giám đốc không được ký cam kết sai sự thật trên hồ sơ vay vốn ngân hàng để rút tiền mặt trực tiếp.</td>
+            </tr>
+            <tr data-cat="licensing">
+              <td class="num-col">Điều 19, 21, 22</td>
+              <td><strong>An ninh mạng cấp độ 3 &amp; 4</strong></td>
+              <td>Bưu chính công ích, ví điện tử, cổng thanh toán, NHTM kết nối quốc tế phải đạt ANM cấp độ 3; tổ chức chuyển mạch tài chính, bù trừ điện tử phải đạt tối thiểu ANM cấp độ 4 và xử lý ≥ 25 triệu GD/ngày.</td>
+              <td>Doanh nghiệp công nghệ tài chính và bưu chính phải đầu tư hạ tầng bảo mật cấp 3–4, có phương án vận hành liên tục (BCP) trước thẩm định.</td>
+            </tr>
+            <tr data-cat="licensing">
+              <td class="num-col">Điều 14, 20, 23</td>
+              <td><strong>Số hóa hồ sơ, Ký số &amp; CSDL Quốc gia</strong></td>
+              <td>Nộp hồ sơ qua Cổng DVCQG/Ứng dụng định danh quốc gia; NHNN tự khai thác CSDL đăng ký doanh nghiệp, văn bằng, lý lịch tư pháp; chấp nhận ký số, ký điện tử trên các mẫu đơn Phụ lục; đổi tên NHNN chi nhánh Khu vực.</td>
+              <td>Giảm mạnh gánh nặng công chứng giấy tờ khi làm thủ tục mở TK tại NHNN, xin cấp phép TGTT hoặc gia hạn chấp thuận bưu chính công ích.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PAYMENT FLOW SCHEMATIC -->
+    <section class="viz-panel reveal-section" aria-label="Sơ đồ luồng thanh toán hợp pháp và vùng cấm">
+      <div class="viz-header">
+        <h2 class="section-title" style="margin:0;">Cấu Trúc Luồng Thanh Toán Hợp Pháp Theo Điều 5, Điều 6 &amp; Điều 8</h2>
+        <span class="viz-sub">PHÂN BIỆT KÊNH ĐƯỢC PHÉP VÀ VÙNG RỦI RO PHÁP LÝ</span>
+      </div>
+      <div class="svg-scroll-wrap">
+        <svg class="flow-svg" viewBox="0 0 920 300" role="img" aria-label="Sơ đồ minh họa các kênh thanh toán hợp pháp nội địa, quốc tế và các phương tiện thanh toán bị cấm">
+          <!-- Row 1: Domestic Corporate Flow -->
+          <rect x="20" y="20" width="210" height="72" rx="4" fill="var(--secondary-container)" stroke="var(--data-1)" stroke-width="1.5" />
+          <text x="125" y="46" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--data-1)">DOANH NGHIỆP / KHÁCH HÀNG</text>
+          <text x="125" y="65" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">PTTT hợp pháp (Điều 3 K10):</text>
+          <text x="125" y="81" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">UNC, Séc, Thẻ, Ví VND 1:1</text>
+
+          <line x1="230" y1="56" x2="310" y2="56" stroke="var(--data-1)" stroke-width="2" />
+          <polygon points="310,51 320,56 310,61" fill="var(--data-1)" />
+
+          <rect x="320" y="20" width="250" height="72" rx="4" fill="var(--surface-container-low)" stroke="var(--data-1)" stroke-width="1.5" />
+          <text x="445" y="46" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--data-1)">NHTM / TGTT ĐƯỢC CẤP PHÉP</text>
+          <text x="445" y="65" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Vốn 50–300 tỷ · ANM cấp 3–4</text>
+          <text x="445" y="81" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">TK Đảm bảo ≥ Số dư Ví · GS trực tuyến</text>
+
+          <line x1="570" y1="56" x2="650" y2="56" stroke="var(--data-1)" stroke-width="2" />
+          <polygon points="650,51 660,56 650,61" fill="var(--data-1)" />
+
+          <rect x="660" y="20" width="240" height="72" rx="4" fill="var(--positive-bg)" stroke="var(--data-3)" stroke-width="1.5" />
+          <text x="780" y="46" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--data-3)">QUYẾT TOÁN HỢP LỆ</text>
+          <text x="780" y="65" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Hệ thống TT Quốc gia (NHNN)</text>
+          <text x="780" y="81" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Đủ chứng từ thuế &amp; kế toán</text>
+
+          <!-- Row 2: Cross-Border Flow (Điều 5 K3 & K5) -->
+          <rect x="20" y="116" width="210" height="72" rx="4" fill="var(--warning-bg)" stroke="var(--data-2)" stroke-width="1.5" />
+          <text x="125" y="142" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--tertiary)">GIAO DỊCH QUỐC TẾ (ĐIỀU 5)</text>
+          <text x="125" y="161" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Khách nước ngoài tại VN /</text>
+          <text x="125" y="177" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Mua hàng hóa DV nước ngoài</text>
+
+          <line x1="230" y1="152" x2="310" y2="152" stroke="var(--data-2)" stroke-width="2" />
+          <polygon points="310,147 320,152 310,157" fill="var(--data-2)" />
+
+          <rect x="320" y="116" width="250" height="72" rx="4" fill="var(--surface-container-low)" stroke="var(--data-2)" stroke-width="1.5" />
+          <text x="445" y="142" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--tertiary)">KÊNH KẾT NỐI BẮT BUỘC</text>
+          <text x="445" y="161" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">NHTM được chấp thuận HTTT QT</text>
+          <text x="445" y="177" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">hoặc Tổ chức chuyển mạch QT tại VN</text>
+
+          <line x1="570" y1="152" x2="650" y2="152" stroke="var(--data-2)" stroke-width="2" />
+          <polygon points="650,147 660,152 650,157" fill="var(--data-2)" />
+
+          <rect x="660" y="116" width="240" height="72" rx="4" fill="var(--surface-container-low)" stroke="var(--data-2)" stroke-width="1.5" />
+          <text x="780" y="142" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="600" fill="var(--tertiary)">QUYẾT TOÁN NGOẠI HỐI</text>
+          <text x="780" y="161" text-anchor="middle" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">Qua NHTM được phép ngoại hối</text>
+          <text x="780" y="177" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">Tuân thủ Thuế, AML/CFT, An ninh mạng</text>
+
+          <!-- Row 3: Prohibited Zone (Điều 8) -->
+          <rect x="20" y="214" width="880" height="68" rx="4" fill="var(--error-bg)" stroke="var(--data-4)" stroke-width="1.5" stroke-dasharray="5 3" />
+          <text x="40" y="240" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--error)">VÙNG CẤM TUYỆT ĐỐI (ĐIỀU 8) — TỪ CHỐI LỆNH &amp; CHẾ TÀI PHÁP LÝ</text>
+          <text x="40" y="258" font-family="var(--font-body)" font-size="12" fill="var(--on-surface)">(1) Chấp nhận/sử dụng PTTT không hợp pháp (K6) · (2) Thuê, mượn, cho mượn TKTT/Ví điện tử (K5)<tspan x="40" dy="15">(3) Khai không có TKTT để giải ngân vay (K13) · (4) Cổng thanh toán "chui" không phép (K7)</tspan></text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 03: CORPORATE COMPLIANCE -->
+    <section id="sec-compliance" class="reveal-section">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">PHẦN 03</span>
+          <span class="dossier-meta">NGHĨA VỤ TUÂN THỦ CỦA DOANH NGHIỆP VIỆT NAM</span>
+        </div>
+        <span class="dossier-meta">PHÂN TẦNG THEO NHÓM CHỦ THỂ</span>
+      </div>
+
+      <h2 class="section-title">Doanh Nghiệp Việt Nam Cần Tuân Thủ Gì Để Không Vướng Rủi Ro Pháp Lý?</h2>
+      <p class="section-lead">
+        Nghĩa vụ tuân thủ không đồng nhất giữa các doanh nghiệp: doanh nghiệp thương mại – sản xuất chịu điều chỉnh ở tư cách chủ tài khoản và đơn vị chấp nhận thanh toán, trong khi Fintech và bưu chính công ích chịu chế độ cấp phép và giám sát an toàn hệ thống nghiêm ngặt.
+      </p>
+
+      <div class="control-bar" role="group" aria-label="Chọn nhóm doanh nghiệp để xem nghĩa vụ tuân thủ">
+        <button type="button" class="filter-btn active" onclick="filterEnterprise('all', this)">Tất cả nhóm doanh nghiệp</button>
+        <button type="button" class="filter-btn" onclick="filterEnterprise('merchant', this)">DN Thương mại, SX, XNK</button>
+        <button type="button" class="filter-btn" onclick="filterEnterprise('fintech', this)">Fintech TGTT &amp; Bưu chính</button>
+        <button type="button" class="filter-btn" onclick="filterEnterprise('bank', this)">Ngân hàng &amp; TCTD hợp tác</button>
+      </div>
+
+      <div class="card-grid" id="enterprise-cards">
+        <!-- Group A -->
+        <article class="pillar-card card-wrapper" data-ent="merchant">
+          <div class="pillar-meta">
+            <span class="index-num">NHÓM A</span>
+            <span class="tag tag-slate">Điều 5, 8, 10, 11, 12</span>
+          </div>
+          <h3 class="card-title">Doanh nghiệp Sản xuất, Thương mại, Dịch vụ &amp; XNK</h3>
+          <p class="prose" style="font-size: 0.9375rem; margin-bottom: var(--space-xs);">
+            Đóng vai trò <strong>Khách hàng sử dụng dịch vụ</strong> và <strong>Đơn vị chấp nhận thanh toán (Merchant)</strong>.
+          </p>
+          <ul>
+            <li><strong>Làm sạch danh mục phương tiện thu tiền:</strong> Chỉ chấp nhận phương tiện hợp pháp tại Điều 3 K10 (séc, lệnh chi/UNC, nhờ thu/UNT, thẻ ngân hàng, ví điện tử được cấp phép). Tuyệt đối không chấp nhận tiền mã hóa hoặc điểm/phiếu quy đổi trái phép (Điều 8 K6).</li>
+            <li><strong>Kiểm tra kênh QR/Ví đón khách quốc tế:</strong> Các khách sạn, chuỗi bán lẻ, nhà hàng chấp nhận ví nước ngoài của du khách/người nước ngoài tại VN phải ký kết qua NHTM được chấp thuận hoặc tổ chức chuyển mạch quốc tế tại VN (Điều 5 K3).</li>
+            <li><strong>Thanh toán dịch vụ nước ngoài đúng luồng:</strong> Nếu mua phần mềm, quảng cáo, dịch vụ nước ngoài qua tổ chức TGTT, việc quyết toán quốc tế bắt buộc đi qua NHTM được phép hoạt động ngoại hối (Điều 5 K5).</li>
+            <li><strong>Chấm dứt dùng tài khoản cá nhân hộ công ty:</strong> Nghiêm cấm thuê, cho thuê, mượn, cho mượn TKTT hoặc ví điện tử (Điều 8 K5).</li>
+            <li><strong>Trung thực khi vay vốn ngân hàng:</strong> Không ký cam kết "không có TKTT" để nhận giải ngân tiền mặt sai quy định (Điều 8 K13).</li>
+            <li><strong>Quản trị sinh trắc học &amp; hồ sơ tài khoản:</strong> Cập nhật giấy tờ pháp lý/CCCD còn hạn và sinh trắc học của người đại diện pháp luật; không để tài khoản "ngủ đông" quá 3 năm (Điều 12 K1đ).</li>
+          </ul>
+        </article>
+
+        <!-- Group B -->
+        <article class="pillar-card card-wrapper" data-ent="fintech">
+          <div class="pillar-meta">
+            <span class="index-num">NHÓM B</span>
+            <span class="tag">Điều 6, 19, 20, 22, 35</span>
+          </div>
+          <h3 class="card-title">Doanh nghiệp Trung gian thanh toán &amp; Bưu chính công ích</h3>
+          <p class="prose" style="font-size: 0.9375rem; margin-bottom: var(--space-xs);">
+            Chịu chế độ <strong>cấp phép, chấp thuận có điều kiện</strong> và <strong>giám sát trực tuyến</strong> của NHNN.
+          </p>
+          <ul>
+            <li><strong>Duy trì vốn điều lệ &amp; nhân sự liên tục:</strong> Tối thiểu 50 tỷ VND (Ví/Cổng TT/Thu chi hộ) hoặc 300 tỷ VND (Chuyển mạch/Bù trừ); TGĐ/Người đại diện PL phải có bằng ĐH đúng chuyên ngành hoặc ≥ 05 năm kinh nghiệm quản lý lĩnh vực quy định (Điều 19 K2, Điều 22 K2b, c).</li>
+            <li><strong>An ninh mạng &amp; Công cụ giám sát trực tuyến:</strong> Đạt chuẩn ANM Cấp độ 3 (ví, cổng TT, thu chi hộ, bưu chính) hoặc Cấp độ 4 + ≥25 triệu GD/ngày (chuyển mạch, bù trừ). Xây dựng công cụ giám sát trực tuyến cho NHNN trước khi chạy chính thức (Điều 22 K2d, e; Điều 35 K5).</li>
+            <li><strong>Bảo toàn 100% số dư đảm bảo:</strong> Tổ chức ví điện tử duy trì tổng số dư tài khoản đảm bảo thanh toán ≥ tổng số dư ví phát hành (Điều 6 K3). Bưu chính công ích nộp tiền mặt cuối ngày vào TKTT ngân hàng (Điều 19 K4).</li>
+            <li><strong>Kỷ luật thời hạn vận hành:</strong> Đưa dịch vụ ra thị trường trong tối đa <strong>06 tháng</strong> từ ngày cấp phép; thay đổi giải pháp kỹ thuật báo trước tối thiểu <strong>60 ngày</strong>; không ủy thác, giao đại lý thực hiện giấy phép (Điều 8 K10, Điều 22 K3, Điều 26/27).</li>
+          </ul>
+        </article>
+
+        <!-- Group C -->
+        <article class="pillar-card card-wrapper" data-ent="bank">
+          <div class="pillar-meta">
+            <span class="index-num">NHÓM C</span>
+            <span class="tag tag-positive">Điều 11, 12, 15, 21, 35</span>
+          </div>
+          <h3 class="card-title">Ngân hàng thương mại, Chi nhánh NHNNg &amp; Tổ chức tín dụng</h3>
+          <p class="prose" style="font-size: 0.9375rem; margin-bottom: var(--space-xs);">
+            Giữ vai trò <strong>cửa ngõ quyết toán</strong> và <strong>hợp tác quản lý tài khoản đảm bảo</strong>.
+          </p>
+          <ul>
+            <li><strong>Điều kiện tham gia HTTT quốc tế (Điều 21):</strong> Đã được phép hoạt động ngoại hối cơ bản trong nước &amp; quốc tế; quy trình AML/CFT/chống tài trợ phổ biến vũ khí hủy diệt hàng loạt; ANM cấp độ 3 trở lên và hồ sơ bảo đảm hoạt động liên tục.</li>
+            <li><strong>Báo cáo tài khoản đảm bảo thanh toán (Điều 35 K6):</strong> Ngân hàng hợp tác với TGTT có trách nhiệm báo cáo, cung cấp dữ liệu mở và quản lý tài khoản đảm bảo thanh toán (ví điện tử, thu hộ/chi hộ) theo yêu cầu NHNN.</li>
+            <li><strong>Giới hạn tài khoản liên ngân hàng (Điều 15 K1):</strong> TKTT mở giữa các TCTD chỉ phục vụ mục đích thanh toán, không được cho vay, thấu chi hoặc dùng vào mục đích khác.</li>
+            <li><strong>Chuẩn hóa phong tỏa &amp; theo dõi số dư sau đóng TK (Điều 11, 12):</strong> Thực hiện phong tỏa đúng phạm vi sai sót ghi Có nhầm; thiết lập sổ theo dõi trả lại số dư cho người thụ hưởng hợp pháp sau khi đóng TK ngủ đông.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 04: ACCOUNTING POLICY PLANNING -->
+    <section id="sec-accounting" class="reveal-section">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">PHẦN 04</span>
+          <span class="dossier-meta">HOẠCH ĐỊNH CHÍNH SÁCH KẾ TOÁN &amp; KIỂM SOÁT NỘI BỘ</span>
+        </div>
+        <span class="dossier-meta">DÀNH CHO KẾ TOÁN TRƯỞNG &amp; CFO</span>
+      </div>
+
+      <h2 class="section-title">Sáu Trụ Cột Chính Sách Kế Toán Cần Hoạch Định Để Tuân Thủ VBHN 123/2026</h2>
+      <p class="section-lead">
+        Kế toán không chỉ ghi nhận bút toán sau khi giao dịch hoàn tất; dưới VBHN 123/2026, Bộ phận Kế toán – Tài chính phải thiết kế lại chính sách tiền tệ, chứng từ, đối soát và kiểm soát giải ngân để ngăn ngừa từ gốc nguy cơ bị từ chối lệnh thanh toán, phong tỏa tài khoản hoặc vô hiệu hóa tính hợp lệ của chi phí thuế.
+      </p>
+
+      <div class="card-grid-2">
+        <!-- Policy 1 -->
+        <article class="pillar-card">
+          <div class="pillar-meta">
+            <span class="index-num">CHÍNH SÁCH 01</span>
+            <span class="tag tag-danger">Ngăn đóng TK · Điều 12 K1đ</span>
+          </div>
+          <h3 class="card-title">Quản Trị Vòng Đời Tài Khoản &amp; Hồ Sơ Sinh Trắc Học</h3>
+          <p class="prose" style="font-size: 0.9375rem; margin-bottom: 0;">
+            Ngăn chặn rủi ro ngân hàng tự động đóng tài khoản không giao dịch từ 03 năm trở lên khi chưa đối chiếu sinh trắc học hoặc hết hạn giấy tờ pháp lý.
+          </p>
+          <ul>
+            <li>Lập <strong>Sổ theo dõi tập trung toàn bộ TKTT</strong> của doanh nghiệp (bao gồm TK chuyên thu, TK ngoại tệ, TK chi nhánh), cập nhật: ngày giao dịch gần nhất, thời hạn CCCD/hộ chiếu của Người đại diện PL và Kế toán trưởng, trạng thái xác thực sinh trắc học.</li>
+            <li>Đặt cảnh báo nội bộ tại mốc <strong>24 tháng và 30 tháng</strong> không phát sinh giao dịch: quyết định chủ động tất toán thu hồi số dư về TK chính hoặc thực hiện giao dịch định kỳ hợp lệ để tránh chạm ngưỡng 36 tháng.</li>
+            <li>Nếu đã phát sinh TK bị đóng có số dư chưa nhận, kế toán lập hồ sơ theo dõi công nợ phải thu khác để yêu cầu ngân hàng hoàn trả theo Điều 12 K2c.</li>
+          </ul>
+          <div class="policy-box">
+            <strong>Văn bản cần ban hành:</strong> Quy chế mở, rà soát định kỳ 6 tháng/lần và đóng tài khoản ngân hàng doanh nghiệp (bổ sung lịch kiểm tra sinh trắc học &amp; hạn giấy tờ định danh).
+          </div>
+        </article>
+
+        <!-- Policy 2 -->
+        <article class="pillar-card">
+          <div class="pillar-meta">
+            <span class="index-num">CHÍNH SÁCH 02</span>
+            <span class="tag tag-slate">Ủy quyền &amp; Ký số · Điều 10 K2</span>
+          </div>
+          <h3 class="card-title">Chuẩn Hóa Ủy Quyền Thanh Toán &amp; Chữ Ký Số Trên Chứng Từ</h3>
+          <p class="prose" style="font-size: 0.9375rem; margin-bottom: 0;">
+            Đảm bảo tính pháp lý tuyệt đối cho mọi lệnh chi, ủy nhiệm chi và hồ sơ giao dịch điện tử theo Luật Giao dịch điện tử.
+          </p>
+          <ul>
+            <li>Ban hành <strong>Văn bản ủy quyền sử dụng TKTT</strong> quy định rõ phạm vi, hạn mức phê duyệt theo bậc (maker – checker), thời hạn ủy quyền phù hợp Điều 10 K2 và pháp luật dân sự.</li>
+            <li>Thiết lập quy trình thông báo thu hồi ủy quyền ngay lập tức tới ngân hàng khi nhân sự kế toán/tài chính nghỉ việc hoặc luân chuyển vị trí.</li>
+            <li>Cập nhật quy trình lưu trữ chứng từ kế toán điện tử chấp nhận <strong>ký số, ký điện tử</strong> đồng bộ với các mẫu đơn sửa đổi trong Phụ lục NĐ 436/2026/NĐ-CP.</li>
+          </ul>
+          <div class="policy-box">
+            <strong>Văn bản cần ban hành:</strong> Ma trận phân quyền ký duyệt lệnh thanh toán (Approval Matrix) &amp; Quy chế quản lý chứng thư số kế toán.
+          </div>
+        </article>
+
+        <!-- Policy 3 -->
+        <article class="pillar-card">
+          <div class="pillar-meta">
+            <span class="index-num">CHÍNH SÁCH 03</span>
+            <span class="tag tag-danger">Giải ngân &amp; Dòng tiền · Điều 8 K5, K13</span>
+          </div>
+          <h3 class="card-title">Kiểm Soát Giải Ngân Vốn Vay &amp; Tách Bạch Tài Khoản Cá Nhân</h3>
+          <p class="prose" style="font-size: 0.9375rem; margin-bottom: 0;">
+            Chặn đứng rủi ro hình sự/hành chính từ việc mượn tài khoản cá nhân và khai báo sai tình trạng tài khoản khi giải ngân tín dụng.
+          </p>
+          <ul>
+            <li>Cấm hạch toán thu tiền bán hàng hoặc thanh toán cho nhà cung cấp qua tài khoản cá nhân của Giám đốc/nhân viên dưới danh nghĩa "nhận hộ, chi hộ không hợp đồng" nhằm tránh cấu thành hành vi cho mượn/thuê TKTT (Điều 8 K5).</li>
+            <li>Khi lập hồ sơ giải ngân vốn vay ngân hàng, kế toán kiểm tra chéo danh mục TKTT của bên thụ hưởng/doanh nghiệp, nghiêm cấm phát hành văn bản cam kết <em>"không có TKTT"</em> trái thực tế (Điều 8 K13).</li>
+            <li>Đảm bảo nguyên tắc đủ số dư Có (hoặc hạn mức thấu chi hợp lệ) trước khi đẩy lệnh thanh toán để tránh bị ngân hàng từ chối lệnh (Điều 10 K3, K5).</li>
+          </ul>
+          <div class="policy-box">
+            <strong>Văn bản cần ban hành:</strong> Quy trình kiểm soát hồ sơ giải ngân tín dụng &amp; Chính sách nghiêm cấm luân chuyển tiền công ty qua tài khoản cá nhân.
+          </div>
+        </article>
+
+        <!-- Policy 4 -->
+        <article class="pillar-card">
+          <div class="pillar-meta">
+            <span class="index-num">CHÍNH SÁCH 04</span>
+            <span class="tag tag-positive">Hạch toán TGTT · Điều 3, 6, 31</span>
+          </div>
+          <h3 class="card-title">Hạch Toán &amp; Đối Soát Ví Điện Tử, Thẻ Trả Trước, Tiền Đang Chuyển</h3>
+          <p class="prose" style="font-size: 0.9375rem; margin-bottom: 0;">
+            Phân loại chính xác bản chất tiền điện tử (VND đối ứng 1:1) và quyền yêu cầu sao kê đối soát từ tổ chức trung gian thanh toán.
+          </p>
+          <ul>
+            <li>Mở chi tiết sổ kế toán theo dõi riêng: <strong>Tiền gửi tại NHTM</strong>, <strong>Số dư Ví điện tử / Thẻ trả trước hợp pháp</strong> (lưu trữ tiền điện tử VND), và <strong>Tiền đang chuyển qua Cổng thanh toán / Dịch vụ thu hộ – chi hộ</strong> cho tới khi tiền về TKTT doanh nghiệp.</li>
+            <li>Thực thi quyền yêu cầu tổ chức TGTT cung cấp dữ liệu giao dịch và số dư định kỳ (Điều 31 K2) để đối soát T+1 giữa phần mềm bán hàng, cổng thanh toán và sổ phụ ngân hàng.</li>
+            <li><em>Bổ sung cho Kế toán tại DN Fintech/Bưu chính:</em> Hạch toán tách biệt <strong>Tài khoản đảm bảo thanh toán</strong>; lập bảng kiểm tra đối ứng cuối ngày đảm bảo Tổng số dư TK đảm bảo ≥ Tổng số dư ví phát hành (Điều 6 K3) và nộp tiền mặt cuối ngày vào ngân hàng (Điều 19 K4).</li>
+          </ul>
+          <div class="policy-box">
+            <strong>Văn bản cần ban hành:</strong> Hướng dẫn hạch toán chi tiết tiền điện tử, tiền đang chuyển qua TGTT &amp; Quy trình đối soát doanh thu đa kênh T+1.
+          </div>
+        </article>
+
+        <!-- Policy 5 -->
+        <article class="pillar-card">
+          <div class="pillar-meta">
+            <span class="index-num">CHÍNH SÁCH 05</span>
+            <span class="tag">Rủi ro Phong tỏa &amp; PTTT · Điều 8 K6, 11</span>
+          </div>
+          <h3 class="card-title">Xử Lý Kế Toán Khi Bị Phong Tỏa Nhầm &amp; Sàng Lọc PTTT Hợp Pháp</h3>
+          <p class="prose" style="font-size: 0.9375rem; margin-bottom: 0;">
+            Chuẩn hóa bút toán khi nhận tiền ghi Có nhầm bị phong tỏa và thiết lập hàng rào lọc phương tiện thanh toán tại khâu thu ngân.
+          </p>
+          <ul>
+            <li>Cập nhật danh mục phương tiện thanh toán hợp pháp trên phần mềm POS/ERP; từ chối ghi nhận doanh thu và thanh toán công nợ bằng công cụ ngoài Điều 3 K10 (Điều 8 K6).</li>
+            <li>Khi phát hiện khoản ghi Có bất thường/nhầm lẫn trên TKTT: kế toán <strong>không hạch toán vào doanh thu</strong>, tạm treo trên tài khoản phải trả khác, đối chiếu xác nhận với ngân hàng để xử lý hoàn trả phần bị phong tỏa (tối đa bằng số tiền nhầm lẫn theo Điều 11 K1c).</li>
+            <li>Nếu doanh nghiệp bị phong tỏa tài khoản trái pháp luật gây thiệt hại dòng tiền: thu thập ngay thông báo từ chối lệnh, chứng từ lãi phạt chậm trả hợp đồng để yêu cầu bồi thường theo Điều 11 K3.</li>
+          </ul>
+          <div class="policy-box">
+            <strong>Văn bản cần ban hành:</strong> Quy trình xử lý tiền chuyển nhầm/tài khoản bị phong tỏa &amp; Danh mục phương tiện thanh toán được chấp nhận tại doanh nghiệp.
+          </div>
+        </article>
+
+        <!-- Policy 6 -->
+        <article class="pillar-card">
+          <div class="pillar-meta">
+            <span class="index-num">CHÍNH SÁCH 06</span>
+            <span class="tag tag-slate">Quốc tế &amp; Thuế · Điều 5</span>
+          </div>
+          <h3 class="card-title">Kiểm Soát Thanh Toán Quốc Tế, Ngoại Hối &amp; Hồ Sơ Thuế – AML</h3>
+          <p class="prose" style="font-size: 0.9375rem; margin-bottom: 0;">
+            Bảo vệ tính hợp lệ của chứng từ thanh toán không dùng tiền mặt phục vụ khấu trừ thuế GTGT, chi phí được trừ TNDN và thanh tra ngoại hối.
+          </p>
+          <ul>
+            <li>Mọi giao dịch mua hàng hóa, dịch vụ nước ngoài thực hiện qua tổ chức TGTT phải kiểm tra chứng từ chứng minh khâu thanh toán, quyết toán cuối cùng đi qua NHTM/CN NHNNg được phép hoạt động ngoại hối (Điều 5 K5).</li>
+            <li>Nếu doanh nghiệp thu tiền từ khách nước ngoài/không cư trú tại VN qua ví nước ngoài: yêu cầu đối tác cung cấp văn bản xác nhận kết nối hợp pháp qua NHTM được NHNN chấp thuận hoặc tổ chức chuyển mạch quốc tế tại VN (Điều 5 K3).</li>
+            <li>Lưu trữ đồng bộ bộ chứng từ (Hợp đồng, hóa đơn/tờ khai, điện chuyển tiền SWIFT/chứng từ ngân hàng/báo cáo TGTT) đáp ứng yêu cầu cung cấp thông tin kịp thời về thuế, bảo vệ dữ liệu và AML/CFT theo Điều 5 K1, K6.</li>
+          </ul>
+          <div class="policy-box">
+            <strong>Văn bản cần ban hành:</strong> Checklist kiểm soát chứng từ thanh toán xuyên biên giới (Inbound/Outbound) trước khi hạch toán chi phí &amp; kê khai thuế.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 05: INTERACTIVE COMPLIANCE & POLICY PLANNER -->
+    <section id="sec-planner" class="reveal-section">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">PHẦN 05</span>
+          <span class="dossier-meta">CÔNG CỤ HOẠCH ĐỊNH &amp; TỰ KIỂM TUÂN THỦ TRƯỚC 01/03/2027</span>
+        </div>
+        <span class="dossier-meta">LƯU TRẠNG THÁI TỰ ĐỘNG</span>
+      </div>
+
+      <h2 class="section-title">Bảng Tự Kiểm Mức Độ Sẵn Sàng Của Doanh Nghiệp Và Phòng Kế Toán</h2>
+      <p class="section-lead">
+        Chọn loại hình doanh nghiệp để lọc danh mục hành động trọng yếu, đánh dấu tiến độ thực hiện của đơn vị và xuất báo cáo kế hoạch tuân thủ phục vụ cuộc họp Ban Giám đốc trước ngày 01/03/2027.
+      </p>
+
+      <div class="planner-panel">
+        <!-- Controls -->
+        <div class="planner-controls">
+          <div class="field-group">
+            <label for="profile-select" class="field-label">Loại hình doanh nghiệp áp dụng</label>
+            <select id="profile-select" class="field-select" onchange="changeProfile(this.value)">
+              <option value="all">Toàn bộ danh mục (12 hạng mục)</option>
+              <option value="merchant">DN Thương mại, Sản xuất, Dịch vụ, XNK</option>
+              <option value="fintech">Tổ chức Trung gian thanh toán / Bưu chính công ích</option>
+              <option value="accounting">Trọng tâm Phòng Kế toán – Tài chính</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="org-name-input" class="field-label">Tên đơn vị (tùy chọn khi xuất báo cáo)</label>
+            <input id="org-name-input" type="text" class="field-input" placeholder="Ví dụ: Công ty CP Thương mại Minh An" oninput="updateOrgName(this.value)">
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn-primary" onclick="exportChecklist()">
+              <i data-lucide="download" style="width:16px;height:16px;" aria-hidden="true"></i>
+              Xuất kế hoạch (CSV)
+            </button>
+            <button type="button" id="reset-btn" class="btn-secondary" onclick="handleResetClick(this)">
+              <i data-lucide="rotate-ccw" style="width:16px;height:16px;" aria-hidden="true"></i>
+              Đặt lại tiến độ
+            </button>
+          </div>
+        </div>
+
+        <!-- Readiness Summary Strip -->
+        <div class="readiness-strip">
+          <div>
+            <span class="fig-label">Tỷ lệ sẵn sàng (theo bộ lọc)</span>
+            <div style="display:flex; align-items:baseline; gap:var(--space-sm);">
+              <strong id="readiness-pct" style="font-family:var(--font-headline); font-size:1.75rem; color:var(--secondary); font-variant-numeric:tabular-nums;">0%</strong>
+              <span id="readiness-count" class="dossier-meta">0 / 12 hạng mục</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div id="readiness-bar" class="progress-fill"></div>
+            </div>
+          </div>
+          <div>
+            <span class="fig-label">Trọng tâm 01/03/2027 đã xong</span>
+            <div id="critical-count" style="font-family:var(--font-headline); font-size:1.375rem; font-weight:600; color:var(--on-surface); font-variant-numeric:tabular-nums; margin-top:var(--space-xs);">0 / 6 mục ưu tiên</div>
+            <div class="fig-note" style="font-size:0.8125rem; color:var(--on-surface-variant);">Các mục gắn nhãn sửa đổi NĐ 436/2026</div>
+          </div>
+          <div>
+            <span class="fig-label">Trạng thái lưu trữ</span>
+            <div id="planner-status" class="inline-status" style="margin-top:var(--space-xs);">Chưa có đánh dấu nào — chọn hạng mục bên dưới để bắt đầu lập kế hoạch.</div>
+          </div>
+        </div>
+
+        <!-- Checklist Items Container -->
+        <div id="checklist-container" class="checklist-group" role="list"></div>
+
+        <details class="inline-detail">
+          <summary>Xem hướng dẫn áp dụng thực tế cho cuộc họp Ban Giám đốc &amp; Kế toán trưởng</summary>
+          <p class="prose" style="font-size:0.875rem; margin-top:var(--space-sm); margin-bottom:0;">
+            Các hạng mục có nhãn <strong>Mốc 01/03/2027</strong> phản ánh những điều khoản được sửa đổi, bổ sung trực tiếp bởi Nghị định 436/2026/NĐ-CP trong VBHN 123/2026/VBHN-NĐ-NHNN. Doanh nghiệp nên hoàn thành việc rà soát tài khoản ngân hàng, sinh trắc học người đại diện, danh mục phương tiện thanh toán và đối tác cổng thanh toán quốc tế trước ngày <strong>15/02/2027</strong> để có biên độ an toàn xử lý phát sinh với ngân hàng trước khi nghị định sửa đổi có hiệu lực.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FOOTER / SOURCES -->
+    <footer class="dossier-footer">
+      <div>
+        <strong>Nguồn căn cứ pháp lý:</strong> Văn bản hợp nhất số <a href="https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-123-2026-vbhn-nd-nhnn-472225.htm" target="_blank" rel="noopener">123/2026/VBHN-NĐ-NHNN</a> ngày 18/12/2026 của Ngân hàng Nhà nước Việt Nam (hợp nhất Nghị định số <a href="https://vanban.chinhphu.vn/?pageid=27160&amp;docid=210262" target="_blank" rel="noopener">52/2024/NĐ-CP</a> ngày 15/5/2024 có hiệu lực từ 01/7/2024 và Nghị định số <a href="https://vanban.chinhphu.vn/?pageid=27160&amp;docid=220546" target="_blank" rel="noopener">436/2026/NĐ-CP</a> ngày 05/12/2026 có hiệu lực từ 01/3/2027 quy định về thanh toán không dùng tiền mặt).
+      </div>
+      <div>
+        Lưu ý chuyên môn: Tài liệu này tổng hợp phân tích học thuật liên ngành (Kinh tế – Tài chính – Luật) dựa trên toàn văn trích lục VBHN 123/2026/VBHN-NĐ-NHNN phục vụ hoạch định quản trị và chính sách kế toán nội bộ; khi áp dụng vào giao dịch đặc thù, doanh nghiệp cần đối chiếu thêm các Thông tư hướng dẫn chi tiết của Ngân hàng Nhà nước và pháp luật về thuế, kế toán hiện hành.
+      </div>
+    </footer>
+
+  </main>
+  <div class="kz kz-f"><div class="kz-w">Hotline / Zalo: <a href="tel:0901455988">0901 455 988</a> · <a href="index.html">ketoan.net.vn</a> · <a href="index.html#van-ban-luat">Xem toàn văn văn bản luật</a></div></div>
+
+  <api-shim></api-shim>
+  <script>
+    const checklistData = [
+      {
+        id: `chk-1`,
+        title: `Kiểm kê toàn bộ tài khoản thanh toán doanh nghiệp & kiểm tra ngưỡng 03 năm không giao dịch`,
+        desc: `Rà soát các TKTT ít hoạt động để tránh bị ngân hàng đóng theo Điều 12 K1đ (áp dụng từ 01/03/2027 khi không giao dịch ≥ 3 năm và hết hạn giấy tờ/chưa đối chiếu sinh trắc học).`,
+        ref: `Điều 12 K1đ, K2c`,
+        groups: [`merchant`, `accounting`],
+        critical2027: true
+      },
+      {
+        id: `chk-2`,
+        title: `Hoàn tất đối chiếu sinh trắc học & cập nhật CCCD/hộ chiếu còn hạn của Người đại diện PL, Kế toán trưởng`,
+        desc: `Đảm bảo toàn bộ hồ sơ định danh chủ tài khoản và người kiểm soát chứng từ tại ngân hàng không bị hết hiệu lực hoặc thiếu dữ liệu sinh trắc học.`,
+        ref: `Điều 12 K1đ, Điều 14 K2`,
+        groups: [`merchant`, `fintech`, `accounting`],
+        critical2027: true
+      },
+      {
+        id: `chk-3`,
+        title: `Loại bỏ hoàn toàn phương tiện thanh toán không hợp pháp khỏi quy trình thu/chi`,
+        desc: `Ban hành danh mục PTTT hợp pháp được phép chấp nhận tại doanh nghiệp (UNC, séc, thẻ, ví điện tử VND cấp phép); cấm chấp nhận tài sản mã hóa hoặc công cụ quy đổi ngoài Điều 3 K10.`,
+        ref: `Điều 3 K10–11, Điều 8 K6`,
+        groups: [`merchant`, `accounting`],
+        critical2027: true
+      },
+      {
+        id: `chk-4`,
+        title: `Rà soát kênh thu tiền của người nước ngoài / người không cư trú tại Việt Nam`,
+        desc: `Xác nhận bằng văn bản rằng cổng/ứng dụng thanh toán nước ngoài tại điểm bán của DN đi qua NHTM được chấp thuận hoặc tổ chức chuyển mạch tài chính quốc tế được NHNN cấp phép.`,
+        ref: `Điều 5 K3`,
+        groups: [`merchant`, `accounting`],
+        critical2027: true
+      },
+      {
+        id: `chk-5`,
+        title: `Chuẩn hóa luồng quyết toán thanh toán hàng hóa, dịch vụ nước ngoài qua NHTM ngoại hối`,
+        desc: `Kiểm tra mọi giao dịch mua dịch vụ xuyên biên giới qua tổ chức TGTT đều được thanh toán, quyết toán qua NHTM/CN NHNNg được phép hoạt động ngoại hối trên thị trường quốc tế.`,
+        ref: `Điều 5 K5`,
+        groups: [`merchant`, `accounting`],
+        critical2027: false
+      },
+      {
+        id: `chk-6`,
+        title: `Chấm dứt sử dụng tài khoản cá nhân nhận/chi hộ tiền doanh nghiệp`,
+        desc: `Thiết lập kiểm soát nội bộ nghiêm cấm thuê, mượn, cho mượn TKTT hoặc ví điện tử; mọi dòng tiền kinh doanh phải đi qua tài khoản mang tên doanh nghiệp.`,
+        ref: `Điều 8 K5`,
+        groups: [`merchant`, `accounting`],
+        critical2027: false
+      },
+      {
+        id: `chk-7`,
+        title: `Khóa rủi ro cam kết sai "không có TKTT" trong hồ sơ giải ngân vốn vay`,
+        desc: `Cập nhật checklist thẩm định hồ sơ tín dụng nội bộ, cấm ký xác nhận không có TKTT để giải ngân trái quy định khi doanh nghiệp hoặc bên liên quan đã có tài khoản.`,
+        ref: `Điều 8 K13`,
+        groups: [`merchant`, `accounting`],
+        critical2027: false
+      },
+      {
+        id: `chk-8`,
+        title: `Ban hành Văn bản ủy quyền sử dụng TKTT & Quy chế ký số chứng từ kế toán`,
+        desc: `Chuẩn hóa ủy quyền bằng văn bản về hạn mức, thời hạn; đồng bộ chữ ký số/chữ ký điện tử theo Luật Giao dịch điện tử phù hợp mẫu biểu Phụ lục NĐ 436/2026.`,
+        ref: `Điều 10 K2, Phụ lục`,
+        groups: [`merchant`, `fintech`, `accounting`],
+        critical2027: true
+      },
+      {
+        id: `chk-9`,
+        title: `Thiết kế quy trình hạch toán Tiền điện tử, Tiền đang chuyển TGTT & Xử lý phong tỏa nhầm`,
+        desc: `Tách biệt sổ chi tiết ví điện tử/thẻ trả trước (VND 1:1), đối soát T+1 báo cáo từ TGTT, và quy định treo phải trả khác khi phát hiện ngân hàng ghi Có nhầm bị phong tỏa.`,
+        ref: `Điều 6, Điều 11 K1c, Điều 31 K2`,
+        groups: [`merchant`, `accounting`],
+        critical2027: false
+      },
+      {
+        id: `chk-10`,
+        title: `Duy trì tài khoản đảm bảo thanh toán ví điện tử ≥ tổng số dư ví đã phát hành (Fintech)`,
+        desc: `Áp dụng cho tổ chức TGTT cung ứng ví điện tử: kiểm tra đối ứng hàng ngày và chỉ cho phép liên kết ví với TKTT/thẻ ghi nợ của chính chủ khách hàng.`,
+        ref: `Điều 6 K3`,
+        groups: [`fintech`, `accounting`],
+        critical2027: true
+      },
+      {
+        id: `chk-11`,
+        title: `Đạt chuẩn An ninh mạng Cấp độ 3 hoặc Cấp độ 4 & Xây dựng công cụ giám sát trực tuyến`,
+        desc: `TGTT và Bưu chính công ích rà soát chứng nhận ANM cấp độ 3 (ví/cổng/thu chi hộ/bưu chính) hoặc cấp độ 4 + ≥25 triệu GD/ngày (chuyển mạch/bù trừ) và kết nối giám sát NHNN.`,
+        ref: `Điều 19 K1, Điều 22 K2, Điều 35 K5`,
+        groups: [`fintech`],
+        critical2027: false
+      },
+      {
+        id: `chk-12`,
+        title: `Cập nhật quy trình nộp hồ sơ số qua Cổng DVCQG / NHNN chi nhánh Khu vực`,
+        desc: `Rà soát lại lịch gia hạn văn bản chấp thuận (trước 60 ngày), thông báo thay đổi giải pháp kỹ thuật (trước 60 ngày) và đầu mối NHNN chi nhánh Khu vực.`,
+        ref: `Điều 14, Điều 20 K3, Điều 23`,
+        groups: [`fintech`],
+        critical2027: true
+      }
+    ];
+
+    let appState = {
+      profile: `all`,
+      orgName: ``,
+      checkedIds: [],
+      compFilter: `all`
+    };
+
+    function scrollToSection(id) {
+      const target = document.getElementById(id);
+      if (target) {
+        target.scrollIntoView({ behavior: `smooth`, block: `start` });
+      }
+    }
+
+    function filterComparison(category, btnEl) {
+      appState.compFilter = category;
+      const buttons = document.querySelectorAll(`#sec-takeaways .filter-btn`);
+      buttons.forEach(function(b) {
+        b.classList.remove(`active`);
+      });
+      if (btnEl) {
+        btnEl.classList.add(`active`);
+      }
+      const rows = document.querySelectorAll(`#comparison-table tbody tr`);
+      rows.forEach(function(row) {
+        const rowCat = row.getAttribute(`data-cat`);
+        if (category === `all` || rowCat === category) {
+          row.style.display = ``;
+        } else {
+          row.style.display = `none`;
+        }
+      });
+      persistState();
+    }
+
+    function filterEnterprise(group, btnEl) {
+      const buttons = document.querySelectorAll(`#sec-compliance .filter-btn`);
+      buttons.forEach(function(b) {
+        b.classList.remove(`active`);
+      });
+      if (btnEl) {
+        btnEl.classList.add(`active`);
+      }
+      const cards = document.querySelectorAll(`#enterprise-cards article`);
+      cards.forEach(function(card) {
+        const ent = card.getAttribute(`data-ent`);
+        if (group === `all` || ent === group) {
+          card.style.display = `flex`;
+        } else {
+          card.style.display = `none`;
+        }
+      });
+    }
+
+    function changeProfile(profileVal) {
+      appState.profile = profileVal;
+      renderChecklist();
+      persistState();
+    }
+
+    function updateOrgName(val) {
+      appState.orgName = val;
+      persistState();
+    }
+
+    function toggleCheckItem(itemId) {
+      const idx = appState.checkedIds.indexOf(itemId);
+      if (idx === -1) {
+        appState.checkedIds.push(itemId);
+      } else {
+        appState.checkedIds.splice(idx, 1);
+      }
+      renderChecklist();
+      updateStatusMessage(`Đã cập nhật và lưu tiến độ tự kiểm tuân thủ.`);
+      persistState();
+    }
+
+    function handleResetClick(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Nhấn lại lần nữa để xác nhận xóa`;
+        updateStatusMessage(`Cảnh báo: Nhấn nút Đặt lại một lần nữa để xóa toàn bộ dấu kiểm đã lưu.`);
+        setTimeout(function() {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.innerHTML = `<i data-lucide="rotate-ccw" style="width:16px;height:16px;" aria-hidden="true"></i> Đặt lại tiến độ`;
+            refreshIcons();
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.innerHTML = `<i data-lucide="rotate-ccw" style="width:16px;height:16px;" aria-hidden="true"></i> Đặt lại tiến độ`;
+      appState.checkedIds = [];
+      appState.orgName = ``;
+      const orgInput = document.getElementById(`org-name-input`);
+      if (orgInput) orgInput.value = ``;
+      renderChecklist();
+      updateStatusMessage(`Đã đặt lại toàn bộ bảng tự kiểm về trạng thái ban đầu.`);
+      persistState();
+      refreshIcons();
+    }
+
+    function updateStatusMessage(msg) {
+      const statusEl = document.getElementById(`planner-status`);
+      if (statusEl) {
+        statusEl.textContent = msg;
+      }
+    }
+
+    function getVisibleChecklistItems() {
+      if (appState.profile === `all`) {
+        return checklistData;
+      }
+      return checklistData.filter(function(item) {
+        return item.groups.indexOf(appState.profile) !== -1;
+      });
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById(`checklist-container`);
+      if (!container) return;
+
+      const items = getVisibleChecklistItems();
+      let html = ``;
+      let checkedInView = 0;
+      let criticalTotal = 0;
+      let criticalDone = 0;
+
+      items.forEach(function(item) {
+        const isChecked = appState.checkedIds.indexOf(item.id) !== -1;
+        if (isChecked) checkedInView += 1;
+        if (item.critical2027) {
+          criticalTotal += 1;
+          if (isChecked) criticalDone += 1;
+        }
+
+        const badge2027 = item.critical2027
+          ? `<span class="tag tag-danger">Mốc 01/03/2027</span>`
+          : `<span class="tag tag-slate">Nền tảng NĐ 52/2024</span>`;
+
+        html += `
+          <div class="check-item ${isChecked ? `checked` : ``}" role="listitem">
+            <div class="check-hit-area">
+              <button type="button"
+                class="check-box-btn"
+                aria-pressed="${isChecked ? `true` : `false`}"
+                aria-label="Đánh dấu hoàn thành: ${item.title}"
+                onclick="toggleCheckItem('${item.id}')">
+                ${isChecked ? `<i data-lucide="check" style="width:15px;height:15px;" aria-hidden="true"></i>` : ``}
+              </button>
+            </div>
+            <div class="check-body">
+              <div class="check-title" onclick="toggleCheckItem('${item.id}')">${item.title}</div>
+              <div class="check-desc">${item.desc}</div>
+              <div class="check-tags">
+                ${badge2027}
+                <span class="tag">${item.ref}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+
+      const pct = items.length > 0 ? Math.round((checkedInView / items.length) * 100) : 0;
+      const pctEl = document.getElementById(`readiness-pct`);
+      const countEl = document.getElementById(`readiness-count`);
+      const barEl = document.getElementById(`readiness-bar`);
+      const critEl = document.getElementById(`critical-count`);
+
+      if (pctEl) pctEl.textContent = `${pct}%`;
+      if (countEl) countEl.textContent = `${checkedInView} / ${items.length} hạng mục`;
+      if (barEl) barEl.style.width = `${pct}%`;
+      if (critEl) critEl.textContent = `${criticalDone} / ${criticalTotal} mục ưu tiên`;
+
+      const profileSelect = document.getElementById(`profile-select`);
+      if (profileSelect) profileSelect.value = appState.profile;
+
+      const orgInput = document.getElementById(`org-name-input`);
+      if (orgInput && orgInput.value !== appState.orgName) {
+        orgInput.value = appState.orgName;
+      }
+
+      refreshIcons();
+    }
+
+    function escapeCsv(val) {
+      const str = String(val || ``).replace(/"/g, `""`);
+      return `"${str}"`;
+    }
+
+    function exportChecklist() {
+      const items = getVisibleChecklistItems();
+      const orgLabel = appState.orgName.trim() || `Doanh nghiệp (chưa nhập tên)`;
+      const lines = [
+        `Báo cáo tự kiểm tuân thủ VBHN 123/2026/VBHN-NĐ-NHNN`,
+        `Đơn vị,${escapeCsv(orgLabel)}`,
+        `Nhóm áp dụng,${escapeCsv(appState.profile)}`,
+        ``,
+        `STT,Trạng thái,Hạng mục hành động,Mốc hiệu lực,Căn cứ điều khoản,Mô tả chi tiết`
+      ];
+
+      items.forEach(function(item, index) {
+        const done = appState.checkedIds.indexOf(item.id) !== -1 ? `Đã hoàn thành` : `Chưa hoàn thành`;
+        const milestone = item.critical2027 ? `01/03/2027 (NĐ 436)` : `01/07/2024 (NĐ 52)`;
+        lines.push([
+          index + 1,
+          escapeCsv(done),
+          escapeCsv(item.title),
+          escapeCsv(milestone),
+          escapeCsv(item.ref),
+          escapeCsv(item.desc)
+        ].join(`,`));
+      });
+
+      const csvContent = `\uFEFF` + lines.join(`\n`);
+      const filename = `ke-hoach-tuan-thu-vbhn-123-2026.csv`;
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: csvContent,
+          contentType: `text/csv`,
+          encoding: `UTF-8`,
+          filename: filename
+        });
+        updateStatusMessage(`Đã xuất tệp ${filename} (${items.length} hạng mục).`);
+      } else {
+        const blob = new Blob([csvContent], { type: `text/csv;charset=utf-8;` });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement(`a`);
+        link.href = url;
+        link.download = filename;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+        updateStatusMessage(`Đã tải xuống ${filename}.`);
+      }
+    }
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function setupScrollReveal() {
+      if (!(`IntersectionObserver` in window)) return;
+      const sections = document.querySelectorAll(`.reveal-section`);
+      sections.forEach(function(sec) {
+        sec.classList.add(`pending`);
+      });
+      const observer = new IntersectionObserver(function(entries, obs) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove(`pending`);
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      sections.forEach(function(sec) {
+        observer.observe(sec);
+      });
+    }
+
+    async function persistState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState({
+            profile: appState.profile,
+            orgName: appState.orgName,
+            checkedIds: appState.checkedIds,
+            compFilter: appState.compFilter
+          });
+        }
+      } catch (err) {
+        // Ignore persistence errors outside host environment
+      }
+    }
+
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (typeof saved.profile === `string`) appState.profile = saved.profile;
+            if (typeof saved.orgName === `string`) appState.orgName = saved.orgName;
+            if (Array.isArray(saved.checkedIds)) appState.checkedIds = saved.checkedIds;
+            if (typeof saved.compFilter === `string`) appState.compFilter = saved.compFilter;
+          }
+        }
+      } catch (err) {
+        // Proceed with defaults
+      }
+
+      if (appState.compFilter && appState.compFilter !== `all`) {
+        const compButtons = document.querySelectorAll(`#sec-takeaways .filter-btn`);
+        let targetBtn = null;
+        compButtons.forEach(function(b) {
+          const oc = b.getAttribute(`onclick`) || ``;
+          if (oc.indexOf(`'${appState.compFilter}'`) !== -1) targetBtn = b;
+        });
+        filterComparison(appState.compFilter, targetBtn);
+      }
+
+      renderChecklist();
+      if (appState.checkedIds.length > 0) {
+        updateStatusMessage(`Đã khôi phục ${appState.checkedIds.length} hạng mục đã hoàn thành từ phiên làm việc trước.`);
+      }
+      setupScrollReveal();
+      refreshIcons();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>

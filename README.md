@@ -35,9 +35,12 @@ Các lệnh này cũng có sẵn trong VS Code: **Terminal → Run Task…**
 
 ```
 index.html              Khung trang: header, menu, các "view" (mỗi trang là một <section class="view" id="v-…">), footer
+chu-doanh-nghiep.html   Trang bài phân tích "Chủ doanh nghiệp" (trang riêng, có menu và footer riêng: đổi menu ở index.html thì đổi cả ở đây)
 assets/css/style.css    Toàn bộ giao diện (màu chủ đạo trong :root: --b xanh, --y vàng, --r đỏ)
 assets/js/app.js        Toàn bộ dữ liệu và chức năng phía trình duyệt
-assets/img/logo.png     Logo Kế toán AZ
+assets/img/hero.webp    Hình đầu trang chủ
+assets/img/chuyen-muc/  Hình minh họa từng chuyên mục bài giảng (1280 x 720)
+assets/img/logo.png     Logo cũ, hiện không dùng
 admin.php               Trang quản trị: Nội dung trang, Biểu mẫu, Học viên, đổi mật khẩu
 admin-noidung.js        Trình sửa nội dung trong trang quản trị
 common.php              Hàm dùng chung: đọc/ghi JSON, khóa file, làm sạch dữ liệu, lọc HTML bài giảng
@@ -48,6 +51,7 @@ noi-dung-mac-dinh.json  Nội dung mặc định hiển thị trong trang quản
 manifest.webmanifest, sw.js, icon-*.png   Phần "app cài từ website" (PWA)
 .htaccess               Cấu hình Apache: chuyển sang HTTPS, bỏ www, chặn file nội bộ (bật SSL trước khi tải lên)
 robots.txt, sitemap.xml Khai báo cho Google (sửa lastmod trong sitemap.xml khi cập nhật lớn)
+deploy/                 Cấu hình Docker và hướng dẫn cập nhật trên VPS
 tools/                  Script hỗ trợ (tạo nội dung mặc định, đóng gói)
 data/, uploads/         Tự tạo khi chạy: dữ liệu thật (KHÔNG đưa lên git, nhớ sao lưu trên hosting)
 ```
@@ -63,7 +67,6 @@ Toàn bộ mã nằm trong một khối `{ … }` nên các biến không lọt 
 | `const PATH` | Thứ tự bài trong từng khóa học |
 | `const GOV` | Đường link văn bản luật trên trang của Chính phủ |
 | `const LAWG` | Trang **Văn bản luật**, chia theo sắc thuế |
-| `const GLX` | **Từ điển**, có trích dẫn định nghĩa theo luật |
 | `const CATS` | Chuyên mục bài giảng |
 | `const NEWS` | Tin "Điểm mới cần nắm" |
 | `const COURSES` | Các chương trình **kèm 1-1** |
@@ -81,6 +84,16 @@ Toàn bộ mã nằm trong một khối `{ … }` nên các biến không lọt 
 | `function icsFile`, `checkRemind` | Nhắc hạn nộp thuế (.ics và thông báo) |
 | `function initUser`, `function me()` | Tài khoản học viên, trang "Của tôi" |
 | `function applySettings` | Áp dụng hotline, tiêu đề… do chủ web sửa trong trang quản trị |
+
+### Thêm hình cho chuyên mục
+
+1. Chép hình vào `assets/img/chuyen-muc/`, ví dụ `thue-tncn.webp`.
+2. Trong `const CATS`, thêm `img:'thue-tncn'` vào dòng của chuyên mục đó. Chuyên mục chưa có `img` thì tự hiện khối màu có chữ.
+3. Thêm đường dẫn hình vào `tools/dong-goi.js`.
+
+### Công cụ tính thuế TNCN
+
+Khung HTML là `id="ke-khai-tncn"` trong `index.html`, chỉ hiện ở chuyên mục Thuế TNCN (`#cm-thue-tncn`, xem `function cm`). Phần tính nằm ở `function pit` và `function calc`.
 
 ### Thêm câu trắc nghiệm
 
@@ -107,13 +120,15 @@ Mã phải theo dạng `d` + 2 chữ số, vì máy chủ chỉ nhận mã như 
 - **Nội dung chủ web sửa trong admin được ưu tiên hơn nội dung trong `app.js`.** Mỗi mục đã chỉnh trong admin (tin, dịch vụ, bài giảng…) sẽ thay hẳn dữ liệu mặc định của mục đó. Muốn bản sửa trong code có hiệu lực thì bấm "Khôi phục mặc định" cho mục đó trong admin.
 - Sửa dữ liệu mặc định trong `app.js` xong thì chạy `npm run defaults`, để trang quản trị thấy nội dung mới.
 - Mọi chữ do người dùng nhập đều phải hiển thị qua hàm `esc()` để chống chèn mã. Nội dung bài giảng (HTML) được `clean_html()` trong `common.php` lọc trước khi lưu.
-- Thay đổi CSS/JS lớn thì tăng `ktnv-v2` trong `sw.js` lên `ktnv-v3`… để app trên điện thoại học viên xóa bộ nhớ đệm cũ. App vẫn luôn ưu tiên lấy bản mới khi có mạng.
+- Thay đổi CSS/JS lớn thì tăng số phiên bản `ktnv-v…` trong `sw.js` để app trên điện thoại học viên xóa bộ nhớ đệm cũ. App vẫn luôn ưu tiên lấy bản mới khi có mạng.
 - Số điện thoại, Zalo, giờ làm việc nên sửa trong admin (**Cài đặt chung**) thay vì sửa code.
 - Nội dung thuế (thuế suất, hạn nộp, mẫu tờ khai) cập nhật đến tháng 12/2026. Cần rà lại khi có văn bản mới.
 
-## 5. Đưa lên hosting
+## 5. Đưa lên web
 
-Chạy `npm run zip` rồi tải nội dung thư mục `dist/` lên `public_html`. Nếu không dùng Node thì tải lên đúng các file liệt kê trong `tools/dong-goi.js`.
+Web thật chạy trên VPS: push lên GitHub rồi `git pull` trên máy chủ, xem `deploy/HUONG-DAN-VPS.md`.
+
+Nếu dùng hosting thường: chạy `npm run zip` rồi tải nội dung thư mục `dist/` lên `public_html`. Nếu không dùng Node thì tải lên đúng các file liệt kê trong `tools/dong-goi.js`.
 
 Xem thêm `HUONG-DAN-CAI-DAT.txt`: tạo tài khoản admin, SSL, sao lưu `data/` và `uploads/`.
 

@@ -30,6 +30,11 @@
    "l": "c1"
   },
   {
+   "k": "Từ 01/3/2027",
+   "t": "Tài khoản 3 năm không giao dịch có thể bị đóng; cấm chấp nhận phương tiện thanh toán không hợp pháp (NĐ 436/2026/NĐ-CP).",
+   "l": ""
+  },
+  {
    "k": "TT 89/2026",
    "t": "Mẫu tờ khai mới thay Thông tư 80/2021 cho kỳ tính thuế từ 01/7/2026; cập nhật HTKK trước khi lập.",
    "l": ""
@@ -418,7 +423,7 @@
    ],
    "s": "Doanh nghiệp nào áp dụng chế độ nào từ năm 2026, và những gì cần làm khi chuyển đổi.",
    "lb": "TT 99",
-   "b": "<ul><li><b>Thông tư 99/2025/TT-BTC</b>: chế độ kế toán doanh nghiệp, thay Thông tư 200/2014 từ 01/01/2026. Áp dụng cho DN mọi quy mô; DN nhỏ và vừa cũng được chọn.</li><li><b>Thông tư 133/2016/TT-BTC</b>: chế độ kế toán DN nhỏ và vừa, gọn hơn về tài khoản và báo cáo.</li><li><b>Chế độ kế toán DN siêu nhỏ</b>: sổ sách và báo cáo đơn giản nhất; kiểm tra văn bản hướng dẫn hiện hành trước khi áp dụng.</li></ul>\n<h2>Khi chuyển từ Thông tư 200 sang 99</h2>\n<ol><li>Chuyển số dư cuối 31/12/2025 sang hệ thống tài khoản mới theo hướng dẫn chuyển đổi của Thông tư 99.</li><li>Cập nhật mẫu biểu báo cáo tài chính năm 2026.</li><li>Cập nhật phần mềm kế toán, quy chế tài chính nội bộ.</li><li>Thông báo chế độ áp dụng trong thuyết minh báo cáo tài chính.</li></ol>\n<div class=\"note\">Nguyên tắc: chọn chế độ nào thì áp dụng nhất quán trong năm tài chính; muốn đổi thì đổi từ đầu năm và thuyết minh rõ.</div>",
+   "b": "<ul><li><b>Thông tư 99/2025/TT-BTC</b>: chế độ kế toán doanh nghiệp, thay Thông tư 200/2014 từ 01/01/2026. Áp dụng cho DN mọi quy mô; DN nhỏ và vừa cũng được chọn.</li><li><b>Thông tư 133/2016/TT-BTC</b>: chế độ kế toán DN nhỏ và vừa, gọn hơn về tài khoản và báo cáo.</li><li><b>Thông tư 58/2026/TT-BTC</b>: chế độ kế toán DN siêu nhỏ, thay Thông tư 132/2018 từ 01/7/2026, sổ sách và báo cáo đơn giản nhất; vẫn được chọn chế độ của DN nhỏ và vừa.</li></ul>\n<h2>Khi chuyển từ Thông tư 200 sang 99</h2>\n<ol><li>Chuyển số dư cuối 31/12/2025 sang hệ thống tài khoản mới theo hướng dẫn chuyển đổi của Thông tư 99.</li><li>Cập nhật mẫu biểu báo cáo tài chính năm 2026.</li><li>Cập nhật phần mềm kế toán, quy chế tài chính nội bộ.</li><li>Thông báo chế độ áp dụng trong thuyết minh báo cáo tài chính.</li></ol>\n<div class=\"note\">Nguyên tắc: chọn chế độ nào thì áp dụng nhất quán trong năm tài chính; muốn đổi thì đổi từ đầu năm và thuyết minh rõ.</div>",
    "q": [
     {
      "q": "Thông tư 99/2025/TT-BTC thay thế văn bản nào?",
@@ -469,7 +474,7 @@
    ],
    "s": "Bảng lương, các khoản trích theo lương và bút toán hạch toán hàng tháng.",
    "lb": "LƯƠNG",
-   "b": "<h2>Tỷ lệ trích bảo hiểm</h2>\n<div class=\"scroll\"><table><thead><tr><th>Khoản</th><th>DN đóng</th><th>NLĐ đóng</th></tr></thead><tbody>\n<tr><td>BHXH (gồm TNLĐ-BNN)</td><td>17,5%</td><td>8%</td></tr><tr><td>BHYT</td><td>3%</td><td>1,5%</td></tr><tr><td>BHTN</td><td>1%</td><td>1%</td></tr><tr><td><b>Cộng</b></td><td><b>21,5%</b></td><td><b>10,5%</b></td></tr><tr><td>Kinh phí công đoàn</td><td>2%</td><td>—</td></tr></tbody></table></div>\n<div class=\"ex\"><b>Lương nhân viên văn phòng 20 triệu, đóng BH trên 20 triệu, thuế TNCN khấu trừ 0đ</b>\n<div class=\"je\">Nợ 642   20.000.000\n    Có 334   20.000.000       (lương phải trả)\n\nNợ 642    4.300.000         (21,5% DN đóng)\nNợ 334    2.100.000         (10,5% NLĐ đóng)\n    Có 3383/3384/3386   6.400.000\n\nNợ 334   17.900.000\n    Có 112   17.900.000       (trả lương)</div></div>\n<p>Thuế TNCN khấu trừ (nếu có): <span class=\"je\" style=\"display:inline;padding:2px 6px\">Nợ 334 / Có 3335</span>. Dùng <a href=\"#ke-khai-tncn\">công cụ tính thuế TNCN trong mục Kê khai thuế</a> để ra số thuế từng người.</p>",
+   "b": "<h2>Tỷ lệ trích bảo hiểm</h2>\n<div class=\"scroll\"><table><thead><tr><th>Khoản</th><th>DN đóng</th><th>NLĐ đóng</th></tr></thead><tbody>\n<tr><td>BHXH (gồm TNLĐ-BNN)</td><td>17,5%</td><td>8%</td></tr><tr><td>BHYT</td><td>3%</td><td>1,5%</td></tr><tr><td>BHTN</td><td>1%</td><td>1%</td></tr><tr><td><b>Cộng</b></td><td><b>21,5%</b></td><td><b>10,5%</b></td></tr><tr><td>Kinh phí công đoàn</td><td>2%</td><td>—</td></tr></tbody></table></div>\n<div class=\"ex\"><b>Lương nhân viên văn phòng 20 triệu, đóng BH trên 20 triệu, thuế TNCN khấu trừ 0đ</b>\n<div class=\"je\">Nợ 642   20.000.000\n    Có 334   20.000.000       (lương phải trả)\n\nNợ 642    4.300.000         (21,5% DN đóng)\nNợ 334    2.100.000         (10,5% NLĐ đóng)\n    Có 3383/3384/3386   6.400.000\n\nNợ 334   17.900.000\n    Có 112   17.900.000       (trả lương)</div></div>\n<p>Thuế TNCN khấu trừ (nếu có): <span class=\"je\" style=\"display:inline;padding:2px 6px\">Nợ 334 / Có 3335</span>. Dùng <a href=\"#ke-khai-tncn\">công cụ tính thuế TNCN trong chuyên mục Thuế TNCN</a> để ra số thuế từng người.</p>",
    "q": [
     {
      "q": "Tổng tỷ lệ bảo hiểm người lao động đóng là:",
