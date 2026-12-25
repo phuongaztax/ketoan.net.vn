@@ -6,6 +6,12 @@ DirectoryIndex index.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # URL rác còn sót từ web cũ (/?z=123..., /?category/1-2.html, saiga.php, ammika.php):
+  # trả 410 để Google gỡ khỏi chỉ mục. KHÔNG chặn các URL này trong robots.txt, vì Google phải đọc được mã 410.
+  RewriteCond %{QUERY_STRING} ^[shzkpwfc]=[0-9]+(&|$) [OR]
+  RewriteCond %{QUERY_STRING} ^category/[0-9]+-[0-9]+\.html
+  RewriteRule ^(index\.(html|php))?$ - [G,L]
+  RewriteRule ^(saiga|ammika)\.php$ - [G,L]
   # Luôn dùng HTTPS
   RewriteCond %{HTTPS} off
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
