@@ -2,10 +2,10 @@
 //   npm run zip
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..'), dist = path.join(root, 'dist');
-const files = ['index.html', 'chu-doanh-nghiep.html', 'admin.php', 'api.php', 'common.php', 'content.php', 'download.php', 'student.php',
+const files = ['index.html', 'chu-doanh-nghiep.html', 'giao-dich-lien-ket.html', 'thanh-toan-khong-dung-tien-mat.html', 'admin.php', 'api.php', 'common.php', 'content.php', 'download.php', 'student.php',
   'admin-noidung.js', 'noi-dung-mac-dinh.json', 'manifest.webmanifest', 'sw.js',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', '.htaccess', 'robots.txt', 'sitemap.xml',
-  'assets/css/style.css', 'assets/js/app.js', 'assets/img/logo.png', 'assets/img/hero.webp',
+  'assets/css/style.css', 'assets/css/chuyen-de.css', 'assets/js/app.js', 'assets/js/bai-viet.js', 'assets/img/logo.png', 'assets/img/hero.webp',
   'assets/img/chuyen-muc/thue-gtgt.webp', 'assets/img/chuyen-muc/ho-kinh-doanh.webp'];
 fs.rmSync(dist, { recursive: true, force: true });
 for (const f of files) {

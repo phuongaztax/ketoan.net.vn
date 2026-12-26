@@ -35,7 +35,10 @@ Các lệnh này cũng có sẵn trong VS Code: **Terminal → Run Task…**
 
 ```
 index.html              Khung trang: header, menu, các "view" (mỗi trang là một <section class="view" id="v-…">), footer
-chu-doanh-nghiep.html   Trang bài phân tích "Chủ doanh nghiệp" (trang riêng, có menu và footer riêng: đổi menu ở index.html thì đổi cả ở đây)
+chu-doanh-nghiep.html   Trang tổng hợp bài viết cho chủ doanh nghiệp (kiểu trang tin)
+giao-dich-lien-ket.html, thanh-toan-khong-dung-tien-mat.html   Các bài viết, có menu và footer riêng: đổi menu ở index.html thì đổi cả ở đây
+assets/js/bai-viet.js   Danh sách bài hiện trên trang tổng hợp
+assets/css/chuyen-de.css  Giao diện chung của các trang chuyên đề
 assets/css/style.css    Toàn bộ giao diện (màu chủ đạo trong :root: --b xanh, --y vàng, --r đỏ)
 assets/js/app.js        Toàn bộ dữ liệu và chức năng phía trình duyệt
 assets/img/hero.webp    Hình đầu trang chủ
@@ -84,6 +87,12 @@ Toàn bộ mã nằm trong một khối `{ … }` nên các biến không lọt 
 | `function icsFile`, `checkRemind` | Nhắc hạn nộp thuế (.ics và thông báo) |
 | `function initUser`, `function me()` | Tài khoản học viên, trang "Của tôi" |
 | `function applySettings` | Áp dụng hotline, tiêu đề… do chủ web sửa trong trang quản trị |
+
+### Thêm bài cho mục Chủ doanh nghiệp
+
+1. Chép `giao-dich-lien-ket.html` thành file mới (tên không dấu, có gạch nối), sửa `title`, `description`, `canonical` và nội dung.
+2. Trong `assets/js/bai-viet.js`, thêm một dòng vào **đầu** danh sách `BAI`. Bài đầu tiên tự thành bài nổi bật.
+3. Thêm đường dẫn vào `sitemap.xml` và `tools/dong-goi.js`.
 
 ### Thêm hình cho chuyên mục
 
