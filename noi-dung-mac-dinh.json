@@ -25,8 +25,8 @@
    "l": "c6"
   },
   {
-   "k": "Hết 8%",
-   "t": "Giảm thuế GTGT còn 8% áp dụng đến hết 31/12/2026. Từ 01/01/2027 trở lại 10% nếu không có văn bản gia hạn.",
+   "k": "GTGT 8%",
+   "t": "Mức giảm thuế GTGT còn 8% áp dụng đến hết 31/12/2026, sau đó theo thuế suất hiện hành.",
    "l": "c1"
   },
   {
@@ -551,7 +551,7 @@
    ],
    "s": "Các sắc thuế doanh nghiệp và hộ kinh doanh thường gặp, ai nộp, nộp khi nào.",
    "lb": "THUẾ 2026",
-   "b": "<div class=\"scroll\"><table class=\"stack\"><thead><tr><th>Sắc thuế</th><th>Đánh vào</th><th>Mức phổ biến</th></tr></thead><tbody>\n<tr><td>Thuế GTGT</td><td>Giá trị tăng thêm của hàng hóa, dịch vụ</td><td>0%, 5%, 10% (giảm còn 8% đến hết 31/12/2026 theo NQ 204/2025/QH15)</td></tr>\n<tr><td>Thuế TNDN</td><td>Lợi nhuận của doanh nghiệp</td><td>15% / 17% / 20% theo doanh thu năm trước</td></tr>\n<tr><td>Thuế TNCN</td><td>Thu nhập của cá nhân</td><td>Lương: lũy tiến 5 bậc 5%–35%</td></tr>\n<tr><td>Thuế tiêu thụ đặc biệt</td><td>Hàng hóa, dịch vụ đặc thù (rượu bia, thuốc lá, ô tô…)</td><td>Theo biểu riêng</td></tr>\n<tr><td>Thuế xuất nhập khẩu, thuế nhà thầu</td><td>Hàng qua biên giới, nhà thầu nước ngoài</td><td>Theo biểu và tỷ lệ riêng</td></tr></tbody></table></div>\n<p>Lệ phí môn bài chấm dứt thu từ 01/01/2026 theo Nghị quyết 198/2025/QH15. Từ 01/7/2026 việc khai, nộp thuế thực hiện theo Luật Quản lý thuế 108/2025/QH15, Nghị định 252/2026/NĐ-CP và Thông tư 89/2026/TT-BTC.</p>\n<div class=\"note\">Mức giảm thuế GTGT còn 8% theo Nghị quyết 204/2025/QH15 áp dụng đến hết 31/12/2026. Hóa đơn lập từ 01/01/2027 trở lại thuế suất 10% nếu không có văn bản gia hạn. Doanh nghiệp có tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế TNDN từ 2026 (Nghị định 141/2026/NĐ-CP).</div>",
+   "b": "<div class=\"scroll\"><table class=\"stack\"><thead><tr><th>Sắc thuế</th><th>Đánh vào</th><th>Mức phổ biến</th></tr></thead><tbody>\n<tr><td>Thuế GTGT</td><td>Giá trị tăng thêm của hàng hóa, dịch vụ</td><td>0%, 5%, 10%; nhóm được giảm: 8% đến hết 31/12/2026 (NQ 204/2025/QH15), sau đó theo thuế suất hiện hành</td></tr>\n<tr><td>Thuế TNDN</td><td>Lợi nhuận của doanh nghiệp</td><td>15% / 17% / 20% theo doanh thu năm trước</td></tr>\n<tr><td>Thuế TNCN</td><td>Thu nhập của cá nhân</td><td>Lương: lũy tiến 5 bậc 5%–35%</td></tr>\n<tr><td>Thuế tiêu thụ đặc biệt</td><td>Hàng hóa, dịch vụ đặc thù (rượu bia, thuốc lá, ô tô…)</td><td>Theo biểu riêng</td></tr>\n<tr><td>Thuế xuất nhập khẩu, thuế nhà thầu</td><td>Hàng qua biên giới, nhà thầu nước ngoài</td><td>Theo biểu và tỷ lệ riêng</td></tr></tbody></table></div>\n<p>Lệ phí môn bài chấm dứt thu từ 01/01/2026 theo Nghị quyết 198/2025/QH15. Từ 01/7/2026 việc khai, nộp thuế thực hiện theo Luật Quản lý thuế 108/2025/QH15, Nghị định 252/2026/NĐ-CP và Thông tư 89/2026/TT-BTC.</p>\n<div class=\"note\">Mức giảm thuế GTGT còn 8% theo Nghị quyết 204/2025/QH15 áp dụng đến hết 31/12/2026. Sau ngày này áp dụng theo thuế suất hiện hành tại thời điểm lập hóa đơn. Doanh nghiệp có tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế TNDN từ 2026 (Nghị định 141/2026/NĐ-CP).</div>",
    "q": [
     {
      "q": "Doanh nghiệp có doanh thu năm trước 2,5 tỷ đồng (không thuộc diện loại trừ) áp dụng thuế suất TNDN:",
@@ -656,7 +656,7 @@
    "b": "<h2>Thời điểm lập hóa đơn</h2>\n<ul><li>Bán hàng: thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng, không phân biệt đã thu tiền hay chưa.</li><li>Cung cấp dịch vụ: thời điểm hoàn thành dịch vụ; thu tiền trước thì lập khi thu tiền.</li></ul>\n<h2>Khi hóa đơn sai</h2>\n<ul><li>Sai tên, địa chỉ người mua nhưng đúng mã số thuế: thông báo cho người mua, không phải lập lại.</li><li>Sai mã số thuế, số tiền, thuế suất, hàng hóa: lập hóa đơn điều chỉnh hoặc hóa đơn thay thế, ghi rõ thông tin hóa đơn bị sai.</li><li>Hóa đơn đã lập chưa gửi người mua: hủy và lập lại theo quy trình phần mềm.</li></ul>\n<div class=\"note\">Lập hóa đơn sai thời điểm là lỗi bị phạt phổ biến nhất. Cài lịch nhắc xuất hóa đơn ngay khi giao hàng hoặc nghiệm thu dịch vụ.</div>",
    "q": [
     {
-     "q": "Hóa đơn ghi sai thuế suất 8% thay vì 10% đã gửi cho khách. Xử lý:",
+     "q": "Hóa đơn ghi sai thuế suất so với quy định hiện hành, đã gửi cho khách. Xử lý:",
      "o": [
       "Bỏ qua",
       "Lập hóa đơn điều chỉnh hoặc thay thế",

@@ -106,13 +106,13 @@ q:[{q:'Một chiếc máy in 18 triệu, dùng 3 năm. Hạch toán đúng là:'
 q:[{q:'Bút toán khấu trừ thuế GTGT cuối kỳ là:',o:['Nợ 133 / Có 33311','Nợ 33311 / Có 133','Nợ 911 / Có 133'],c:1}]},
 {id:'c1',m:'C',t:'Bức tranh thuế Việt Nam năm 2026',min:12,a:['moi','sv','cdn','dl'],s:'Các sắc thuế doanh nghiệp và hộ kinh doanh thường gặp, ai nộp, nộp khi nào.',b:`
 <div class="scroll"><table class="stack"><thead><tr><th>Sắc thuế</th><th>Đánh vào</th><th>Mức phổ biến</th></tr></thead><tbody>
-<tr><td>Thuế GTGT</td><td>Giá trị tăng thêm của hàng hóa, dịch vụ</td><td>0%, 5%, 10% (giảm còn 8% đến hết 31/12/2026 theo NQ 204/2025/QH15)</td></tr>
+<tr><td>Thuế GTGT</td><td>Giá trị tăng thêm của hàng hóa, dịch vụ</td><td>0%, 5%, 10%; nhóm được giảm: 8% đến hết 31/12/2026 (NQ 204/2025/QH15), sau đó theo thuế suất hiện hành</td></tr>
 <tr><td>Thuế TNDN</td><td>Lợi nhuận của doanh nghiệp</td><td>15% / 17% / 20% theo doanh thu năm trước</td></tr>
 <tr><td>Thuế TNCN</td><td>Thu nhập của cá nhân</td><td>Lương: lũy tiến 5 bậc 5%–35%</td></tr>
 <tr><td>Thuế tiêu thụ đặc biệt</td><td>Hàng hóa, dịch vụ đặc thù (rượu bia, thuốc lá, ô tô…)</td><td>Theo biểu riêng</td></tr>
 <tr><td>Thuế xuất nhập khẩu, thuế nhà thầu</td><td>Hàng qua biên giới, nhà thầu nước ngoài</td><td>Theo biểu và tỷ lệ riêng</td></tr></tbody></table></div>
 <p>Lệ phí môn bài chấm dứt thu từ 01/01/2026 theo Nghị quyết 198/2025/QH15. Từ 01/7/2026 việc khai, nộp thuế thực hiện theo Luật Quản lý thuế 108/2025/QH15, Nghị định 252/2026/NĐ-CP và Thông tư 89/2026/TT-BTC.</p>
-<div class="note">Mức giảm thuế GTGT còn 8% theo Nghị quyết 204/2025/QH15 áp dụng đến hết 31/12/2026. Hóa đơn lập từ 01/01/2027 trở lại thuế suất 10% nếu không có văn bản gia hạn. Doanh nghiệp có tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế TNDN từ 2026 (Nghị định 141/2026/NĐ-CP).</div>`,
+<div class="note">Mức giảm thuế GTGT còn 8% theo Nghị quyết 204/2025/QH15 áp dụng đến hết 31/12/2026. Sau ngày này áp dụng theo thuế suất hiện hành tại thời điểm lập hóa đơn. Doanh nghiệp có tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế TNDN từ 2026 (Nghị định 141/2026/NĐ-CP).</div>`,
 q:[{q:'Doanh nghiệp có doanh thu năm trước 2,5 tỷ đồng (không thuộc diện loại trừ) áp dụng thuế suất TNDN:',o:['20%','17%','15%'],c:2}]},
 {id:'c2',m:'C',t:'Thuế GTGT: tính và kê khai tờ khai 01/GTGT',min:25,a:['dl','sv'],s:'Phương pháp khấu trừ, các chỉ tiêu chính trên tờ khai và ví dụ một kỳ quý.',b:`
 <div class="je">Thuế GTGT phải nộp = Thuế đầu ra − Thuế đầu vào được khấu trừ</div>
@@ -149,7 +149,7 @@ q:[{q:'Tiền phạt vi phạm hành chính về thuế khi quyết toán TNDN:'
 <h2>Khi hóa đơn sai</h2>
 <ul><li>Sai tên, địa chỉ người mua nhưng đúng mã số thuế: thông báo cho người mua, không phải lập lại.</li><li>Sai mã số thuế, số tiền, thuế suất, hàng hóa: lập hóa đơn điều chỉnh hoặc hóa đơn thay thế, ghi rõ thông tin hóa đơn bị sai.</li><li>Hóa đơn đã lập chưa gửi người mua: hủy và lập lại theo quy trình phần mềm.</li></ul>
 <div class="note">Lập hóa đơn sai thời điểm là lỗi bị phạt phổ biến nhất. Cài lịch nhắc xuất hóa đơn ngay khi giao hàng hoặc nghiệm thu dịch vụ.</div>`,
-q:[{q:'Hóa đơn ghi sai thuế suất 8% thay vì 10% đã gửi cho khách. Xử lý:',o:['Bỏ qua','Lập hóa đơn điều chỉnh hoặc thay thế','Chỉ cần gọi điện báo khách'],c:1}]},
+q:[{q:'Hóa đơn ghi sai thuế suất so với quy định hiện hành, đã gửi cho khách. Xử lý:',o:['Bỏ qua','Lập hóa đơn điều chỉnh hoặc thay thế','Chỉ cần gọi điện báo khách'],c:1}]},
 {id:'c6',m:'C',t:'Thuế hộ kinh doanh sau khi bỏ thuế khoán',min:20,a:['cdn','moi','dl'],s:'Ngưỡng doanh thu 1 tỷ đồng không phải nộp thuế, tỷ lệ thuế theo ngành và nghĩa vụ kê khai từ 2026.',b:`
 <p>Từ <b>01/01/2026</b> hộ, cá nhân kinh doanh không còn nộp thuế khoán, không còn lệ phí môn bài; tự khai, tự tính, tự nộp theo doanh thu thực tế (Nghị quyết 198/2025/QH15, Nghị định 68/2026/NĐ-CP).</p>
 <h2>Theo mức doanh thu năm</h2>
@@ -194,7 +194,7 @@ const LAWG=[
  {no:'89/2026/TT-BTC',n:'Thông tư hướng dẫn Luật Quản lý thuế và Nghị định 252/2026/NĐ-CP',hl:'01/07/2026',st:'on',stt:'Còn hiệu lực',p:'Danh mục và mẫu hồ sơ khai thuế (Phụ lục I), khai thuế GTGT theo tháng hoặc quý (Điều 19), khai thuế TNCN khấu trừ theo quý (Điều 22), khai bổ sung 01/KHBS; thay Thông tư 80/2021/TT-BTC.'},
  {no:'90/2026/TT-BTC',n:'Thông tư về đăng ký thuế',hl:'01/07/2026',st:'on',stt:'Còn hiệu lực',p:'Mẫu tờ khai đăng ký thuế, đăng ký người phụ thuộc, mã số thuế.'},
  {no:'38/2019/QH14',n:'Luật Quản lý thuế (cũ)',hl:'01/07/2020',st:'off',stt:'Hết hiệu lực từ 01/7/2026',p:'Chỉ dùng khi xử lý hồ sơ của kỳ trước 01/7/2026.'}]},
-{id:'gtgt',n:'Thuế giá trị gia tăng',c:'#1747d1',new:['Mức giảm thuế GTGT còn 8% theo Nghị quyết 204/2025/QH15 áp dụng đến hết 31/12/2026. Từ 01/01/2027, nếu không có văn bản gia hạn, hàng hóa, dịch vụ này trở lại thuế suất 10%.','Doanh nghiệp có doanh thu năm trước từ 50 tỷ đồng trở xuống được chọn khai thuế GTGT theo quý.'],
+{id:'gtgt',n:'Thuế giá trị gia tăng',c:'#1747d1',new:['Mức giảm thuế GTGT còn 8% theo Nghị quyết 204/2025/QH15 áp dụng đến hết 31/12/2026. Sau ngày này áp dụng theo thuế suất hiện hành.','Doanh nghiệp có doanh thu năm trước từ 50 tỷ đồng trở xuống được chọn khai thuế GTGT theo quý.'],
  docs:[
  {no:'48/2024/QH15',n:'Luật Thuế giá trị gia tăng',hl:'01/07/2025',st:'on',stt:'Còn hiệu lực, đã được sửa đổi, bổ sung',p:'Đối tượng chịu thuế, thuế suất 0%, 5%, 10%, điều kiện khấu trừ, hoàn thuế.'},
  {no:'149/2025/QH15',n:'Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng',hl:'01/01/2026',st:'on',stt:'Còn hiệu lực',p:'Nâng ngưỡng doanh thu không chịu thuế của hộ, cá nhân kinh doanh; bãi bỏ một điều kiện hoàn thuế GTGT.'},
@@ -300,7 +300,7 @@ const CATS=[
 const HB=[{n:'Hướng dẫn kê khai thuế',id:'thue-gtgt',ids:['c2','c3','c4','c6']},{n:'Kế toán tổng hợp – Thông tư 99',id:'ke-toan-tong-hop',ids:['a3','b2','b4','b1']},{n:'Hóa đơn, lương và bảo hiểm',id:'hoa-don',ids:['c5','b3','f1','b5']},{n:'Dành cho chủ doanh nghiệp',id:'chu-doanh-nghiep',ids:['d1','d2','a5','c1']}];
 const NEWS=[
 {k:'1 tỷ đồng',t:'Hộ, cá nhân kinh doanh doanh thu năm đến 1 tỷ không phải nộp thuế GTGT, TNCN; doanh nghiệp doanh thu năm đến 1 tỷ được miễn thuế TNDN (NĐ 141/2026/NĐ-CP).',l:'c6'},
-{k:'Hết 8%',t:'Giảm thuế GTGT còn 8% áp dụng đến hết 31/12/2026. Từ 01/01/2027 trở lại 10% nếu không có văn bản gia hạn.',l:'c1'},
+{k:'GTGT 8%',t:'Mức giảm thuế GTGT còn 8% áp dụng đến hết 31/12/2026, sau đó theo thuế suất hiện hành.',l:'c1'},
 {k:'Từ 01/3/2027',t:'Tài khoản 3 năm không giao dịch có thể bị đóng; cấm chấp nhận phương tiện thanh toán không hợp pháp (NĐ 436/2026/NĐ-CP).',l:''},
 {k:'TT 89/2026',t:'Mẫu tờ khai mới thay Thông tư 80/2021 cho kỳ tính thuế từ 01/7/2026; cập nhật HTKK trước khi lập.',l:''},
 {k:'TNCN theo quý',t:'Từ 01/7/2026 tổ chức trả lương khai thuế TNCN đã khấu trừ theo quý (05/KK-TNCN).',l:'c3'},
@@ -420,7 +420,7 @@ function lesson(id){
 }
 const TK=[
 {id:'gtgt',n:'01/GTGT',t:'Tờ khai thuế GTGT (phương pháp khấu trừ)',who:'Doanh nghiệp, tổ chức khai thuế GTGT theo phương pháp khấu trừ.',ky:'Tháng; được chọn quý nếu doanh thu năm trước từ 50 tỷ đồng trở xuống.',han:'Tháng: ngày 20 tháng sau. Quý: ngày cuối cùng của tháng đầu quý sau.',menu:'Thuế Giá trị gia tăng › Tờ khai GTGT khấu trừ (01/GTGT)',
- steps:['Chọn kỳ tháng hoặc quý đúng với đăng ký; chọn “Tờ khai lần đầu”.','Tích phụ lục nếu có: 01-2/GTGT khi điều chỉnh tăng, giảm thuế của kỳ trước; 01-6/GTGT, 01-7/GTGT khi phải phân bổ thuế cho địa bàn khác tỉnh.','Không có hoạt động mua bán trong kỳ: tích chỉ tiêu [21] “Không phát sinh hoạt động mua, bán”.','Chỉ tiêu [22] tự lấy số thuế còn được khấu trừ kỳ trước nếu kỳ trước lập trên cùng máy; nếu không thì nhập đúng số [43] của tờ khai kỳ trước.','Nhập tổng giá trị và tiền thuế hàng hóa, dịch vụ mua vào đủ điều kiện khấu trừ ([23], [24], [25]).','Nhập doanh thu và tiền thuế bán ra theo từng mức thuế suất ([26] đến [33]); hóa đơn lập từ 01/01/2027 dùng 10% cho nhóm hết giảm thuế.','Bấm Ghi, đối chiếu [40] (phải nộp) hoặc [43] (chuyển kỳ sau) với sổ kế toán TK 133, 3331 rồi kết xuất XML.'],
+ steps:['Chọn kỳ tháng hoặc quý đúng với đăng ký; chọn “Tờ khai lần đầu”.','Tích phụ lục nếu có: 01-2/GTGT khi điều chỉnh tăng, giảm thuế của kỳ trước; 01-6/GTGT, 01-7/GTGT khi phải phân bổ thuế cho địa bàn khác tỉnh.','Không có hoạt động mua bán trong kỳ: tích chỉ tiêu [21] “Không phát sinh hoạt động mua, bán”.','Chỉ tiêu [22] tự lấy số thuế còn được khấu trừ kỳ trước nếu kỳ trước lập trên cùng máy; nếu không thì nhập đúng số [43] của tờ khai kỳ trước.','Nhập tổng giá trị và tiền thuế hàng hóa, dịch vụ mua vào đủ điều kiện khấu trừ ([23], [24], [25]).','Nhập doanh thu và tiền thuế bán ra theo từng mức thuế suất ([26] đến [33]); nhóm được giảm thuế ghi 8% hoặc theo thuế suất hiện hành tại ngày lập hóa đơn.','Bấm Ghi, đối chiếu [40] (phải nộp) hoặc [43] (chuyển kỳ sau) với sổ kế toán TK 133, 3331 rồi kết xuất XML.'],
  rows:[['[21]','Không phát sinh hoạt động mua, bán trong kỳ'],['[22]','Thuế GTGT còn được khấu trừ kỳ trước chuyển sang'],['[23], [23a]','Giá trị hàng hóa, dịch vụ mua vào; [23a]: trong đó hàng hóa nhập khẩu'],['[24], [25]','Thuế GTGT mua vào; thuế GTGT được khấu trừ kỳ này'],['[26]','Hàng hóa, dịch vụ bán ra không chịu thuế'],['[29] – [33]','Doanh thu và thuế bán ra theo thuế suất 0%, 5%, 10%'],['[32a], [32b], [34a]','Chỉ tiêu sửa đổi, bổ sung trên mẫu Thông tư 89/2026'],['[40]','Thuế GTGT còn phải nộp trong kỳ'],['[43]','Thuế GTGT còn được khấu trừ chuyển kỳ sau']],
  note:'Doanh nghiệp đang khai quý nếu doanh thu năm trước vượt 50 tỷ thì chuyển sang khai tháng từ tháng đầu của quý tiếp theo. Số chỉ tiêu đúng theo mẫu đang hiển thị trên HTKK; luôn đối chiếu khi phần mềm cập nhật.'},
 {id:'tncn',n:'05/KK-TNCN',t:'Tờ khai khấu trừ thuế TNCN từ tiền lương, tiền công',who:'Tổ chức, cá nhân trả tiền lương, tiền công có khấu trừ thuế TNCN.',ky:'Quý (áp dụng từ 01/7/2026 theo Điều 22 Thông tư 89/2026/TT-BTC).',han:'Ngày cuối cùng của tháng đầu quý sau.',menu:'Thuế Thu nhập cá nhân › Tờ khai khấu trừ thuế TNCN (05/KK-TNCN)',

@@ -850,6 +850,12 @@ footer.dossier-footer {
 @media(max-width:420px){.kz-h .ten{font-size:19px}.kz-h .hot{display:none}.kz-h button{margin-left:auto}.kz-h{gap:8px}.kz-h .hot{font-size:13px;padding:4px 9px}}
 @media print{.kz{display:none}}
 
+/* Thanh chuyên mục, giống thanh .cats ở index.html */
+.kz-cm{background:#1747d1}
+.kz-cm div{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:8px 18px;overflow-x:auto;scrollbar-width:none}
+.kz-cm a{flex:none;display:flex;align-items:center;min-height:36px;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.12);color:#fff;font:600 14px/1.5 'Be Vietnam Pro',system-ui,sans-serif;text-decoration:none}
+.kz-cm a:hover{background:#ffd21f;color:#121826}
+@media print{.kz-cm{display:none}}
 /* Trang tổng hợp bài viết (chu-doanh-nghiep.html) và phần "Bài khác" cuối bài */
 .tt{background:#fff}
 .tt-w{max-width:1240px;margin:0 auto;padding:32px 18px 48px}

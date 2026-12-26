@@ -36,7 +36,7 @@ Các lệnh này cũng có sẵn trong VS Code: **Terminal → Run Task…**
 ```
 index.html              Khung trang: header, menu, các "view" (mỗi trang là một <section class="view" id="v-…">), footer
 chu-doanh-nghiep.html   Trang tổng hợp bài viết cho chủ doanh nghiệp (kiểu trang tin)
-giao-dich-lien-ket.html, thanh-toan-khong-dung-tien-mat.html   Các bài viết, có menu và footer riêng: đổi menu ở index.html thì đổi cả ở đây
+giao-dich-lien-ket.html, thanh-toan-khong-dung-tien-mat.html   Các bài viết, có menu, thanh chuyên mục và footer riêng: đổi menu hoặc CATS thì đổi cả ở đây và ở chu-doanh-nghiep.html
 assets/js/bai-viet.js   Danh sách bài hiện trên trang tổng hợp
 assets/css/chuyen-de.css  Giao diện chung của các trang chuyên đề
 assets/css/style.css    Toàn bộ giao diện (màu chủ đạo trong :root: --b xanh, --y vàng, --r đỏ)
