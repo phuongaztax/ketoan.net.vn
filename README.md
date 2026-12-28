@@ -40,7 +40,9 @@ giao-dich-lien-ket.html, thanh-toan-khong-dung-tien-mat.html   Các bài viết,
 assets/js/bai-viet.js   Danh sách bài hiện trên trang tổng hợp
 assets/css/chuyen-de.css  Giao diện chung của các trang chuyên đề
 assets/css/style.css    Toàn bộ giao diện (màu chủ đạo trong :root: --b xanh, --y vàng, --r đỏ)
-assets/js/app.js        Toàn bộ dữ liệu và chức năng phía trình duyệt
+assets/js/app.js        Dữ liệu và chức năng phía trình duyệt
+assets/js/so-do-chu-t.js  Tóm tắt nguyên tắc kế toán và sơ đồ chữ T của 71 tài khoản (KT.CT), nạp sau on-tap-ke-toan.js. Sửa xong chạy: node tools/kiem-tra-on-tap.js
+assets/js/on-tap-ke-toan.js  Dữ liệu mục Ôn tập phần kế toán theo Thông tư 99: KT.TK (71 tài khoản), KT.TN (trắc nghiệm), KT.DK (định khoản có số tiền), KT.BT (bài tổng hợp). Nạp trước app.js. Mã bài k001, b1… không được đổi vì dùng để lưu tiến độ học viên; thêm bài thì thêm mã mới. Sửa xong chạy: node tools/kiem-tra-on-tap.js
 assets/img/hero.webp    Hình đầu trang chủ
 assets/img/chuyen-muc/  Hình minh họa từng chuyên mục bài giảng (1280 x 720)
 assets/img/logo.png     Logo cũ, hiện không dùng

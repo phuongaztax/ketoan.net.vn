@@ -26,10 +26,14 @@ function clean_progress($g): array {
   $wrong = [];
   foreach ((is_array($g['wrong'] ?? null) ? $g['wrong'] : []) as $k => $v) if (preg_match('/^d[0-9]{2}$/', (string)$k)) $wrong[$k] = $int($v, 99);
   $tn = [];
-  foreach ((is_array($g['tn'] ?? null) ? $g['tn'] : []) as $k => $v) if (preg_match('/^(c[0-9]{1,2}|all)$/', (string)$k)) $tn[$k] = $int($v, 100);
+  foreach ((is_array($g['tn'] ?? null) ? $g['tn'] : []) as $k => $v) if (preg_match('/^([ck][0-9]{1,2}|all|k-all)$/', (string)$k)) $tn[$k] = $int($v, 100);
+  // nk: bài định khoản có số tiền (1 = đã làm đúng); bt: điểm % bài tập tổng hợp
+  $nk = []; $bt = [];
+  foreach ((is_array($g['nk'] ?? null) ? $g['nk'] : []) as $k => $v) if (preg_match('/^k[0-9]{3}$/', (string)$k)) $nk[$k] = $int($v, 1);
+  foreach ((is_array($g['bt'] ?? null) ? $g['bt'] : []) as $k => $v) if (preg_match('/^b[0-9]{1,2}$/', (string)$k)) $bt[$k] = $int($v, 100);
   $last = is_string($g['last'] ?? null) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $g['last']) ? $g['last'] : '';
   return ['done' => $done, 'xp' => $int($g['xp'] ?? 0), 'streak' => $int($g['streak'] ?? 0, 5000), 'best' => $int($g['best'] ?? 0, 5000), 'last' => $last,
-          'tn' => $tn, 'dk' => $pair($g['dk'] ?? []), 'tk' => ['gtgt' => $pair($g['tk']['gtgt'] ?? []), 'tncn' => $pair($g['tk']['tncn'] ?? [])], 'wrong' => $wrong];
+          'tn' => $tn, 'nk' => $nk, 'bt' => $bt, 'dk' => $pair($g['dk'] ?? []), 'tk' => ['gtgt' => $pair($g['tk']['gtgt'] ?? []), 'tncn' => $pair($g['tk']['tncn'] ?? [])], 'wrong' => $wrong];
 }
 // Gộp tiến độ trên máy chủ với tiến độ trên thiết bị: lấy phần nhiều hơn
 function merge_progress(array $a, array $b): array {
@@ -38,7 +42,7 @@ function merge_progress(array $a, array $b): array {
   foreach (['xp', 'best'] as $k) $m[$k] = max($m[$k], $b[$k]);
   if ($b['last'] > $m['last'] || ($b['last'] === $m['last'] && $b['streak'] > $m['streak'])) { $m['last'] = $b['last']; $m['streak'] = $b['streak']; }
   foreach (['ok', 'n'] as $k) { $m['dk'][$k] = max($m['dk'][$k], $b['dk'][$k]); foreach (['gtgt', 'tncn'] as $t) $m['tk'][$t][$k] = max($m['tk'][$t][$k], $b['tk'][$t][$k]); }
-  foreach ($b['tn'] as $k => $v) $m['tn'][$k] = max($m['tn'][$k] ?? 0, $v);
+  foreach (['tn', 'nk', 'bt'] as $t) foreach ($b[$t] as $k => $v) $m[$t][$k] = max($m[$t][$k] ?? 0, $v);
   $m['wrong'] = $b['wrong'] ?: $m['wrong'];
   return $m;
 }

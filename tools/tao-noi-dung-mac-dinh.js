@@ -16,7 +16,10 @@ let js = fs.readFileSync(path.join(root, 'assets/js/app.js'), 'utf8');
 const hook = "addEventListener('hashchange',route);route();";
 if (!js.includes(hook)) { console.error('Không tìm thấy điểm khởi động trong app.js'); process.exit(1); }
 js = js.replace(hook, 'window.__g={L,NEWS,COURSES,SVC,FAQ,CATS,AUD,catOf};' + hook);
+const onTap = fs.readFileSync(path.join(root, 'assets/js/on-tap-ke-toan.js'), 'utf8'); // app.js cần dữ liệu này để khởi động
 html = html.replace('<script src="content.php"></script>', '')
+           .replace('<script src="assets/js/on-tap-ke-toan.js"></script>', '<script>' + onTap + '</script>')
+           .replace('<script src="assets/js/so-do-chu-t.js"></script>', '')
            .replace('<script src="assets/js/app.js"></script>', '<script>' + js.replace(/<\/script/gi, '<\\/script') + '</script>');
 
 const vc = new VirtualConsole();

@@ -515,7 +515,7 @@ $('#cats').innerHTML=CATS.filter(c=>!['tt99','chu-doanh-nghiep'].includes(c.id))
 $('#q-a').innerHTML=Object.values(AUD).map(v=>`<option>${v.n}</option>`).join('');
 $('#q-c').innerHTML='<optgroup label="Học kèm 1-1">'+COURSES.map(c=>`<option>${c.n}</option>`).join('')+'<option>Kèm giải quyết việc đang vướng</option></optgroup><optgroup label="Dịch vụ">'+SVC.map(c=>`<option>${c.n}</option>`).join('')+'<option>Tư vấn dịch vụ kế toán – thuế</option></optgroup><option>Chưa biết chọn, cần tư vấn</option>';
 function route(){
- if(location.hash==='#trac-nghiem'){pm='tn';history.replaceState(null,'','#luyen')}
+ if(location.hash==='#trac-nghiem'){nh='kt';pm='tn';history.replaceState(null,'','#luyen')}
  const ALIAS={'tu-dien':'van-ban-luat','lo-trinh':'khoa-hoc','hoc-kem':'khoa-hoc','luat-moi':'van-ban-luat','cong-cu':'cm-thue-tncn','tai-lieu':'bieu-mau','ke-khai-tncn':'cm-thue-tncn'};
  const h0=(location.hash||'#home').slice(1),h=ALIAS[h0]||h0;let v=h.startsWith('bai-')?'bai':h.startsWith('cm-')?'cm':h;
  if(h==='cm-chu-doanh-nghiep'){location.replace('chu-doanh-nghiep.html');return}
@@ -532,6 +532,7 @@ document.addEventListener('ics',icsFile);
 document.addEventListener('click',e=>{
  const p=e.target.closest('[data-p]');if(p){curPath=p.dataset.p;try{localStorage.setItem('ktnv-path',curPath)}catch(_){};if(p.tagName==='BUTTON')path()}
  const pmb=e.target.closest('[data-pm]');if(pmb){pm=pmb.dataset.pm;S=null;TS=null;practice()}
+ const nhb=e.target.closest('[data-nh]');if(nhb){nh=nhb.dataset.nh;S=null;TS=null;practice()}
  const g=e.target.closest('[data-lg]');if(g){lg=g.dataset.lg;laws()}
  const f=e.target.closest('[data-lf]');if(f){lf=f.dataset.lf;deadlines()}
  const t=e.target.closest('[data-tk]');if(t){tkc=t.dataset.tk;kekhai()}
@@ -548,9 +549,9 @@ $('#c-copy').onclick=async()=>{try{await navigator.clipboard.writeText($('#c-out
 $('#fq').addEventListener('submit',e=>{e.preventDefault();$('#q-r').textContent=`Cảm ơn ${$('#q-n').value.trim()}. Trang chưa nối máy chủ nhận đăng ký nên thông tin chưa được gửi đi. Vui lòng gọi hoặc nhắn Zalo 0901 455 988 trong giờ làm việc.`});
 // ================= APP HỌC: luyện tập, tờ khai, tài khoản, nhắc hạn =================
 const ACC=[
-['111','Tiền mặt','ts'],['112','Tiền gửi ngân hàng','ts'],['131','Phải thu của khách hàng','ts'],['133','Thuế GTGT được khấu trừ','ts'],['141','Tạm ứng','ts'],
-['152','Nguyên liệu, vật liệu','ts'],['153','Công cụ, dụng cụ','ts'],['155','Thành phẩm','ts'],['156','Hàng hóa','ts'],['211','Tài sản cố định hữu hình','ts'],
-['214','Hao mòn tài sản cố định','ts'],['242','Chi phí trả trước','ts'],
+['111','Tiền mặt','ts'],['112','Tiền gửi không kỳ hạn','ts'],['131','Phải thu của khách hàng','ts'],['133','Thuế GTGT được khấu trừ','ts'],['141','Tạm ứng','ts'],
+['152','Nguyên liệu, vật liệu','ts'],['153','Công cụ, dụng cụ','ts'],['155','Sản phẩm','ts'],['156','Hàng hóa','ts'],['211','Tài sản cố định hữu hình','ts'],
+['214','Hao mòn tài sản cố định','ts'],['242','Chi phí chờ phân bổ','ts'],
 ['331','Phải trả cho người bán','no'],['3331','Thuế GTGT phải nộp','no'],['3334','Thuế thu nhập doanh nghiệp','no'],['3335','Thuế thu nhập cá nhân','no'],
 ['334','Phải trả người lao động','no'],['338','Phải trả, phải nộp khác (bảo hiểm…)','no'],['341','Vay và nợ thuê tài chính','no'],
 ['411','Vốn đầu tư của chủ sở hữu','vo'],['421','Lợi nhuận sau thuế chưa phân phối','vo'],
@@ -608,7 +609,7 @@ const DK=[
 ACC.push(['154','Chi phí sản xuất, kinh doanh dở dang','ts']);ACC.sort((a,b)=>a[0].localeCompare(b[0]));
 
 // ---- tiến độ học (lưu trên máy, đồng bộ khi đăng nhập) ----
-let P={xp:0,streak:0,last:'',best:0,dk:{ok:0,n:0},wrong:{},tk:{gtgt:{ok:0,n:0},tncn:{ok:0,n:0}},tn:{},daily:null,rem:0};
+let P={xp:0,streak:0,last:'',best:0,dk:{ok:0,n:0},wrong:{},tk:{gtgt:{ok:0,n:0},tncn:{ok:0,n:0}},tn:{},nk:{},bt:{},btd:{},daily:null,rem:0};
 try{Object.assign(P,JSON.parse(localStorage.getItem('ktnv-app')||'{}'))}catch(e){}
 const saveP=()=>{try{localStorage.setItem('ktnv-app',JSON.stringify(P))}catch(e){};syncSoon()};
 const dayStr=(d=new Date())=>ymd(d);
@@ -618,7 +619,8 @@ function rng(seed){let h=1779033703^seed.length;for(let i=0;i<seed.length;i++){h
 const shuffle=(a,r=Math.random)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
 // ---- Luyện định khoản ----
-let pm='tn',S=null; // S: phiên đang làm {mode,ids,i,ok,pick:{no:[],co:[]},checked}
+let nh='kt',pm='tn',S=null; // nh: nhánh kt (kế toán) hoặc th (thuế); pm: tn, dk, bt, tra
+// S: phiên đang làm {mode,ids,i,ok,pick:{no:[],co:[]},checked}
 function newDaily(){
  const d=dayStr();if(P.daily&&P.daily.day===d)return P.daily;
  const wr=Object.entries(P.wrong).sort((a,b)=>b[1]-a[1]).map(x=>x[0]).filter(id=>DK.some(q=>q[0]===id)).slice(0,2);
@@ -628,20 +630,23 @@ function newDaily(){
 function practice(){
  const k=$('#lu-tabs');k.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.pm===pm));
  luStats();
- if(pm==='tn')tnHome();else if(pm==='dk')dkHome();else tkHome();
+ $('#lu-nh').querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.nh===nh));k.hidden=nh!=='kt';
+ if(nh==='th')tkHome();else ({tn:tnHome,dk:dkHome,bt:btHome,tra:traHome}[pm])();
 }
 function luStats(){
- const tp=TN.filter(c=>((P.tn||{})[c.id]||0)>=80).length;
- $('#lu-stats').innerHTML=`<div><b>🔥 ${streakNow()}</b><span>ngày liên tiếp</span></div><div><b>${P.xp}</b><span>điểm XP</span></div><div><b>${tp}/${TN.length}</b><span>chương trắc nghiệm đạt</span></div><div><b>${P.dk.n?Math.round(P.dk.ok/P.dk.n*100):0}%</b><span>định khoản đúng</span></div>`;
+ const tp=TNA.filter(c=>((P.tn||{})[c.id]||0)>=80).length;
+ $('#lu-stats').innerHTML=`<div><b>🔥 ${streakNow()}</b><span>ngày liên tiếp</span></div><div><b>${P.xp}</b><span>điểm XP</span></div><div><b>${tp}/${TNA.length}</b><span>phần trắc nghiệm đạt</span></div><div><b>${P.dk.n?Math.round(P.dk.ok/P.dk.n*100):0}%</b><span>định khoản đúng</span></div>`;
 }
 function dkHome(){
  const dl=newDaily(),fin=dl.fin;
  $('#lu-body').innerHTML=`<div class="lu-card"><span class="tagx">Bài luyện hôm nay · ${dl.ids.length} nghiệp vụ</span><h2>${fin?'Hoàn thành bài hôm nay 🎉':'Định khoản 5 nghiệp vụ trong 5 phút'}</h2>
  <p class="mut">${fin?`Bạn đúng ${dl.ok}/${dl.ids.length} câu. Quay lại ngày mai để giữ chuỗi ngày học.`:'Chọn tài khoản ghi Nợ, ghi Có cho từng nghiệp vụ. Câu sai hôm trước sẽ được ôn lại.'}</p>
  <div class="dots">${dl.ids.map((_,i)=>`<i class="${i<dl.i?'on':''}"></i>`).join('')}</div>
- <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">${fin?'':`<button class="btn pri big" id="lu-go">${dl.i?'Làm tiếp':'Bắt đầu'}</button>`}<button class="btn" id="lu-free">Luyện thêm không giới hạn</button></div></div>
- <div class="lu-card"><h3>Bảng tài khoản dùng trong bài luyện</h3><p class="mut" style="font-size:14px">Theo hệ thống tài khoản của chế độ kế toán doanh nghiệp (Thông tư 99/2025/TT-BTC), chỉ gồm các tài khoản hay dùng.</p><div class="accl">${Object.entries(ACCG).map(([g,n])=>`<div><b>${n}</b>${ACC.filter(a=>a[2]===g).map(a=>`<span><code>${a[0]}</code> ${esc(a[1])}</span>`).join('')}</div>`).join('')}</div></div>`;
+ <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">${fin?'':`<button class="btn pri big" id="lu-go">${dl.i?'Làm tiếp':'Bắt đầu'}</button>`}<button class="btn" id="lu-free">Luyện nhanh, chỉ chọn tài khoản</button></div></div>
+ ${nkList()}`;
  const go=$('#lu-go');if(go)go.onclick=()=>{S={mode:'daily',ids:dl.ids,i:dl.i,ok:dl.ok,pick:{no:[],co:[]},checked:0};dkQ()};
+ $('#lu-body').querySelectorAll('[data-muc]').forEach(b=>b.onclick=()=>{muc=+b.dataset.muc;const y=scrollY;dkHome();window.scrollTo(0,y)});
+ $('#lu-body').querySelectorAll('[data-nkt]').forEach(b=>b.onclick=()=>{const t=KT.TN.find(x=>x.id===b.dataset.nkt);nkStart(KT.DK.filter(q=>q[1]===t.id&&(!muc||q[2]===muc)),t.n+(muc?' · '+MUC[muc]:''),dkHome);window.scrollTo(0,0)});
  $('#lu-free').onclick=()=>{S={mode:'free',ids:shuffle(DK.map(q=>q[0])),i:0,ok:0,pick:{no:[],co:[]},checked:0};dkQ()};
 }
 function dkQ(){
@@ -752,14 +757,14 @@ async function api(a,body){
  const r=await fetch('student.php'+(body?'':'?a='+a),{credentials:'same-origin',cache:'no-store',...o});
  const j=await r.json();if(j.token)U.token=j.token;return j;
 }
-const progress=()=>({done,xp:P.xp,streak:P.streak,last:P.last,best:P.best,dk:P.dk,tk:P.tk,tn:P.tn||{},wrong:P.wrong});
-function applyProgress(g){if(!g)return;done=Object.assign({},g.done||{});saveDoneLocal();['xp','streak','last','best','dk','tk','tn','wrong'].forEach(k=>{if(g[k]!==undefined)P[k]=g[k]});try{localStorage.setItem('ktnv-app',JSON.stringify(P))}catch(e){}}
-async function initUser(){try{const j=await api('me');U.server=1;U.user=j.user||null;if(U.user){const k=await api('sync',{progress:progress()});if(k.ok&&k.progress)applyProgress(k.progress)}}catch(e){U.server=0}U.ready=1;acctLink();const v=(location.hash||'').slice(1);if(v==='toi')me();if(v==='luyen')practice()}
+const progress=()=>({done,xp:P.xp,streak:P.streak,last:P.last,best:P.best,dk:P.dk,tk:P.tk,tn:P.tn||{},nk:P.nk||{},bt:P.bt||{},wrong:P.wrong});
+function applyProgress(g){if(!g)return;done=Object.assign({},g.done||{});saveDoneLocal();['xp','streak','last','best','dk','tk','tn','nk','bt','wrong'].forEach(k=>{if(g[k]!==undefined)P[k]=Array.isArray(g[k])?{}:g[k]});try{localStorage.setItem('ktnv-app',JSON.stringify(P))}catch(e){}}
+async function initUser(){try{const j=await api('me');U.server=1;U.user=j.user||null;if(U.user){const k=await api('sync',{progress:progress()});if(k.ok&&k.progress)applyProgress(k.progress)}}catch(e){U.server=0}U.ready=1;acctLink();const v=(location.hash||'').slice(1);if(v==='toi')me();if(v==='luyen'&&$('#lu-body [data-tn],#lu-body [data-nkt],#lu-body [data-bt]'))practice()}
 let syncT=0;function syncSoon(){if(!U.user)return;clearTimeout(syncT);syncT=setTimeout(async()=>{try{const j=await api('sync',{progress:progress()});if(j.ok&&j.progress)applyProgress(j.progress)}catch(e){}},1200)}
 function acctLink(){const a=$('#acct');if(a)a.textContent=U.user?U.user.name.split(' ').slice(-1)[0]:'Đăng nhập'}
 function me(){
  const t=$('#toi-body');if(!t)return;const nDone=Object.keys(done).filter(i=>byId[i]).length;
- const stat=`<div class="lu-stats"><div><b>🔥 ${streakNow()}</b><span>ngày liên tiếp (kỷ lục ${P.best})</span></div><div><b>${P.xp}</b><span>điểm XP</span></div><div><b>${nDone}/${L.length}</b><span>bài đã học</span></div><div><b>${TN.filter(c=>((P.tn||{})[c.id]||0)>=80).length}/${TN.length}</b><span>chương trắc nghiệm đạt</span></div></div>`;
+ const stat=`<div class="lu-stats"><div><b>🔥 ${streakNow()}</b><span>ngày liên tiếp (kỷ lục ${P.best})</span></div><div><b>${P.xp}</b><span>điểm XP</span></div><div><b>${nDone}/${L.length}</b><span>bài đã học</span></div><div><b>${TNA.filter(c=>((P.tn||{})[c.id]||0)>=80).length}/${TNA.length}</b><span>phần trắc nghiệm đạt</span></div></div>`;
  let acc;
  if(!U.ready)acc='<p class="mut">Đang tải…</p>';
  else if(!U.server)acc=`<p class="mut">Tài khoản học viên hoạt động khi website chạy trên hosting (ketoan.net.vn). Tiến độ của bạn vẫn được lưu trên thiết bị này.</p>`;
@@ -784,7 +789,7 @@ function me(){
  const o=$('#u-out');if(o)o.onclick=async()=>{try{await api('logout',{})}catch(e){}U.user=null;acctLink();me()};
  const ins=$('#u-inst');if(ins)ins.onclick=installApp;
  $('#u-ics').onclick=icsFile;const rm=$('#u-rem');if(rm)rm.onclick=remindOn;const ro=$('#u-remoff');if(ro)ro.onclick=()=>{P.rem=0;saveP();me()};
- $('#u-reset').onclick=()=>{if(confirm('Xóa toàn bộ tiến độ học, điểm XP và chuỗi ngày trên thiết bị này?')){done={};saveDoneLocal();P={xp:0,streak:0,last:'',best:0,dk:{ok:0,n:0},wrong:{},tk:{gtgt:{ok:0,n:0},tncn:{ok:0,n:0}},tn:{},daily:null,rem:0};try{localStorage.setItem('ktnv-app',JSON.stringify(P))}catch(e){}me()}};
+ $('#u-reset').onclick=()=>{if(confirm('Xóa toàn bộ tiến độ học, điểm XP và chuỗi ngày trên thiết bị này?')){done={};saveDoneLocal();P={xp:0,streak:0,last:'',best:0,dk:{ok:0,n:0},wrong:{},tk:{gtgt:{ok:0,n:0},tncn:{ok:0,n:0}},tn:{},nk:{},bt:{},btd:{},daily:null,rem:0};try{localStorage.setItem('ktnv-app',JSON.stringify(P))}catch(e){}me()}};
 }
 let um='up';
 const practiceRefresh=()=>{if(!$('#v-luyen').hidden)practice()};
@@ -886,23 +891,23 @@ const TN=[
 
 let TS=null; // phiên trắc nghiệm
 function tnHome(){
- P.tn=P.tn||{};const tot=TN.reduce((a,c)=>a+c.q.length,0),pass=TN.filter(c=>(P.tn[c.id]||0)>=80).length;
- $('#lu-body').innerHTML=`<div class="lu-card"><span class="tagx">Nguyên lý kế toán · ${tot} câu hỏi</span><h2>Trắc nghiệm theo từng chương</h2><p class="mut">Mỗi lượt 10 câu, đáp án xáo trộn, chấm và giải thích ngay sau mỗi câu. Đạt từ 80% là qua chương. Bạn đã qua <b>${pass}/${TN.length}</b> chương.</p>
- <div class="pbar"><i style="width:${Math.round(pass/TN.length*100)}%"></i></div>
- <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button class="btn pri big" data-tn="all">Thi thử tổng hợp 20 câu</button></div></div>
- <div class="tnl">${TN.map((c,i)=>{const b=P.tn[c.id];return `<button type="button" class="tnc" data-tn="${c.id}"><span class="no">${i+1}</span><span><b>${esc(c.n)}</b><small>${esc(c.d)} · ${c.q.length} câu</small></span><span class="sc ${b>=80?'ok':b!=null?'mid':''}">${b!=null?b+'%':'Chưa làm'}</span></button>`}).join('')}</div>`;
- $('#lu-body').querySelectorAll('[data-tn]').forEach(b=>b.onclick=()=>tnStart(b.dataset.tn));
+ P.tn=P.tn||{};const dat=l=>l.filter(c=>(P.tn[c.id]||0)>=80).length,so=l=>l.reduce((a,c)=>a+c.q.length,0);
+ const ds=l=>`<div class="tnl">${l.map((c,i)=>{const b=P.tn[c.id];return `<button type="button" class="tnc" data-tn="${c.id}"><span class="no">${i+1}</span><span><b>${esc(c.n)}</b><small>${esc(c.d)} · ${c.q.length} câu</small></span><span class="sc ${b>=80?'ok':b!=null?'mid':''}">${b!=null?b+'%':'Chưa làm'}</span></button>`}).join('')}</div>`;
+ $('#lu-body').innerHTML=`<div class="lu-card"><span class="tagx">Theo Thông tư 99 · ${so(KT.TN)} câu hỏi</span><h2>Trắc nghiệm chế độ kế toán</h2><p class="mut">Mỗi lượt 10 câu, chấm và giải thích ngay, có ghi căn cứ. Đạt từ 80% là qua phần đó. Bạn đã qua <b>${dat(KT.TN)}/${KT.TN.length}</b> chủ đề.</p>
+ <div class="pbar"><i style="width:${Math.round(dat(KT.TN)/KT.TN.length*100)}%"></i></div>
+ <div class="nut"><button class="btn pri big" data-tn="k-all">Thi thử 20 câu</button></div></div>${ds(KT.TN)}
+ <div class="lu-card" style="margin-top:28px"><span class="tagx">Nhập môn · ${so(TN)} câu hỏi</span><h2>Nguyên lý kế toán</h2><p class="mut">Dành cho người mới bắt đầu. Bạn đã qua <b>${dat(TN)}/${TN.length}</b> chương.</p><div class="nut"><button class="btn" data-tn="all">Thi thử 20 câu</button></div></div>${ds(TN)}`;
+ $('#lu-body').querySelectorAll('[data-tn]').forEach(b=>b.onclick=()=>{tnStart(b.dataset.tn);window.scrollTo(0,0)});
 }
 function tnStart(id){
- const pool=id==='all'?TN.flatMap(c=>c.q.map(q=>[...q,c.id])):TN.find(c=>c.id===id).q.map(q=>[...q,id]);
- const qs=shuffle(pool).slice(0,id==='all'?20:10).map(q=>({q:q[0],a:q[1],o:shuffle([q[1],...q[2]]),e:q[3],c:q[4]}));
+ const qs=shuffle(tnPool(id)).slice(0,/all$/.test(id)?20:10).map(q=>({q:q[0],a:q[1],o:shuffle([q[1],...q[2]]),e:q[3],s:q[4]}));
  TS={id,qs,i:0,ok:0,pick:null,wrong:[]};tnQ();
 }
 function tnQ(){
- const x=TS.qs[TS.i],n=TS.qs.length,name=TS.id==='all'?'Thi thử tổng hợp':TN.find(c=>c.id===TS.id).n,ans=TS.pick!=null;
+ const x=TS.qs[TS.i],n=TS.qs.length,name=tnName(TS.id),ans=TS.pick!=null;
  $('#lu-body').innerHTML=`<div class="lu-card"><div class="qbar"><i style="width:${Math.round(TS.i/n*100)}%"></i></div><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap" class="mut"><span>${esc(name)} · Câu ${TS.i+1}/${n}</span><span>Đúng ${TS.ok}</span></div>
  <h2 class="qtext">${esc(x.q)}</h2><div class="opts" role="group" aria-label="Các đáp án">${x.o.map((o,j)=>{const cls=!ans?'':o===x.a?'ok':j===TS.pick?'no':'';return `<button type="button" class="opt ${cls}" data-o="${j}" ${ans?'disabled':''}><span class="k">${'ABCD'[j]}</span><span>${esc(o)}</span></button>`}).join('')}</div>
- ${ans?`<div class="fbx ${x.o[TS.pick]===x.a?'ok':'no'}"><b>${x.o[TS.pick]===x.a?'Chính xác! +5 XP':'Chưa đúng'}</b><p>${esc(x.e)}</p></div>`:''}
+ ${ans?`<div class="fbx ${x.o[TS.pick]===x.a?'ok':'no'}"><b>${x.o[TS.pick]===x.a?'Chính xác! +5 XP':'Chưa đúng'}</b><p>${esc(x.e)}</p>${canCuP(x.s)}</div>`:''}
  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">${ans?`<button class="btn pri big" id="tn-next">${TS.i+1>=n?'Xem kết quả':'Câu tiếp →'}</button>`:''}<button class="btn" id="tn-quit">Dừng</button></div></div>`;
  $('#lu-body').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{TS.pick=+b.dataset.o;const ok=x.o[TS.pick]===x.a;if(ok){TS.ok++;P.xp+=5}else TS.wrong.push(x);saveP();luStats();tnQ();$('#tn-next')&&$('#tn-next').focus()});
  $('#tn-quit').onclick=()=>{TS=null;tnHome()};
@@ -911,12 +916,143 @@ function tnQ(){
 function tnEnd(){
  const n=TS.qs.length,pct=Math.round(TS.ok/n*100),pass=pct>=80;P.tn=P.tn||{};
  P.tn[TS.id]=Math.max(P.tn[TS.id]||0,pct);if(pass)P.xp+=20;touchStreak();saveP();luStats();
- const name=TS.id==='all'?'Thi thử tổng hợp':TN.find(c=>c.id===TS.id).n;
+ const name=tnName(TS.id);
  $('#lu-body').innerHTML=`<div class="lu-card" style="text-align:center"><div class="ring" style="--p:${pct}"><b>${pct}%</b></div><h2>${pass?'Đạt! Bạn đã nắm vững phần này 🎉':'Chưa đạt, ôn lại và thử lần nữa nhé'}</h2><p class="mut">${esc(name)}: đúng ${TS.ok}/${n} câu${pass?' · +20 XP thưởng':''}. Điểm cao nhất: ${P.tn[TS.id]}%.</p>
- <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn pri big" id="tn-again">Làm lại (đề mới)</button><button class="btn big" id="tn-back">Chọn chương khác</button></div></div>
- ${TS.wrong.length?`<div class="lu-card"><h3>Xem lại ${TS.wrong.length} câu sai</h3>${TS.wrong.map(w=>`<div class="rv"><b>${esc(w.q)}</b><p>Đáp án đúng: <b class="okc">${esc(w.a)}</b></p><p class="mut">${esc(w.e)}</p></div>`).join('')}</div>`:''}
+ <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn pri big" id="tn-again">Làm lại (đề mới)</button><button class="btn big" id="tn-back">Chọn phần khác</button></div></div>
+ ${TS.wrong.length?`<div class="lu-card"><h3>Xem lại ${TS.wrong.length} câu sai</h3>${TS.wrong.map(w=>`<div class="rv"><b>${esc(w.q)}</b><p>Đáp án đúng: <b class="okc">${esc(w.a)}</b></p><p class="mut">${esc(w.e)}</p>${canCuP(w.s)}</div>`).join('')}</div>`:''}
  ${pass?'':`<div class="lu-card"><h3>Cần người giảng lại phần này?</h3><p class="mut">Học kèm 1-1, người kèm giải thích đến khi bạn hiểu và làm trên ví dụ thật.</p><a class="btn red" href="#lien-he" data-c="Kèm kế toán từ con số 0">Đăng ký kèm 1-1</a></div>`}`;
  const id=TS.id;$('#tn-again').onclick=()=>tnStart(id);$('#tn-back').onclick=()=>{TS=null;tnHome()};
+}
+
+// ================= ÔN TẬP KẾ TOÁN THEO THÔNG TƯ 99 (dữ liệu: assets/js/on-tap-ke-toan.js) =================
+// Câu trắc nghiệm có 5 phần (thêm căn cứ); câu nhập môn trong TN chỉ có 4 phần.
+const TNA=[...KT.TN,...TN];
+const tnPool=id=>(id==='all'?TN:id==='k-all'?KT.TN:TNA.filter(c=>c.id===id)).flatMap(c=>c.q);
+const tnName=id=>id==='all'?'Thi thử nhập môn':id==='k-all'?'Thi thử theo Thông tư 99':TNA.find(c=>c.id===id).n;
+const canCu=s=>!s?'':s[0]==='Đ'?`Điều ${s.slice(1)} Thông tư 99/2025/TT-BTC`:s==='PL4'?'Phụ lục IV Thông tư 99/2025/TT-BTC':s.startsWith('TK ')?`Hướng dẫn tài khoản ${s.slice(3)}, Phụ lục II Thông tư 99/2025/TT-BTC`:`${s} Thông tư 99/2025/TT-BTC`;
+const canCuP=s=>s?`<p class="cc">Căn cứ: ${esc(canCu(s))}</p>`:'';
+const KG={'1':'Tài sản','2':'Tài sản','3':'Nợ phải trả','4':'Vốn chủ sở hữu','5':'Doanh thu','6':'Chi phí sản xuất, kinh doanh','7':'Thu nhập khác','8':'Chi phí khác, thuế TNDN','9':'Xác định kết quả'};
+const KACC=KT.TK.map(a=>({c:a[0],n:a[1],g:KG[a[0][0]],s:(a[2]||'').split(';').filter(Boolean).map(x=>[x.slice(0,x.indexOf(' ')),x.slice(x.indexOf(' ')+1)])}));
+const kAcc=c=>KACC.find(a=>a.c===c.slice(0,3));
+const kName=c=>{const a=kAcc(c);return c.length>3?(a.s.find(x=>x[0]===c)||[c,a.n])[1]:a.n};
+const kFind=q=>{q=q.trim().toLowerCase();return KACC.filter(a=>!q||a.c.startsWith(q)||a.n.toLowerCase().includes(q)||a.s.some(x=>x[0].startsWith(q)||x[1].toLowerCase().includes(q)))};
+const soT=v=>v.toLocaleString('vi-VN',{maximumFractionDigits:3});
+// Số người học gõ: dấu phẩy là thập phân; dấu chấm là phân cách nghìn nếu đủ nhóm 3 số (1.040), còn lại hiểu là thập phân (1.8)
+function docSo(t){t=String(t).replace(/\s/g,'');if(t.includes(','))t=t.replace(/\./g,'').replace(',','.');else if(/^[1-9]\d{0,2}(\.\d{3})+$/.test(t))t=t.replace(/\./g,'');return /^\d+(\.\d+)?$/.test(t)?+t:0}
+const dong=s=>s.split(',').map(x=>{const[c,v]=x.split(':');return[c,+v]});
+const cong=rs=>rs.reduce((m,[c,v])=>{c=c.slice(0,3);m[c]=Math.round(((m[c]||0)+v)*1000)/1000;return m},{});
+// Chấm theo số thuần từng tài khoản cấp 1, nên tách hay gộp dòng đều được
+function chamBT(r,no,co){
+ const net=(a,b)=>{const m=cong([...a,...b.map(([c,v])=>[c,-v])]);Object.keys(m).forEach(k=>{if(!m[k])delete m[k]});return m};
+ const A=net(r.no,r.co),B=net(no,co),ks=new Set([...Object.keys(A),...Object.keys(B)]),ok=[...ks].every(k=>A[k]===B[k]);
+ const dg={no:cong(no),co:cong(co)},cu={no:cong(r.no),co:cong(r.co)};
+ const nx=(s,c)=>{if(ok)return['ok','✓ Đúng'];const o=s==='no'?'co':'no';if(dg[s][c]!=null)return dg[s][c]===cu[s][c]?['ok','✓ Đúng']:['no','✗ Đúng tài khoản, sai số tiền'];return['no',dg[o][c]!=null?`✗ Phải ghi bên ${o==='no'?'Nợ':'Có'}`:'✗ Không dùng tài khoản này']};
+ return{ok,no:r.no.map(x=>nx('no',x[0])),co:r.co.map(x=>nx('co',x[0]))};
+}
+const butToanHTML=(no,co)=>`<table class="bt"><tbody>${[...dong(no).map(x=>['Nợ',...x]),...dong(co).map(x=>['Có',...x])].map(([s,c,v])=>`<tr class="${s==='Có'?'co':''}"><td>${s} <b>${c}</b> <span>${esc(kName(c))}</span></td><td>${soT(v)}</td></tr>`).join('')}</tbody></table>`;
+
+// ---- Khung nhập một bút toán. o: {top, de, no, co, ex, src, xong(ok), nut, tiep(), dung(), duoi} ----
+let R={no:[],co:[]};
+function veButToan(o){
+ let kq=null;R={no:[['',0,'']],co:[['',0,'']]};
+ const tong=s=>Math.round(R[s].reduce((t,x)=>t+x[1],0)*1000)/1000;
+ const side=s=>`<div class="side"><div class="sh2">${s==='no'?'Nợ':'Có'}</div>${R[s].map((x,i)=>`<div class="nk"><button type="button" class="chipx" data-tkc="${s}:${i}" ${kq?'disabled':''}>${x[0]?`${x[0]} · ${esc(kName(x[0]))}`:'Chọn tài khoản'}</button><input inputmode="decimal" autocomplete="off" aria-label="Số tiền bên ${s==='no'?'Nợ':'Có'}, triệu đồng" placeholder="Số tiền" data-st="${s}:${i}" value="${esc(x[2])}" ${kq?'disabled':''}>${!kq&&R[s].length>1?`<button type="button" class="rmx" data-rmv="${s}:${i}" aria-label="Bỏ dòng này">✕</button>`:''}${kq&&kq[s][i]?`<span class="fbi ${kq[s][i][0]}">${kq[s][i][1]}</span>`:''}</div>`).join('')}${kq?'':`<button type="button" class="add" data-them="${s}">+ Thêm dòng</button>`}</div>`;
+ const capnhat=()=>{const n=tong('no'),c=tong('co'),e=$('#nk-tong');if(!e)return;const du=['no','co'].every(s=>R[s].every(x=>x[0]&&x[1]>0));e.innerHTML=`Tổng Nợ <b>${soT(n)}</b> · Tổng Có <b>${soT(c)}</b>${n&&c&&n!==c?` · <span class="lech">lệch ${soT(Math.abs(Math.round((n-c)*1000)/1000))}</span>`:''}`;$('#nk-ck').disabled=!du};
+ const ve=()=>{
+  $('#lu-body').innerHTML=`<div class="lu-card">${o.top}<h2 class="qtext">${esc(o.de)}</h2><p class="mut dvt">Đơn vị: triệu đồng. Số lẻ dùng dấu phẩy, ví dụ 1,8.</p><div class="two">${side('no')}${side('co')}</div>
+  ${kq?`<div class="fbx ${kq.ok?'ok':'no'}" role="status"><b>${kq.ok?`Chính xác! +${o.xp} XP`:'Chưa đúng. Đáp án:'}</b>${kq.ok?'':butToanHTML(o.no,o.co)}<p>${esc(o.ex)}</p>${canCuP(o.src)}</div>`:'<p id="nk-tong" class="mut" aria-live="polite"></p>'}
+  <div class="nut">${kq?`<button class="btn pri big" id="nk-tiep">${o.nut}</button>`:'<button class="btn pri big" id="nk-ck">Kiểm tra</button>'}<button class="btn" id="nk-dung">Dừng</button></div></div>${o.duoi||''}`;
+  const B=$('#lu-body'),at=v=>{const[s,i]=v.split(':');return[s,+i]};
+  B.querySelectorAll('[data-tkc]').forEach(b=>b.onclick=()=>{const[s,i]=at(b.dataset.tkc);chonTK(c=>{R[s][i][0]=c;ve();const n=$(`[data-st="${s}:${i}"]`);if(n)n.focus()})});
+  B.querySelectorAll('[data-st]').forEach(b=>{b.oninput=()=>{const[s,i]=at(b.dataset.st);R[s][i][2]=b.value;R[s][i][1]=docSo(b.value);capnhat()};b.onkeydown=e=>{if(e.key==='Enter'&&$('#nk-ck')&&!$('#nk-ck').disabled)$('#nk-ck').click()}});
+  B.querySelectorAll('[data-rmv]').forEach(b=>b.onclick=()=>{const[s,i]=at(b.dataset.rmv);R[s].splice(i,1);ve()});
+  B.querySelectorAll('[data-them]').forEach(b=>b.onclick=()=>{R[b.dataset.them].push(['',0,'']);ve()});
+  $('#nk-dung').onclick=o.dung;
+  if(kq){const t=$('#nk-tiep');t.onclick=o.tiep;t.focus({preventScroll:true})}
+  else{capnhat();$('#nk-ck').onclick=()=>{kq=chamBT(R,dong(o.no),dong(o.co));o.xong(kq.ok);luStats();ve()}}
+ };ve();
+}
+function chonTK(cb){
+ const box=document.createElement('div');box.className='sheet';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Chọn tài khoản');
+ box.innerHTML='<div class="sheet-in"><div style="display:flex;gap:10px;align-items:center"><input id="acc-q" placeholder="Gõ số hoặc tên, ví dụ 133 hoặc thuế" autocomplete="off"><button type="button" class="btn" id="acc-x">Đóng</button></div><div id="acc-l" class="acc-l"></div></div>';
+ document.body.appendChild(box);
+ const draw=()=>{let g='';$('#acc-l').innerHTML=kFind($('#acc-q').value).map(a=>(a.g!==g?`<b>${g=a.g}</b>`:'')+`<button type="button" data-acc="${a.c}"><code>${a.c}</code> ${esc(a.n)}</button>`).join('')||'<p class="mut">Không có tài khoản phù hợp.</p>'};
+ const close=()=>{box.remove();document.removeEventListener('keydown',kd)},kd=e=>{if(e.key==='Escape')close()};document.addEventListener('keydown',kd);
+ draw();$('#acc-q').oninput=draw;$('#acc-x').onclick=close;
+ $('#acc-q').onkeydown=e=>{if(e.key==='Enter'){const b=$('#acc-l').querySelector('button');if(b)b.click()}};
+ box.addEventListener('click',e=>{if(e.target===box)return close();const b=e.target.closest('[data-acc]');if(b){close();cb(b.dataset.acc)}});
+ setTimeout(()=>{const q=$('#acc-q');if(q)q.focus()},30);
+}
+
+// ---- Định khoản có số tiền theo chủ đề ----
+let NKS=null,muc=0; // muc: 0 tất cả, 1 dễ, 2 vừa, 3 khó
+const MUC=['Tất cả','Dễ','Vừa','Khó'];
+const nkXong=q=>(P.nk||{})[q[0]]===1;
+const dauPhien=(ten,i,n,ok)=>`<div class="qbar"><i style="width:${Math.round(i/n*100)}%"></i></div><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap" class="mut"><span>${esc(ten)} · Câu ${i+1}/${n}</span><span>Đúng ${ok}</span></div>`;
+function nkList(){
+ const ds=KT.DK.filter(q=>!muc||q[2]===muc),tong=ds.filter(nkXong).length;
+ return `<div class="lu-card"><span class="tagx">Theo Thông tư 99 · ${KT.DK.length} nghiệp vụ</span><h2>Định khoản đủ tài khoản và số tiền</h2><p class="mut">Tự chọn tài khoản, tự tính số tiền, máy chấm từng dòng. Mỗi lượt 10 nghiệp vụ, câu chưa làm đúng được đưa ra trước.</p>
+ <div class="seg" role="group" aria-label="Mức độ">${MUC.map((m,i)=>`<button type="button" data-muc="${i}" aria-pressed="${i===muc}" aria-selected="${i===muc}">${m}</button>`).join('')}</div>
+ <div class="pbar" style="margin-top:14px"><i style="width:${Math.round(tong/ds.length*100)}%"></i></div><p class="mut" style="margin:8px 0 0">Đã làm đúng <b>${tong}/${ds.length}</b> nghiệp vụ.</p></div>
+ <div class="tnl">${KT.TN.filter(t=>ds.some(q=>q[1]===t.id)).map((t,i)=>{const x=ds.filter(q=>q[1]===t.id),d=x.filter(nkXong).length;return `<button type="button" class="tnc" data-nkt="${t.id}"><span class="no">${i+1}</span><span><b>${esc(t.n)}</b><small>${x.length} nghiệp vụ</small></span><span class="sc ${d===x.length?'ok':d?'mid':''}">${d}/${x.length}</span></button>`}).join('')}</div>`;
+}
+function nkStart(ds,ten,ve){
+ const moi=shuffle(ds.filter(q=>!nkXong(q))).sort((a,b)=>a[2]-b[2]),cu=shuffle(ds.filter(nkXong));
+ NKS={ds,ten,ve,qs:[...moi,...cu].slice(0,10),i:0,ok:0,sai:[]};nkQ();
+}
+function nkQ(){
+ const s=NKS,q=s.qs[s.i];if(!q)return nkEnd();
+ veButToan({top:dauPhien(s.ten,s.i,s.qs.length,s.ok)+`<span class="tagx" style="margin-top:12px">${MUC[q[2]]}</span>`,de:q[3],no:q[4],co:q[5],ex:q[6],src:q[7],xp:10,nut:s.i+1>=s.qs.length?'Xem kết quả':'Câu tiếp →',
+  xong:ok=>{P.nk=P.nk||{};P.dk.n++;if(ok){s.ok++;P.dk.ok++;P.xp+=10;P.nk[q[0]]=1}else{s.sai.push(q);if(!P.nk[q[0]])P.nk[q[0]]=0}if(s.i+1>=Math.min(5,s.qs.length))touchStreak();saveP()},
+  tiep:()=>{s.i++;nkQ()},dung:()=>{NKS=null;s.ve()}});
+}
+function nkEnd(){
+ const s=NKS,n=s.qs.length,pct=Math.round(s.ok/n*100);
+ $('#lu-body').innerHTML=`<div class="lu-card" style="text-align:center"><div class="ring" style="--p:${pct}"><b>${s.ok}/${n}</b></div><h2>${pct>=80?'Làm tốt lắm 🎉':'Xem lại các câu sai rồi làm tiếp nhé'}</h2><p class="mut">${esc(s.ten)}</p><div class="nut" style="justify-content:center"><button class="btn pri big" id="nk-lai">Lượt tiếp theo</button><button class="btn big" id="nk-ve">Quay lại</button></div></div>
+ ${s.sai.length?`<div class="lu-card"><h3>Xem lại ${s.sai.length} câu sai</h3>${s.sai.map(q=>`<div class="rv"><b>${esc(q[3])}</b>${butToanHTML(q[4],q[5])}<p class="mut">${esc(q[6])}</p></div>`).join('')}</div>`:''}`;
+ $('#nk-lai').onclick=()=>nkStart(s.ds,s.ten,s.ve);$('#nk-ve').onclick=()=>{NKS=null;s.ve()};window.scrollTo(0,0);
+}
+
+// ---- Bài tập tổng hợp ----
+function btHome(){
+ P.bt=P.bt||{};P.btd=P.btd||{};
+ $('#lu-body').innerHTML=`<div class="lu-card"><span class="tagx">Theo Thông tư 99 · ${KT.BT.length} bài</span><h2>Một công ty, một kỳ kế toán</h2><p class="mut">Định khoản lần lượt từ chứng từ đầu tiên đến kết chuyển lãi lỗ, rồi trả lời các câu hỏi kết quả. Dừng giữa chừng vẫn làm tiếp được trên thiết bị này.</p></div>
+ <div class="tnl">${KT.BT.map((b,i)=>{const d=P.btd[b.id],v=P.bt[b.id];return `<button type="button" class="tnc" data-bt="${b.id}"><span class="no">${i+1}</span><span><b>${esc(b.n)}</b><small>${esc(b.d)} · ${b.b.length} bút toán · ${MUC[b.m]}</small></span><span class="sc ${v>=80?'ok':v!=null||d?'mid':''}">${d?`Đang làm ${d.i}/${b.b.length}`:v!=null?v+'%':'Chưa làm'}</span></button>`}).join('')}</div>`;
+ $('#lu-body').querySelectorAll('[data-bt]').forEach(x=>x.onclick=()=>btQ(KT.BT.find(b=>b.id===x.dataset.bt)));
+}
+function btQ(b){
+ const d=P.btd[b.id]=P.btd[b.id]||{i:0,ok:0},n=b.b.length;if(d.i>=n)return btCuoi(b);
+ const e=b.b[d.i],lam=d.i,duoi=`<details class="lu-card" ${lam?'':'open'}><summary><b>Đề bài</b></summary><p>${esc(b.t)}</p></details>${lam?`<details class="lu-card"><summary><b>Nhật ký đã ghi (${lam} bút toán)</b></summary>${b.b.slice(0,lam).map((x,i)=>`<div class="rv"><b>${i+1}. ${esc(x[0])}</b>${butToanHTML(x[1],x[2])}</div>`).join('')}</details>`:''}`;
+ veButToan({top:dauPhien(b.n,lam,n,d.ok),de:e[0],no:e[1],co:e[2],ex:e[3],xp:5,duoi,nut:lam+1>=n?'Trả lời câu hỏi kết quả →':'Bút toán tiếp →',
+  xong:ok=>{P.dk.n++;if(ok){P.dk.ok++;P.xp+=5}P.btd[b.id]={i:lam+1,ok:d.ok+(ok?1:0)};saveP()},
+  tiep:()=>{btQ(b);window.scrollTo(0,0)},dung:()=>{if(!P.btd[b.id].i)delete P.btd[b.id];saveP();btHome()}});
+}
+function btCuoi(b){
+ const d=P.btd[b.id],n=b.b.length+b.f.length;
+ $('#lu-body').innerHTML=`<div class="lu-card"><span class="tagx">${esc(b.n)}</span><h2>Câu hỏi kết quả</h2><p class="mut">Bút toán đúng ${d.ok}/${b.b.length}. Đơn vị: triệu đồng.</p><form id="bt-f" class="tkf">${b.f.map((f,i)=>`<label>${esc(f[0])}<input inputmode="decimal" autocomplete="off" data-kq="${i}" placeholder="Nhập số"><span class="fbi" id="bt-k${i}"></span></label>`).join('')}<div class="nut"><button class="btn pri big">Chấm điểm</button></div></form><div id="bt-r"></div></div>
+ <details class="lu-card"><summary><b>Xem lại toàn bộ bút toán</b></summary>${b.b.map((x,i)=>`<div class="rv"><b>${i+1}. ${esc(x[0])}</b>${butToanHTML(x[1],x[2])}</div>`).join('')}</details>`;
+ $('#bt-f').onsubmit=ev=>{ev.preventDefault();let ok=0;
+  b.f.forEach((f,i)=>{const t=$(`[data-kq="${i}"]`),g=t.value.trim()!==''&&Math.abs(docSo(t.value)-f[1])<0.0005,x=$('#bt-k'+i);if(g)ok++;t.disabled=true;x.className='fbi '+(g?'ok':'no');x.textContent=(g?'✓ Đúng. ':`✗ Đáp số ${soT(f[1])}. `)+f[2]});
+  const pct=Math.round((d.ok+ok)/n*100);P.bt[b.id]=Math.max(P.bt[b.id]||0,pct);delete P.btd[b.id];P.xp+=ok*5+(pct>=80?30:0);touchStreak();saveP();luStats();
+  ev.target.querySelector('.nut').remove();
+  $('#bt-r').innerHTML=`<div class="fbx ${pct>=80?'ok':'no'}"><b>${pct>=80?`Đạt ${pct}%! +30 XP thưởng`:`Kết quả ${pct}%, làm lại để đạt từ 80%`}</b></div><div class="nut"><button class="btn pri big" id="bt-ve">Chọn bài khác</button><button class="btn" id="bt-lai">Làm lại bài này</button></div>`;
+  $('#bt-ve').onclick=btHome;$('#bt-lai').onclick=()=>btQ(b)};
+}
+
+// ---- Tra tài khoản ----
+let traQ='';
+const chuT=a=>{const t=(KT.CT||{})[a.c];if(!t)return'';
+ const ben=(x,r)=>`<div><b class="ctd">${x}</b><ul>${r.map(s=>{const[k,...n]=s.split('|');return`<li>${k==='…'?'':`<code>${k}</code> `}${esc(n.join('|'))}</li>`}).join('')}</ul></div>`;
+ const du=(x,s)=>`<div>${s?`<b>Số dư bên ${x}:</b> ${esc(s)}`:''}</div>`;
+ return`<h4>Nguyên tắc kế toán (tóm tắt)</h4><ul class="ngt">${t.n.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h4>Sơ đồ chữ T</h4>
+ <div class="cht" role="group" aria-label="Sơ đồ chữ T tài khoản ${a.c}"><p>TK ${a.c}</p><div class="ctb">${ben('Nợ',t.no)}${ben('Có',t.co)}</div>${t.d[0]||t.d[1]?`<div class="ctb ctu">${du('Nợ',t.d[0])}${du('Có',t.d[1])}</div>`:'<div class="ctk">Tài khoản này không có số dư cuối kỳ.</div>'}</div>
+ <p class="mut ctn">Số đứng trước mỗi dòng là tài khoản đối ứng. Sơ đồ chỉ nêu giao dịch thường gặp. Căn cứ: TK ${a.c}, Phụ lục II Thông tư 99/2025/TT-BTC.</p>`};
+function traHome(){
+ $('#lu-body').innerHTML=`<div class="lu-card"><span class="tagx">Phụ lục II Thông tư 99 · ${KACC.length} tài khoản cấp 1</span><h2>Nguyên tắc kế toán và sơ đồ chữ T</h2><p>Bấm vào từng tài khoản để xem.</p><input id="tra-q" aria-label="Tìm tài khoản" placeholder="Gõ số hoặc tên, ví dụ 332 hoặc cổ tức" autocomplete="off" value="${esc(traQ)}"></div><div id="tra-l" class="lu-card tra"></div>`;
+ const draw=()=>{traQ=$('#tra-q').value;let g='';const ds=kFind(traQ);$('#tra-l').innerHTML=ds.map(a=>{const n=KT.DK.filter(q=>[...dong(q[4]),...dong(q[5])].some(x=>x[0].slice(0,3)===a.c)).length;
+  return (a.g!==g?`<h3>${g=a.g}</h3>`:'')+`<details class="trd"${ds.length===1?' open':''}><summary><code>${a.c}</code> <b>${esc(a.n)}</b></summary><div class="trb">${chuT(a)}${a.s.length?`<h4>Tài khoản chi tiết</h4><ul class="tkc">${a.s.map(x=>`<li><code>${x[0]}</code> ${esc(x[1])}</li>`).join('')}</ul>`:''}${n?`<button type="button" class="btn" data-lt="${a.c}">Luyện ${n} bài định khoản có TK ${a.c}</button>`:''}</div></details>`}).join('')||'<p class="mut">Không có tài khoản phù hợp.</p>';
+  $('#tra-l').querySelectorAll('[data-lt]').forEach(b=>b.onclick=()=>{const c=b.dataset.lt;nkStart(KT.DK.filter(q=>[...dong(q[4]),...dong(q[5])].some(x=>x[0].slice(0,3)===c)),`Tài khoản ${c} · ${kName(c)}`,traHome);window.scrollTo(0,0)})};
+ $('#tra-q').oninput=draw;draw();
 }
 
 function applySettings(t){

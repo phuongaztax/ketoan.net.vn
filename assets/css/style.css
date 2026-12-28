@@ -351,3 +351,29 @@ footer small{display:block;margin-top:28px;padding-top:18px;border-top:1px solid
 }
 .cmuc{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:6px 18px}.law .cmuc b{display:inline;color:var(--b);margin-right:4px}
 .thi{display:block;position:relative;width:100%;aspect-ratio:8/5;overflow:hidden}.thi img{display:block;width:100%;height:100%;object-fit:cover}.thi b{position:absolute;left:12px;bottom:12px;padding:4px 12px;border-radius:99px;font-size:14px;font-weight:800}.hero-th .thi{aspect-ratio:auto;height:100%}.hero-th .thi img{object-position:50% 32%}
+
+/* Nhãn điểm trong danh sách phần ôn tập là chữ, không phải khung */
+.tnc .sc{padding:0;border:0;background:none;border-radius:0;box-shadow:none}
+.acc-l{grid-auto-rows:max-content}
+/* Ôn tập: nhánh kế toán / thuế, bút toán có số tiền, tra tài khoản */
+.nhanh{display:grid;grid-template-columns:1fr 1fr;border-bottom:2px solid var(--ln);margin-bottom:14px}
+.nhanh button{border:0;border-radius:0;background:transparent;color:var(--mut);font-weight:700;font-size:18px;min-height:52px;border-bottom:4px solid transparent;margin-bottom:-2px}
+.nhanh button[aria-selected=true]{color:var(--b);border-bottom-color:var(--b)}
+.lu-tabs[hidden]{display:none}
+.nut{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.nk{display:grid;grid-template-columns:minmax(0,1fr) 104px auto;gap:6px;align-items:center}
+.nk .chipx{width:100%;min-height:46px;line-height:1.25}.nk input{min-height:46px;text-align:right;font-weight:700;padding:6px 10px;width:100%}
+.nk .rmx{border:0;background:transparent;color:var(--mut);min-height:46px;min-width:34px;padding:0}.nk .fbi{grid-column:1/-1}
+.nk [disabled]{opacity:1}
+.dvt{font-size:14px;margin:-8px 0 12px}.lech{color:var(--bad);font-weight:700}#nk-tong{margin:12px 0 0}
+.bt{width:100%;border-collapse:collapse;margin:8px 0;font-size:15px}.bt td{padding:4px 0;border:0;border-bottom:1px solid var(--ln);vertical-align:top}.bt td:last-child{text-align:right;font-weight:700;white-space:nowrap;padding-left:12px}
+.bt .co td:first-child{padding-left:24px}.bt b,.fbx .bt b{color:inherit}.bt span{color:var(--mut)}
+.cc{font-size:14px;color:var(--mut)}
+details.lu-card summary{cursor:pointer;min-height:28px}
+.tra h3{margin:22px 0 6px}.tra h3:first-child{margin-top:0}
+.trd{border-top:1px solid var(--ln)}.trd summary{cursor:pointer;padding:12px 0;min-height:44px}.trd code{font-family:inherit;font-weight:800;color:light-dark(#1747d1,#8fb0ff)}
+.trb{padding:0 0 18px}.trb h4{margin:14px 0 6px;font-size:16px}.trb ul{margin:0;padding:0 0 0 20px}.trb .tkc{list-style:none;padding:0;font-size:15px;color:var(--mut)}.trb .btn{margin-top:14px}
+.cht{border:1px solid var(--ln);border-radius:12px;padding:12px 14px;font-size:15px}.cht>p{margin:0;padding-bottom:8px;text-align:center;font-weight:800;font-size:17px;border-bottom:3px solid var(--ink)}
+.ctb{display:grid;grid-template-columns:1fr 1fr}.ctb>div{padding:10px 12px 10px 0;min-width:0;overflow-wrap:break-word}.ctb>div+div{padding:10px 0 10px 12px;border-left:3px solid var(--ink)}.ctb ul{list-style:none;padding:0}.ctb li{padding:4px 0}.ctd{display:block;margin-bottom:4px}.ctb>div+div .ctd{text-align:right}
+.ctu{border-top:1px solid var(--ln)}.ctk{border-top:1px solid var(--ln);padding-top:10px;color:var(--mut);text-align:center}.trb .ctn{font-size:14px;margin:8px 0 0}
+@media(max-width:560px){.nhanh button{font-size:16px;padding:6px}.lu-tabs{display:grid;grid-template-columns:1fr 1fr}.lu-card{padding:18px 16px}.cht{padding:10px;font-size:14px}.ctb code{display:block}}
