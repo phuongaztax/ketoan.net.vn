@@ -1,6 +1,6 @@
 // Service worker: cho phép cài app và mở lại khi mất mạng.
-const V = 'ktnv-v8'; // Đổi số phiên bản khi muốn xóa bộ nhớ đệm cũ trên máy học viên
-const CORE = ['./', 'index.html', 'assets/css/style.css', 'assets/js/on-tap-ke-toan.js', 'assets/js/so-do-chu-t.js', 'assets/js/app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'assets/img/hero.webp'];
+const V = 'ktnv-v9'; // Đổi số phiên bản khi muốn xóa bộ nhớ đệm cũ trên máy học viên
+const CORE = ['./', 'index.html', 'assets/css/style.css', 'assets/js/on-tap-ke-toan.js', 'assets/js/so-do-chu-t.js', 'assets/js/tai-khoan-chi-tiet.js', 'assets/js/chuan-muc-chi-tiet.js', 'assets/js/chuyen-de-ke-toan.js', 'assets/js/app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'assets/img/hero.webp'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
@@ -15,7 +15,8 @@ self.addEventListener('fetch', e => {
     return;
   }
   // Trang và nội dung: lấy mới từ mạng trước, mất mạng thì dùng bản đã lưu
-  e.respondWith(fetch(r).then(res => {
+  // no-cache: luôn hỏi máy chủ có bản mới không, tránh trộn tệp cũ với tệp mới sau khi cập nhật web
+  e.respondWith(fetch(r, {cache: 'no-cache'}).then(res => {
     if (res.ok) { const cp = res.clone(); caches.open(V).then(c => c.put(r, cp)); }
     return res;
   }).catch(() => caches.match(r).then(m => m || (r.mode === 'navigate' ? caches.match('index.html') : Response.error()))));
