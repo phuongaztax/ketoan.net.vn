@@ -288,15 +288,15 @@ const LB={c2:'01/GTGT',c4:'03/TNDN',c3:'TNCN',c1:'THUẾ 2026',b3:'LƯƠNG',d1:'
 L.forEach(x=>{if(LB[x.id])x.lb=LB[x.id]});
 const CATS=[
 {id:'thue-gtgt',n:'Thuế GTGT',d:'Khấu trừ, kê khai tờ khai 01/GTGT, thuế suất và các mốc 2026.',lb:'GTGT',c:'#1747d1',img:'thue-gtgt',ids:['c2','c1']},
-{id:'thue-tncn',n:'Thuế TNCN',d:'Tính thuế từ tiền lương, giảm trừ gia cảnh, người phụ thuộc, quyết toán.',lb:'TNCN',c:'#e5383b',ids:['c3','f1']},
-{id:'thue-tndn',n:'Thuế TNDN',d:'Thuế suất theo quy mô, chi phí được trừ, tạm nộp và quyết toán.',lb:'TNDN',c:'#0d2c86',ids:['c4']},
-{id:'hoa-don',n:'Hóa đơn điện tử',d:'Thời điểm lập, điều chỉnh, thay thế và lỗi hay bị phạt.',lb:'HĐĐT',c:'#f26b1d',ids:['c5']},
+{id:'thue-tncn',n:'Thuế TNCN',d:'Tính thuế từ tiền lương, giảm trừ gia cảnh, người phụ thuộc, quyết toán.',lb:'TNCN',c:'#e5383b',img:'thue-tncn',ids:['c3','f1']},
+{id:'thue-tndn',n:'Thuế TNDN',d:'Thuế suất theo quy mô, chi phí được trừ, tạm nộp và quyết toán.',lb:'TNDN',c:'#0d2c86',img:'thue-tndn',ids:['c4']},
+{id:'hoa-don',n:'Hóa đơn điện tử',d:'Thời điểm lập, điều chỉnh, thay thế và lỗi hay bị phạt.',lb:'HĐĐT',c:'#f26b1d',img:'hoa-don',ids:['c5']},
 {id:'ho-kinh-doanh',n:'Hộ kinh doanh',d:'Thuế hộ kinh doanh sau khi bỏ thuế khoán từ 2026.',lb:'HKD',c:'#0f9d8a',img:'ho-kinh-doanh',ids:['c6']},
-{id:'tt99',n:'Chế độ Thông tư 99',d:'Chọn chế độ kế toán, hệ thống tài khoản, khóa sổ cuối kỳ.',lb:'TT 99',c:'#ffd21f',fg:'#121826',ids:['b1','a3','b5']},
-{id:'ke-toan-tong-hop',n:'Kế toán tổng hợp',d:'Từ phương trình kế toán, chứng từ, sổ sách đến báo cáo tài chính.',lb:'NỢ / CÓ',c:'#34466e',ids:['a1','a2','a4','b2','b4','a5']},
-{id:'luong-bao-hiem',n:'Lương – bảo hiểm',d:'Bảng lương, tỷ lệ trích bảo hiểm, hạch toán và khấu trừ thuế.',lb:'LƯƠNG',c:'#c2185b',ids:['b3']},
-{id:'chu-doanh-nghiep',n:'Chủ doanh nghiệp',d:'Đọc số liệu để ra quyết định và phòng rủi ro thuế.',lb:'QUẢN TRỊ',c:'#121826',ids:['d1','d2']},
-{id:'sinh-vien',n:'Góc sinh viên',d:'Bài tập có lời giải, CV, phỏng vấn, báo cáo thực tập.',lb:'SV',c:'#00a3a3',ids:['e1','e2','e3']}];
+{id:'tt99',n:'Chế độ Thông tư 99',d:'Chọn chế độ kế toán, hệ thống tài khoản, khóa sổ cuối kỳ.',lb:'TT 99',c:'#ffd21f',fg:'#121826',img:'tt99',ids:['b1','a3','b5']},
+{id:'ke-toan-tong-hop',n:'Kế toán tổng hợp',d:'Từ phương trình kế toán, chứng từ, sổ sách đến báo cáo tài chính.',lb:'NỢ / CÓ',c:'#34466e',img:'ke-toan-tong-hop',ids:['a1','a2','a4','b2','b4','a5']},
+{id:'luong-bao-hiem',n:'Lương – bảo hiểm',d:'Bảng lương, tỷ lệ trích bảo hiểm, hạch toán và khấu trừ thuế.',lb:'LƯƠNG',c:'#c2185b',img:'luong-bao-hiem',ids:['b3']},
+{id:'chu-doanh-nghiep',n:'Chủ doanh nghiệp',d:'Đọc số liệu để ra quyết định và phòng rủi ro thuế.',lb:'QUẢN TRỊ',c:'#121826',img:'chu-doanh-nghiep',ids:['d1','d2']},
+{id:'sinh-vien',n:'Góc sinh viên',d:'Bài tập có lời giải, CV, phỏng vấn, báo cáo thực tập.',lb:'SV',c:'#00a3a3',img:'sinh-vien',ids:['e1','e2','e3']}];
 const HB=[{n:'Hướng dẫn kê khai thuế',id:'thue-gtgt',ids:['c2','c3','c4','c6']},{n:'Kế toán tổng hợp – Thông tư 99',id:'ke-toan-tong-hop',ids:['a3','b2','b4','b1']},{n:'Hóa đơn, lương và bảo hiểm',id:'hoa-don',ids:['c5','b3','f1','b5']},{n:'Dành cho chủ doanh nghiệp',id:'chu-doanh-nghiep',ids:['d1','d2','a5','c1']}];
 const NEWS=[
 {k:'1 tỷ đồng',t:'Hộ, cá nhân kinh doanh doanh thu năm đến 1 tỷ không phải nộp thuế GTGT, TNCN; doanh nghiệp doanh thu năm đến 1 tỷ được miễn thuế TNDN (NĐ 141/2026/NĐ-CP).',l:'c6'},
@@ -333,6 +333,8 @@ const saveDoneLocal=()=>{try{localStorage.setItem('ktnv-done',JSON.stringify(don
 const saveDone=()=>{saveDoneLocal();syncSoon()};
 // ---- Nội dung do chủ web sửa trong trang quản trị (content.php) ----
 const SITE=(typeof window.SITE==='object'&&window.SITE)||{};
+// Hình chương trình kèm (assets/img/chuong-trinh/<tên>.webp), khớp theo tên chương trình; không có thì chỉ hiện khối màu
+const CIMG={'Kèm kế toán từ con số 0':'ke-toan-tu-so-0','Kèm kế toán tổng hợp thực tế':'ke-toan-tong-hop','Kèm kê khai thuế và quyết toán':'ke-khai-thue','Kèm chủ doanh nghiệp, hộ kinh doanh':'chu-doanh-nghiep','Kèm phần mềm MISA và Excel':'misa-excel'};
 const rep=(a,b)=>{if(Array.isArray(b))a.splice(0,a.length,...b)};
 rep(NEWS,SITE.news);rep(COURSES,SITE.courses);rep(SVC,SITE.services);rep(FAQ,SITE.faq);
 if(Array.isArray(SITE.lessons)&&SITE.lessons.length){
@@ -405,7 +407,7 @@ function path(){
  $('#pbody').innerHTML=`<h2>${AUD[curPath].n}</h2><p class="mut">${AUD[curPath].d}</p><div class="tag">Đã xong ${n}/${ids.length} bài · ${pc}%</div><div class="bar"><i style="width:${pc}%"></i></div><ol class="steps">${ids.map(i=>{const x=byId[i];return `<li class="${done[i]?'done':''}"><div><a class="t" href="#bai-${i}">${esc(x.t)}</a><div class="tag">${catOf(i).n} · ${x.min} phút</div></div><a class="btn go${done[i]?'':' pri'}" href="#bai-${i}">${done[i]?'Xem lại':'Học ngay'}</a></li>`}).join('')}</ol>`;
 }
 function courses(){
- $('#cdet').innerHTML=COURSES.map(c=>`<div class="cd"><div class="tp" style="background:${c.c}"><small style="font-weight:600;opacity:.9">${c.lv}</small><b>${c.n}</b><span class="pill" style="background:#fff;color:${c.c};align-self:start">${c.f}</span></div><div class="bd"><p>${c.s}</p><div class="fo"><div><b>Phù hợp nếu bạn</b><p>${c.fit}</p></div><div><b>Học xong bạn làm được</b><p>${c.out}</p></div></div><b>Nội dung kèm</b><ol>${c.items.map(i=>`<li>${byId[i]?`<a href="#bai-${i}" style="color:var(--b)">${esc(byId[i].t)}</a>`:esc(i)}</li>`).join('')}</ol><div class="row"><a class="btn pri" href="#lien-he" data-c="${esc(c.n)}">Đăng ký kèm chương trình này</a><span class="mut" style="font-size:14px">Học phí và số buổi báo sau buổi tư vấn</span></div></div></div>`).join('')+`<div class="cd"><div class="tp" style="background:#ffd21f;color:#121826"><small style="font-weight:600">Theo tình huống</small><b>Kèm giải quyết việc đang vướng</b><span class="pill" style="background:#121826;color:#fff;align-self:start">Kèm 1-1 · Online</span></div><div class="bd"><p>Bạn đang kẹt một việc cụ thể: quyết toán cuối năm, khai bổ sung, hóa đơn sai, công nợ không khớp, chuyển sổ sang Thông tư 99. Buổi kèm tập trung xử lý đúng việc đó trên hồ sơ của bạn và giải thích để lần sau tự làm.</p><div class="row"><a class="btn pri" href="#lien-he" data-c="Kèm giải quyết việc đang vướng">Mô tả việc cần xử lý</a></div></div></div>`;
+ $('#cdet').innerHTML=COURSES.map(c=>`<div class="cd"><div class="tp" style="background:${c.c}">${CIMG[c.n]?`<img src="assets/img/chuong-trinh/${CIMG[c.n]}.webp" width="1280" height="720" alt="" loading="lazy">`:''}<small style="font-weight:600;opacity:.9">${c.lv}</small><b>${c.n}</b><span class="pill" style="background:#fff;color:${c.c};align-self:start">${c.f}</span></div><div class="bd"><p>${c.s}</p><div class="fo"><div><b>Phù hợp nếu bạn</b><p>${c.fit}</p></div><div><b>Học xong bạn làm được</b><p>${c.out}</p></div></div><b>Nội dung kèm</b><ol>${c.items.map(i=>`<li>${byId[i]?`<a href="#bai-${i}" style="color:var(--b)">${esc(byId[i].t)}</a>`:esc(i)}</li>`).join('')}</ol><div class="row"><a class="btn pri" href="#lien-he" data-c="${esc(c.n)}">Đăng ký kèm chương trình này</a><span class="mut" style="font-size:14px">Học phí và số buổi báo sau buổi tư vấn</span></div></div></div>`).join('')+`<div class="cd"><div class="tp" style="background:#ffd21f;color:#121826"><small style="font-weight:600">Theo tình huống</small><b>Kèm giải quyết việc đang vướng</b><span class="pill" style="background:#121826;color:#fff;align-self:start">Kèm 1-1 · Online</span></div><div class="bd"><p>Bạn đang kẹt một việc cụ thể: quyết toán cuối năm, khai bổ sung, hóa đơn sai, công nợ không khớp, chuyển sổ sang Thông tư 99. Buổi kèm tập trung xử lý đúng việc đó trên hồ sơ của bạn và giải thích để lần sau tự làm.</p><div class="row"><a class="btn pri" href="#lien-he" data-c="Kèm giải quyết việc đang vướng">Mô tả việc cần xử lý</a></div></div></div>`;
 }
 function lesson(id){
  const x=byId[id];if(!x){location.hash='home';return}

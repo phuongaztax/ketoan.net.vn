@@ -6,7 +6,8 @@ const files = ['index.html', 'chu-doanh-nghiep.html', 'giao-dich-lien-ket.html',
   'admin-noidung.js', 'noi-dung-mac-dinh.json', 'manifest.webmanifest', 'sw.js',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', '.htaccess', 'robots.txt', 'sitemap.xml',
   'assets/css/style.css', 'assets/css/chuyen-de.css', 'assets/js/on-tap-ke-toan.js', 'assets/js/so-do-chu-t.js', 'assets/js/app.js', 'assets/js/bai-viet.js', 'assets/img/logo.png', 'assets/img/hero.webp',
-  'assets/img/chuyen-muc/thue-gtgt.webp', 'assets/img/chuyen-muc/ho-kinh-doanh.webp'];
+  'assets/img/chuyen-muc/thue-gtgt.webp', 'assets/img/chuyen-muc/ho-kinh-doanh.webp',
+  'assets/img/chuyen-muc/thue-tncn.webp', 'assets/img/chuyen-muc/thue-tndn.webp', 'assets/img/chuyen-muc/hoa-don.webp', 'assets/img/chuyen-muc/tt99.webp', 'assets/img/chuyen-muc/ke-toan-tong-hop.webp', 'assets/img/chuyen-muc/luong-bao-hiem.webp', 'assets/img/chuyen-muc/chu-doanh-nghiep.webp', 'assets/img/chuyen-muc/sinh-vien.webp', 'assets/img/bai-viet/giao-dich-lien-ket.webp', 'assets/img/bai-viet/thanh-toan-khong-dung-tien-mat.webp', 'assets/img/bai-viet/nam-con-so.webp', 'assets/img/bai-viet/rui-ro-thue.webp', 'assets/img/bai-viet/bao-cao-tai-chinh.webp', 'assets/img/chuong-trinh/ke-toan-tu-so-0.webp', 'assets/img/chuong-trinh/ke-toan-tong-hop.webp', 'assets/img/chuong-trinh/ke-khai-thue.webp', 'assets/img/chuong-trinh/chu-doanh-nghiep.webp', 'assets/img/chuong-trinh/misa-excel.webp', 'assets/img/dich-vu.webp', 'assets/img/chia-se.png'];
 fs.rmSync(dist, { recursive: true, force: true });
 for (const f of files) {
   const src = path.join(root, f), dst = path.join(dist, f);

@@ -45,6 +45,10 @@ assets/js/so-do-chu-t.js  Tóm tắt nguyên tắc kế toán và sơ đồ ch�
 assets/js/on-tap-ke-toan.js  Dữ liệu mục Ôn tập phần kế toán theo Thông tư 99: KT.TK (71 tài khoản), KT.TN (trắc nghiệm), KT.DK (định khoản có số tiền), KT.BT (bài tổng hợp). Nạp trước app.js. Mã bài k001, b1… không được đổi vì dùng để lưu tiến độ học viên; thêm bài thì thêm mã mới. Sửa xong chạy: node tools/kiem-tra-on-tap.js
 assets/img/hero.webp    Hình đầu trang chủ
 assets/img/chuyen-muc/  Hình minh họa từng chuyên mục bài giảng (1280 x 720)
+assets/img/bai-viet/    Hình bài viết Chủ doanh nghiệp (gắn qua `anh` trong bai-viet.js)
+assets/img/chuong-trinh/ Hình chương trình kèm 1-1 (gắn qua `CIMG` trong app.js, khớp tên chương trình)
+assets/img/dich-vu.webp  Hình trang Dịch vụ
+assets/img/chia-se.png   Ảnh hiện khi gửi link qua Zalo, Facebook
 assets/img/logo.png     Logo cũ, hiện không dùng
 admin.php               Trang quản trị: Nội dung trang, Biểu mẫu, Học viên, đổi mật khẩu
 admin-noidung.js        Trình sửa nội dung trong trang quản trị
