@@ -22,7 +22,7 @@ KT.DK.forEach(d => {
   if (ma.has(d[0])) bao('trùng mã', d[0]); ma.add(d[0]); butToan(d[0], d[4], d[5]);
 });
 KT.CG.forEach(c => {
-  if (!c.id || !c.nhom || !c.n || !c.d || !c.cc || !c.de || !c.kq || !c.qt.length || !c.ngt.length || !c.loi.length || !c.meo || !c.meo.length) bao(c.id, 'chuyên đề thiếu phần');
+  if (!c.id || !c.nhom || !c.n || !c.d || !c.cc || !c.de || !c.kq || !c.qt.length || !c.ngt.length || !c.loi.length || !c.meo || !c.meo.length || !c.gc) bao(c.id, 'chuyên đề thiếu phần');
   c.lq.forEach(x => { if (!tk.has(x)) bao(c.id, 'tài khoản liên quan sai', x); });
   c.vd.forEach(g => g[1].forEach((e, i) => { if (e.length !== 4) bao(c.id, 'bút toán sai cấu trúc'); butToan(c.id + ' ' + g[0] + ' ' + (i + 1), e[1], e[2]); }));
   c.bt.forEach(m => { if (!KT.DK.some(q => q[0] === m)) bao(c.id, 'không có bài tập', m); });
